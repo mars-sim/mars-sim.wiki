@@ -1,6 +1,9 @@
 ## 1. What is the goal of the Mars Simulation Project (MSP)?
 
-The goal of MSP is to design a computer simulation of the future human settlement on the planet Mars. It is not intended to be a computer game. MSP models the day-to-day life of future settlers living and working on Mars. 
+The goal of MSP is to simulate the future human settlement on the planet Mars. 
+
+It simulates the day-to-day lives of the settlers living and working on Mars and is not designed to be a computer game, but there are proposals to add more elements of user interactivity to make it more game-like in near future.
+
 
 ## 2. How do settlers make decisions on what to do?
 
