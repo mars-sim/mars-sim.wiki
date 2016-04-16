@@ -2,15 +2,17 @@
 
 ## Greenhouse Improvements
 
-This development area is discussing the direction of adding more detail and capabilities to the settlement greenhouse farming.
+This wiki discusses the current capability and possible new features in mars-sim's greenhouse farming. 
 
-Farming processes are just like manufacturing processes: they need inputs (crop seed, nutrients, water, co2) and produce outputs (more crop seeds, o2, food, other materials) and need fixed time (maybe dependent on temperature, light, other conditions) and need fixed work time (maybe modified by stress, skill, etc.) and need a specialized building where they can take place. 
+We have made significant improvement in version 3.07 in modeling the crop growth on Mars. 
 
-A big step has been taken in 3.07 to improve the model of crop growth and eating on Mars. 
+Let's talk about what a farming process it. A Farming Process is kind of like Manufacturing Process: it has inputs and outputs. In mars-sim, it consumes crop seeds, nutrients, water, co2 and produces more crop seeds, o2, food, and others. 
 
-Currently, we have 50+ food-specific resources that are tracked by the Monitor Tool for each settlement. Since one settlement can have a surplus of, say Quinoa Sprout, They can be traded between settlements.
+The process also requires an input of a time period (in milliseconds) and is dependent upon temperature, light intensity, and uses up some work time (which maybe modified by stress, skill, etc.) It takes place in a specialized building. 
 
-In crops.xml, we define each greenhouse crop with the following six characteristics: 
+Currently, each crop will go through four standard phases: planting, germination, growing, and harvesting. One idea is implementing the full life-cycle for each crop type.
+
+If you have ever peeked inside crops.xml, you will see that each greenhouse crop has the following six characteristics: 
 (1) growing-time: # of sols
 (2) crop-category : crop type
 (3) edible-biomass : in tonnes per hectare or gram per square meter per day
@@ -18,17 +20,17 @@ In crops.xml, we define each greenhouse crop with the following six characterist
 (5) inedible-biomass : in tonnes per hectare
 (6) daily-PAR : in mole per square meter per day
 
-One could research in details of how the crops are grown in real greenhouses on Earth and pick out more interesting parameters for growing crops.
-
-Currently, each crop will go through four standard phases: planting, germination, growing, and harvesting. One idea is implementing the full life-cycle for each crop type.
-
-We could also expand how food resources could be used in manufacturing and construction. These might be bases for plastics production, shredded plant material for strengthening bricks, bamboo or wood for construction, etc.
-
-We might want to include new types of fertilizer needed by crops in addition to waste water, such as nitrogen or potassium. These might be processed from mined natural salts.
+Note that we will refine and pick out more interesting parameters for growing crops. we welcome your suggestions and improvement as the (Martian/Lunar) greenhouse research is still ongoing.
+ 
+We might want to include new types of fertilizer needed by crops in addition to water/waste water, such as nitrogen or potassium and/or some mined natural salts.
 
 Algae farming could be added to produce fuel or perform other chemical processes.
 
 Small animals could be grown for food, such as small fish, shrimp, insects (mealworms, etc).
+
+Crop Farming is closely tied to Food Production. Currently, we have 50+ food-specific resources that are tracked by the Monitor Tool for each settlement. Since one settlement can have a surplus of, say Quinoa Sprout, They can be traded between settlements.
+
+We could also expand how food resources could be used in manufacturing and construction. These might be bases for plastics production, shredded plant material for strengthening bricks, bamboo or wood for construction, etc.
 
 Feel free to add more ideas to this page here.
 
