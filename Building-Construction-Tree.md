@@ -1,13 +1,13 @@
 * __Surface foundation 3x2__ `[LUV, bulldozer blade, soil compactor]`
     * __Brick bin frame__ `[LUV, crane boom, mortar 1680, water 1680, brick 1680]`
-        * __Concrete storage bin__ 
-        * __Cement storage bin__ 
-        * __Mortar storage bin__ 
-        * __Lime storage bin__ 
-        * __Carbon storage bin__ 
-        * __Regolith storage bin__ 
-        * __Sand storage bin__ 
-        * __Ice storage bin__ 
+        * __Concrete storage bin__ `[concrete 10]`
+        * __Cement storage bin__ `[concrete 10]`
+        * __Mortar storage bin__ `[concrete 10]`
+        * __Lime storage bin__ `[concrete 10]`
+        * __Carbon storage bin__ `[concrete 10]`
+        * __Regolith storage bin__ `[concrete 10]`
+        * __Sand storage bin__ `[concrete 10]`
+        * __Ice storage bin__ `[concrete 10]`
 
 ___
 * __Surface foundation 5x5__ `[LUV, bulldozer blade, soil compactor]`
@@ -15,20 +15,20 @@ ___
         * __Wind turbine__ `[LUV, crane boom, wind turbine blade 4, turbine generator 1, power cable 6, electrical wire 20, wire connector 20]`
     * __Small steel frame__ `[LUV, crane boom, concrete 25, water 10, steel truss 10, steel sheet 5]`
         * __Methane power generator__ `[LUV, crane boom, rover generator 1, valve 6, gasket 6, plastic tubing 6, power cable 6, electrical wire 20, wire connector 20]`
-        * __Small sabatier processor__
+        * __Small sabatier processor__ `[LUV, crane boom, valve 6, gasket 6, small electric motor 1, plastic tubing 6, power cable 1, electrical wire 5, wire connector 5]`
 
 ___
 * __Surface foundation 10x5__ `[LUV, bulldozer blade, soil compactor]`
     * __Array frame__ `[LUV, crane boom, concrete 50, water 20, steel truss 20]`
         * __Solar photovoltaic array__ `[LUV, crane boom, solar panel 6, power cable 2, electrical wire 20, wire connector 20]`
         * __Solar thermal array__ `[LUV, crane boom, solar parabolic mirror 3, glass tube 6, steel pipe 10, small electric motor 1, turbine generator 1, power cable 2, electrical wire 20, wire connector 20]`
-        * __Small battery array__
+        * __Small battery array__ `[LUV, crane boom, rover battery 10, fiberglass cloth 10, power cable 2, electrical wire 20, wire connector 20]`
 
 ___
 * __Subsurface foundation 5x5x3__ `[LUV, bulldozer blade, backhoe, concrete 500, water 200]`
     * __Small brick shed frame__ `[LUV, crane boom, mortar 5926, water 5926, brick 5926]`
-        * __Manufacturing shed__
-        * __Bunkhouse__
+        * __Manufacturing shed__ `[LUV, crane boom, cement 20, steel pipe 3, plastic pipe 10, valve 10, gasket 10, plastic tubing 10, power cable 10, electrical wire 50, wire connector 50, epoxy resin bottle 25, small electric motor 1, brick 100]`
+        * __Bunkhouse__ `[LUV, crane boom, steel pipe 3, plastic pipe 4, valve 5, gasket 5, plastic tubing 3, power cable 1, electrical wire 10, wire connector 10, epoxy resin bottle 25]`
         * __Storage shed__
         * __Mining lab__
 
