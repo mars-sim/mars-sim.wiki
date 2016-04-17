@@ -12,16 +12,16 @@
 ___
 * __Surface foundation 5x5__ `[LUV, bulldozer blade, soil compactor]`
     * __Steel frame tower__ `[LUV, crane boom, concrete 50, water 20, steel truss 20, steel cable 6]`
-        * __Wind turbine__
+        * __Wind turbine__ `[LUV, crane boom, wind turbine blade 4, turbine generator 1, power cable 6, electrical wire 20, wire connector 20]`
     * __Small steel frame__ `[LUV, crane boom, concrete 25, water 10, steel truss 10, steel sheet 5]`
-        * __Methane power generator__
+        * __Methane power generator__ `[LUV, crane boom, rover generator 1, valve 6, gasket 6, plastic tubing 6, power cable 6, electrical wire 20, wire connector 20]`
         * __Small sabatier processor__
 
 ___
 * __Surface foundation 10x5__ `[LUV, bulldozer blade, soil compactor]`
     * __Array frame__ `[LUV, crane boom, concrete 50, water 20, steel truss 20]`
-        * __Solar photovoltaic array__
-        * __Solar thermal array__
+        * __Solar photovoltaic array__ `[LUV, crane boom, solar panel 6, power cable 2, electrical wire 20, wire connector 20]`
+        * __Solar thermal array__ `[LUV, crane boom, solar parabolic mirror 3, glass tube 6, steel pipe 10, small electric motor 1, turbine generator 1, power cable 2, electrical wire 20, wire connector 20]`
         * __Small battery array__
 
 ___
