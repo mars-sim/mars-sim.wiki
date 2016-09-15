@@ -1,11 +1,4 @@
-## 1. What is the goal of the Mars Simulation Project (mars-sim)?
-
-The goal of mars-sim is to simulate the future human settlement on the planet Mars. 
-
-It is a micro-simulation of the day-to-day lives of the settlers living and working on Mars. It is NOT designed to be a computer game, but we welcome proposals to add more game-like elements and user-interactivity in mars-sim.
-
-
-## 2. How do settlers make decisions on what to do?
+## 1. How do settlers make decisions on what to do?
 
 We developed a heuristic approach using both discrete event modeling and Agent-based Modeling and Simulation (ABMS) in modeling the everyday decision of a settler in mars-sim. 
 
