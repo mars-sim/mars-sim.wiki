@@ -2,7 +2,7 @@
 
 We developed a heuristic approach using both discrete event modeling and Agent-based Modeling and Simulation (ABMS) in modeling the everyday decision of a settler in mars-sim. 
 
-Discrete event simulation is widely used throughout mars-sim for dividing a continuous process into discrete parts to simplify the modeling. For example, we divide the task of tending the greenhouse into 4 individual phases: tending the crop, inspecting the crop, cleaning, and checking on the equipment. See http://www.anylogic.com/discrete-event-simulation for more info.
+Discrete event simulation is widely used throughout mars-sim for dividing a continuous process into discrete parts to simplify the modeling. For example, we divide the task of tending the greenhouse into 4 distinct phases: tending the crop, inspecting the crop, cleaning, and checking on the equipment. See http://www.anylogic.com/discrete-event-simulation for more info.
 
 On the other hand, Agent Modeling and Simulation is a fairly new paradigm of computational modeling that we attempt to implement in a limited sense. See http://www.scholarpedia.org/article/Agent_based_modeling for more info. 
 
@@ -18,8 +18,6 @@ e.g. on each frame, a probability score is computed for each settler for each po
 
 While these scores are affected by a person's internal state, the environmental factors, and the needs of the settlement collective, they represent the relative likelihood that this person will perform a particular task or mission. 
 
-With some exceptions, the task or the mission with the highest score will be chosen for that individual to engage.
+With some exceptions, the task or the mission with the highest score would mean having the highest probability of being chosen by via a pseudo-random number generator (PRNG) method in Java.
 
-Currently, there are limited interactions between these agents. e.g. If a settler does not have a good relationship with another settler, they are less likely choosing to work together (as a team) when forming a new mission or even seeing each other in the same building.
-
-For now, our implementation of ABMS does NOT include a wide range of interactions between agents.
+For now, our implementation of ABMS is somewhat limited and does NOT include a wide range of interactions between agents. So far, if a settler has a bad relationship with another settler, they are less likely to be work together as a team in a scientific research/experiment or heading out on a regolith/mining mission together. Nor will they want to seeing each other much within the same building.
