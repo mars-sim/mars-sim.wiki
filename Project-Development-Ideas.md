@@ -2,7 +2,7 @@
 
 ## Ideas for future project development
 
-* Goals of a Settlement - stated goals that affects the overall purpose and function of a settlement.
+* [[Goals of a Settlement|Goals of a Settlement]] - stated goals that affects the overall purpose and function of a settlement.
 * Settler Life Cycle - Settler age tracking, life cycle (birth -> reproduction -> death)
 * [UI_Map_Tool_Improvements] - Improving map and globe display
 * [Sound_and_Music] - sounds and the events that trigger them.
@@ -15,7 +15,7 @@
 * [Roads] - Cleared trails, paved roads, and rails.
 * [Greenhouse_Improvements] - Additions to greenhouse farming.
 * [New_Settlement_Construction] - Constructing new settlements at useful locations.
-* [Earth_Return_Mission] - Allow some settlers to return to Earth using ERV's.
+* [[Earth Return Mission|Earth Return Mission]] - Allow some settlers to return to Earth using ERV's.
 * [[Weather|Weather]] - Simulating weather on Mars and displaying in UI.
 * [Supply_Depot] - A supply depot to extend rover mission range.
 * [Intersettlement_Relations] - Relations and conflicts among settlements.
