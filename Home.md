@@ -5,11 +5,11 @@ a simulation of future human settlement of Mars.
 1. [[FAQ (Frequently Asked Questions)|Frequently Asked Questions]]
 1. [[Development Roadmap|Road Map]]
 1. [[Project Development Ideas|Project Development Ideas]]
-1. Developer Area
-1. Translator Area
-1. Good to Know
-1. UML Diagrams
-1. Developer Meeting Logs
+1. [[Developer Area|Developer Area]]
+1. [[Translator Area|Translator Area]]
+1. [[Good to Know|Good to Know]]
+1. [[UML Diagrams|UML Diagrams]] (not moved yet)
+1. Developer Meeting Logs (not moved, missing??)
 
 
 
