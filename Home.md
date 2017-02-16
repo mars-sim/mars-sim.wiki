@@ -13,4 +13,4 @@ a simulation of future human settlement of Mars.
 
 
 
-Click on "Pages" on the right panel to browse all wiki pages.
+Click on "Pages" on the right panel to browse through all wiki pages.
