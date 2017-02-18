@@ -1,7 +1,9 @@
-Goal : simulate channels of communication between:
-* Settlement and Settlement
-* Settlement and Vehicles
-* Settlement and Earth
+Question: how should we model and simulate channels of communication ? 
+
+Namely they are between
+a. Settlement and Settlement
+b. Settlement and Individual Vehicles on Mars
+c. Settlement and Earth
 
 1. An IRC style communication channel could be created to exchange information between the previously listed parties.
 Holographic conference, video conference...
