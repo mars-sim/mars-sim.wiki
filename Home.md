@@ -24,13 +24,18 @@ B. Core Concepts
 C. Misc.
 
 1. [[Development Roadmap|Road Map]]
-1. [[Project Development Ideas|Project Development Ideas]]
 1. [[Developer Area|Developer Area]]
 1. [[Translator Area|Translator Area]]
 1. [[Good to Know|Good to Know]]
 1. [[UML Diagrams|UML Diagrams]] (not moved yet)
 1. Developer Meeting Logs (not moved, missing??)
 
+
+
+D. Project Development Ideas (To be implemented in future)
+
+1. [[Communication Channels|Communication Channels]]
+1. [[Earth Return Mission|Earth Return Mission]] - Allow some settlers to return to Earth using ERV's.
 
 
 Click on "Pages" on the right panel to browse through all wiki pages.
