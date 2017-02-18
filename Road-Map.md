@@ -3,14 +3,22 @@
 ## Anticipated Features for future releases
 
 ***
-2015-10-12 v3.08 
+2017-02-18 v3.1.0 
 
-1. Leadership Hierarchy: create an organizational structure or chain of command for each settlement. Assign each person a role, in addition to the job a person is having. Promotion and ratings
-2. Bots: assists human beings in performing certain routine tasks.
-3. Greenhouse operations: amount of sunlight required by each crop varied. 
-4. Weather Panel: keep track of outside weather data, dust storm formation, 
-5. Radiation Hazard: maximum radiation exposure for each person
-6. Meteorite Impact: accidents and mitigations
+Due to the transition to using JavaFX UI elements, we will skip 3.08 and rename the next release as 3.1.0
+
+
+***
+2015-10-12 
+
+* 3.08 
+
+`1. Leadership Hierarchy: create an organizational structure or chain of command for each settlement. Assign each person a role, in addition to the job a person is having. Promotion and ratings`
+`2. Bots: assists human beings in performing certain routine tasks.`
+`3. Greenhouse operations: amount of sunlight required by each crop varied. `
+`4. Weather Panel: keep track of outside weather data, dust storm formation, `
+`5. Radiation Hazard: maximum radiation exposure for each person`
+`6. Meteorite Impact: accidents and mitigation`
 
 ***
 2015-01-18
