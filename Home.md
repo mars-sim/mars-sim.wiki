@@ -2,17 +2,27 @@
 This is the Wiki home page for the Mars Simulation Project, a free software Java project to create
 a simulation of future human settlement of Mars.
 
-A. Core Concepts
+A. Introduction
+
+1. [[Goal|Goal]]
+1. [[FAQ (Frequently Asked Questions)|Frequently Asked Questions]]
+1. [[Simulation and Modeling|Simulation and Modeling]]
+
+
+
+B. Core Concepts
 
 1. [[Better Mapping Tools|Better Mapping Tools]]
 1. [[Building Construction Tree|Building Construction Tree]]
 1. [[Building Function|Building Function]]
+1. [[Development Objectives of a Settlement|Development Objectives of a Settlement]]
 1. [[Food Production|Food Production]]
+1. [[Greenhouse Operation|Greenhouse Operation]]
 
 
-B. Misc.
 
-1. [[FAQ (Frequently Asked Questions)|Frequently Asked Questions]]
+C. Misc.
+
 1. [[Development Roadmap|Road Map]]
 1. [[Project Development Ideas|Project Development Ideas]]
 1. [[Developer Area|Developer Area]]
