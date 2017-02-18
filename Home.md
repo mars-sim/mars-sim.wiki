@@ -3,10 +3,12 @@ This is the Wiki home page for the Mars Simulation Project, a free software Java
 a simulation of future human settlement of Mars.
 
 A. Core Concepts
+
 1. [[Better Mapping Tools|Better Mapping Tools]]
 1. [[Building Construction Tree|Building Construction Tree]]
 
 B. Misc.
+
 1. [[FAQ (Frequently Asked Questions)|Frequently Asked Questions]]
 1. [[Development Roadmap|Road Map]]
 1. [[Project Development Ideas|Project Development Ideas]]
