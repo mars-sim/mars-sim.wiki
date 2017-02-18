@@ -12,14 +12,16 @@ A. Introduction
 
 B. Core Concepts
 
-1. [[Better Mapping Tools|Better Mapping Tools]]
 1. [[Building Construction Tree|Building Construction Tree]]
 1. [[Building Function|Building Function]]
 1. [[Development Objectives of a Settlement|Development Objectives of a Settlement]] - stated goals affecting the overall purpose and function of a settlement.
 1. [[Food Production|Food Production]]
 1. [[Greenhouse Operation|Greenhouse Operation]]
-1. [[Weather|Weather]]
-
+1. [[Meteorite Impact|Meteorite Impact]]
+1. [[Radiation Exposure|Radiation Exposure]]
+1. [[Space Agency Sponsorship|Space Agency Sponsorship]]
+1. [[Weather|Weather]] - simulate weather effects and create a simplified climate modeling
+1. [[|]]
 
 C. Misc.
 
@@ -34,6 +36,7 @@ C. Misc.
 
 D. Project Development Ideas (To be implemented in future)
 
+1. [[Better Mapping Tools|Better Mapping Tools]]
 1. [[Communication Channels|Communication Channels]]
 1. [[Earth Return Mission|Earth Return Mission]] - Allow some settlers to return to Earth using ERV's.
 1. [[Other Ideas|Other Ideas]]
