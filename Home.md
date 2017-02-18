@@ -18,7 +18,7 @@ B. Core Concepts
 1. [[Development Objectives of a Settlement|Development Objectives of a Settlement]] - stated goals affecting the overall purpose and function of a settlement.
 1. [[Food Production|Food Production]]
 1. [[Greenhouse Operation|Greenhouse Operation]]
-
+1. [[Weather|Weather]]
 
 
 C. Misc.
