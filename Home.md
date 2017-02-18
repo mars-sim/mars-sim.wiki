@@ -6,6 +6,9 @@ A. Core Concepts
 
 1. [[Better Mapping Tools|Better Mapping Tools]]
 1. [[Building Construction Tree|Building Construction Tree]]
+1. [[Building Function|Building Function]]
+1. [[Food Production|Food Production]]
+
 
 B. Misc.
 
