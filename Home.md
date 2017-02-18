@@ -36,6 +36,9 @@ D. Project Development Ideas (To be implemented in future)
 
 1. [[Communication Channels|Communication Channels]]
 1. [[Earth Return Mission|Earth Return Mission]] - Allow some settlers to return to Earth using ERV's.
+1. [[Other Ideas|Other Ideas]]
+
+
 
 
 Click on "Pages" on the right panel to browse through all wiki pages.
