@@ -32,6 +32,6 @@ Due to the transition to using JavaFX UI elements, we will skip 3.08 and rename 
 * 3.13 - People returning to Earth.
 * 3.14 - Settlement template designer tool (external to app?).
 * 3.15 - Pregnancy/birth/childhood and aging-related issues.
+* 3.xx - Improving UI, [Better_mapping_tools], dynamic help information, UI alerts, settler life cycle (pregnancy, birth, childhood, aging, death)
 
-3.* - Improving UI, [Better_mapping_tools], dynamic help information, UI alerts, settler life cycle (pregnancy, birth, childhood, aging, death)
-This roadmap is not set in stone and may change throughout development.
+Note: this roadmap is not set in stone and is subject to change throughout development.
