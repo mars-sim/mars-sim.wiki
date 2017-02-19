@@ -18,8 +18,8 @@ B. Core Concepts
 1. [[Food Production|Food Production]]
 1. [[Greenhouse Operation|Greenhouse Operation]]
 1. [[Meteorite Impact|Meteorite Impact]]
-1. [[Radiation Exposure|Radiation Exposure]]
-1. [[Space Agency Sponsorship|Space Agency Sponsorship]]
+1. [[Radiation Exposure|Radiation Exposure]] 
+1. [[Sponsorship|Sponsorship]] - available space agencies that sponsor a settlement
 1. [[Weather|Weather]] - simulate weather effects and create a simplified climate modeling
 
 
