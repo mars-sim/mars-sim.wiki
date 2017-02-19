@@ -21,7 +21,8 @@ B. Core Concepts
 1. [[Radiation Exposure|Radiation Exposure]]
 1. [[Space Agency Sponsorship|Space Agency Sponsorship]]
 1. [[Weather|Weather]] - simulate weather effects and create a simplified climate modeling
-1. [[|]]
+
+
 
 C. Misc.
 
