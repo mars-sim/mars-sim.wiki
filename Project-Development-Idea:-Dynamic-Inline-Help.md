@@ -5,7 +5,7 @@ This idea is to add dynamically-generated pages to the inline help tool. This wo
 ==> there are now generated help pages for vehicles, resources, parts and manufacturing processes, functioning basically as proposed above, but still in a very rudimentary form.
 The hope is that this will be a useful tool for the user so that he doesn't have to look through all the XML config files to find information about resources, parts, manufacturing processes, buildings, etc.
 
-==> indeed, quite usefull when playing the simulation, since most users wont have the time or skills to look under the hood so to say.
+==> indeed, quite useful when playing the simulation, since most users wont have the time or skills to look under the hood so to say.
 We may need to add description elements to the items in the XML configuration files to provide informative descriptions on these pages.
 
 ==> this is underway but incomplete. the description elements in the config files should soon be replaced by some sort of pointer to translatable resources containing description text, artwork, diagrams, formulae, etc.
