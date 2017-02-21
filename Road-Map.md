@@ -13,12 +13,19 @@ v3.1.0
 2015-10-12 
 
 v3.08 
-* Leadership Hierarchy : (a) create an organizational structure or chain of command for each settlement; (b) assign each person a role, in addition to the job of a person; (c) add promotion and ratings.
+* Leadership Hierarchy : (a) create an organizational structure or chain of command for each settlement; (b) assign each person a role type, in addition to the job of a person; (c) add promotion and ratings.
 * Bots : assists human beings in performing certain routine tasks.
-* Greenhouse operations: amount of sunlight required by each crop varied, each category of crop has unique growth stages.
+* Greenhouse operations : (a) vary the amount of sunlight required by each crop; (b) revamped crop growth model with unique growth phases for each crop category
 * Weather Panel : keep track of outside weather data, dust storm formation, etc..
-* Radiation Hazard : maximum radiation exposure for each person, radiation sicknesses.
+* Radiation Exposure : maximum radiation exposure for each person, radiation sicknesses.
 * Meteorite Impact : meteorite tracking/detection, accidents and mitigation.
+* New UI : two theme skins, new quotation popup, new Construction/Transport Wizard, new Main Menu.
+* Job Reassignment : record change of job assignment.
+* Task History : record what a settler does on each sol.
+* Sponsorship : each settlement must be sponsored by at least one space agency.
+* Country of Origin : each settler name (first and last name) are based on his/her nationality.
+* Notification : new stackable notification popups for malfunctions and medical events.
+* Help Browser : versatile html5 compliant browser for displaying inline help.
 
 ***
 2015-01-18
