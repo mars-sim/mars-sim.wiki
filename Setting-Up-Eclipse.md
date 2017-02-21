@@ -1,4 +1,4 @@
-# Using Eclipse
+# Setting Up Eclipse
 
 This section explains how to get the Eclipse IDE configured and how to check out the Mars Simulation Project from SVN. 
 
