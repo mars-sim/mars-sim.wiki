@@ -13,15 +13,15 @@ v3.1.0
 2015-10-12 
 
 v3.08 
-* Leadership Hierarchy: 
-1. create an organizational structure or chain of command for each settlement. 
-1. assign each person a role, in addition to the job of a person. 
-1. add promotion and ratings.
-* Bots: assists human beings in performing certain routine tasks.
-* Greenhouse operations: amount of sunlight required by each crop varied, each category of crop has unique growth stages.
-* Weather Panel: keep track of outside weather data, dust storm formation, etc..
-* Radiation Hazard: maximum radiation exposure for each person, radiation sicknesses.
-* Meteorite Impact: meteorite tracking/detection, accidents and mitigation.
+1. Leadership Hierarchy: 
+* create an organizational structure or chain of command for each settlement. 
+* assign each person a role, in addition to the job of a person. 
+* add promotion and ratings.
+1. Bots: assists human beings in performing certain routine tasks.
+1. Greenhouse operations: amount of sunlight required by each crop varied, each category of crop has unique growth stages.
+1. Weather Panel: keep track of outside weather data, dust storm formation, etc..
+1. Radiation Hazard: maximum radiation exposure for each person, radiation sicknesses.
+1. Meteorite Impact: meteorite tracking/detection, accidents and mitigation.
 
 ***
 2015-01-18
