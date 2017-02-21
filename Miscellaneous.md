@@ -1,13 +1,3 @@
-This page enables members of the mars-sim team to share technical knowledge. So do not be shy, feel free to put content here such as tips, tricks, cool tools, new framework introduction....
-
-## Setting up a Mars Simulation Project Development Environment
-
-a. Command Line
-[Setting_up_a_MSP_development_environment_with_the_command_line] describes how to check out, build, and run the Mars Simulation Project with the command line.
-
-b. Eclipse
-Setting up a MSP development environment with Eclipse describes how to check out, build, and run the Mars Simulation Project with the Eclipse SDK.
-
 ## Miscellaneous
 
 a. Using Logging in MSP
@@ -48,3 +38,13 @@ Developer area: http://developer.db4o.com
        finally {
            db.close();
        }
+
+In terms of setting up development environment, 
+
+a. Command Line
+Setting up maven and SVN and any Java IDE. It describes how to check out, build, and run the Mars Simulation Project with the command line.
+
+b. Eclipse
+Setting up a MSP development environment with Eclipse describes how to check out, build, and run the Mars Simulation Project with the Eclipse SDK.
+
+This page enables members of the mars-sim team to share technical knowledge. So do not be shy, feel free to put content here such as tips, tricks, cool tools, new framework introduction....
