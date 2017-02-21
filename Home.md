@@ -19,7 +19,7 @@ B. Core Concepts
 1. [[Meteorite Impact|Meteorite Impact]]
 1. [[Radiation Exposure|Radiation Exposure]] 
 1. [[Settlement Objective|Settlement Objective]] - the overall purpose and function of a settlement
-1. [[Sponsorship|Sponsorship]] - available space agencies that sponsor a settlement
+1. [[Sponsorship|Sponsorship]] - choose one of 7 available space agencies that sponsors a settlement
 1. [[Weather|Weather]] - simulate weather effects and create a simplified climate modeling
 
 
@@ -39,8 +39,9 @@ D. Project Development Ideas (To be implemented in future)
 
 1. [[Better Mapping Tools|Better Mapping Tools]]
 1. [[Communication Channels|Communication Channels]]
-1. [[Earth Return Mission|Earth Return Mission]] - Allow some settlers to return to Earth using ERV's.
+1. [[Earth Return Mission|Earth Return Mission]] - allow for settlers to return to Earth using ERV's.
 1. [[Founding New Settlements|Founding New Settlements]]
+1. [[New Vehicles|New Vehicles]]
 1. [[Wear and Tear|Wear and Tear]]
 1. [[Other Ideas|Other Ideas]]
 
