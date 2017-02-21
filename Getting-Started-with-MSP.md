@@ -83,18 +83,18 @@ Regardless the approach you have used above, you will need to check out mars-sim
 1. At the top menu, choose "Window", "Perspective", "Open Perspective", "Other" and choose "SVN Repository Exploring" in order to open up a SVN Repositories side panel. 
 2. Click the icon button with tooltip showing "Add SVN Repository". In the dialog box, at the "Url" textfield, type in <http://svn.code.sf.net/p/mars-sim/code> and click Finish to proceed.  
 3. Click on right arrow head to open up the <http://svn.code.sf.net/p/mars-sim/code> repository. Click on "trunk". Highlight "mars-sim". Right-click "mars-sim" to open a pop-up menu. Choose "Checkout" and click Finish to proceed.
- [Checkout](https://github.com/mars-sim/mars-sim/wiki/images/Checkout.png) 
+ ![Checkout](https://github.com/mars-sim/mars-sim/wiki/images/Checkout.png) 
 4. Look for Java or Java EE Perspective under Window, Choose Perspective > Open Perspective > Other. In the popup panel called "Open Perspective", choose Java (default) to open the Project/Package Explorer.
-  [Other](https://github.com/mars-sim/mars-sim/wiki/images/Other.png)   
-  [JavaPerspective](https://github.com/mars-sim/mars-sim/wiki/images/JavaPerspective.png) 
+  ![Other](https://github.com/mars-sim/mars-sim/wiki/images/Other.png)   
+  ![JavaPerspective](https://github.com/mars-sim/mars-sim/wiki/images/JavaPerspective.png) 
 5. Now you should see "mars-sim[trunk/mars-sim]" right under the word Project/Package Explorer. 
-  [[img src=PackageExplorer.png]] 
+  ![PackageExplorer](https://github.com/mars-sim/mars-sim/wiki/images/PackageExplorer.png) 
 6. Because mars-sim is a multi-module mavenized project, you will have to import Existing Maven Modules into Eclipse. In the Project/Package Explorer, right click "mars-sim". In the pop-up menu, choose "Import".
-  [[img src=import.png]] 
+  ![import](https://github.com/mars-sim/mars-sim/wiki/images/import.png) 
 7. In the dialog, click to open Maven, choose "Existing Maven Projects" within. Click Next. 
- [[img src=ExistingMavenProjects.png]]
+ ![ExistingMavenProjects](https://github.com/mars-sim/mars-sim/wiki/images/ExistingMavenProjects.png)
 8. Now your dialog should look like the following screenshot. Click Finish to process with the import
-  [[img src=RootDirectory.png]]
+  ![RootDirectory](https://github.com/mars-sim/mars-sim/wiki/images/RootDirectory.png)
 9. Your Package Explorer should now have all five modules loaded, in addition to the initial "mars-sim[trunk/mars-sim]" that you previously checked out from SVN. 
 10. Finally, you are done with the setup. To run mars-sim in eclipse, open the "mar-sim-main" module and right click on "MarsProjectFX new.launch" and choose "Run As", "1 MarsProjectFX new" and proceed. Viola! you are running mars-sim in eclipse.
  
@@ -104,6 +104,4 @@ Regardless the approach you have used above, you will need to check out mars-sim
     
       Note 3: after you compiled mars-sim under maven, MarsProjectStarter.java and its main() will replace the role of that eclipse launcher to become the main entry point of mar-sim.
     
- [[img src=MarsProjectFXnewlaunch.png]]    
-
-
+ ![MarsProjectFXnewlaunch](https://github.com/mars-sim/mars-sim/wiki/images/MarsProjectFXnewlaunch.png)    
