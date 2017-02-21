@@ -1,4 +1,6 @@
-There are two ways to add buildings in mars-sim, via Resupply Tool and via Mission Tool.
+# Construction Tree
+
+There are two ways to add buildings in mars-sim, namely, via Resupply Tool and Mission Tool.
 
 In Mission Tool, user may start a new Construction Mission and define the type of foundation to build. Once foundation is done, user will need to construct a frame on top of it. Once the frame is done, one may construct a building on top of the frame.
 
