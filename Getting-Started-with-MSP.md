@@ -31,38 +31,36 @@ You need the following tools and plugins:
         Note: you may prefer to go to http://subclipse.tigris.org/servlets/ProjectProcess?pageID=p4wYuA to look for the most current version or the version of your choice.
         
     
-    [[img src=subclipse.png]]
+    ![subclipse](https://github.com/mars-sim/mars-sim/wiki/images/subclipse.png)
     
        b. Maven Integration for Eclipse (m2e): http://download.eclipse.org/technology/m2e/releases/1.7/
         
         Note: you may prefer to go to http://download.eclipse.org/technology/m2e/releases/ to look for the most current version or the version of your choice.
 
     
-    [[img src=m2e170.png]]
+    ![m2e170](https://github.com/mars-sim/mars-sim/wiki/images/m2e170.png)
     
 
  5. Note that for each software, the update manager calculates its dependencies and offers you a list of features to install. Depending on your eclipse setup, when installing Subclipse, some other components of subversion may be required. 
   
  6. Select the needed item and click the 'Next >' button. 
 
-
-
 ### APPROACH 2
 
-1. Download your prefered Eclipse package for your platform at https://www.eclipse.org/downloads/. Unzip to a desired directory in your hard drive. Click eclipse.exe to start eclipse. Define the location of your workspace.
+1. Download your preferred Eclipse package for your platform at https://www.eclipse.org/downloads/. Unzip to a desired directory in your hard drive. Click eclipse.exe to start eclipse. Define the location of your workspace.
   
 2. At the top menu, choose "Help" and "Eclipse Marketplace"
   
 3. In Eclipse Marketplace, look for Subclipse 1.10.13 and Maven Integration for Eclipse 1.5 and click install 
 
- [[img src=subclipse11013Marketplace.png]] 
+ ![subclipse11013Marketplace](https://github.com/mars-sim/mars-sim/wiki/images/m2e170.png)
 
- [[img src=m2eMarketplace.png]] 
+ ![m2eMarketplace](https://github.com/mars-sim/mars-sim/wiki/images/m2eMarketplace.png) 
  
 4. If you want to install "Subversive - SVN Team Provider 3.0.0", instead of Subclipse, you may have to experiment with choosing a compatible subversive connector to make it work. 
 
 
-  [[img src=SVN300Marketplace.png]]
+  ![SVN300Marketplace](https://github.com/mars-sim/mars-sim/wiki/images/SVN300Marketplace.png)
   
 
 ### APPROACH 3
@@ -85,10 +83,10 @@ Regardless the approach you have used above, you will need to check out mars-sim
 1. At the top menu, choose "Window", "Perspective", "Open Perspective", "Other" and choose "SVN Repository Exploring" in order to open up a SVN Repositories side panel. 
 2. Click the icon button with tooltip showing "Add SVN Repository". In the dialog box, at the "Url" textfield, type in <http://svn.code.sf.net/p/mars-sim/code> and click Finish to proceed.  
 3. Click on right arrow head to open up the <http://svn.code.sf.net/p/mars-sim/code> repository. Click on "trunk". Highlight "mars-sim". Right-click "mars-sim" to open a pop-up menu. Choose "Checkout" and click Finish to proceed.
- [[img src=Checkout.png]] 
+ [Checkout](https://github.com/mars-sim/mars-sim/wiki/images/Checkout.png) 
 4. Look for Java or Java EE Perspective under Window, Choose Perspective > Open Perspective > Other. In the popup panel called "Open Perspective", choose Java (default) to open the Project/Package Explorer.
-  [[img src=Other.png]]   
-  [[img src=JavaPerspective.png]] 
+  [Other](https://github.com/mars-sim/mars-sim/wiki/images/Other.png)   
+  [JavaPerspective](https://github.com/mars-sim/mars-sim/wiki/images/JavaPerspective.png) 
 5. Now you should see "mars-sim[trunk/mars-sim]" right under the word Project/Package Explorer. 
   [[img src=PackageExplorer.png]] 
 6. Because mars-sim is a multi-module mavenized project, you will have to import Existing Maven Modules into Eclipse. In the Project/Package Explorer, right click "mars-sim". In the pop-up menu, choose "Import".
