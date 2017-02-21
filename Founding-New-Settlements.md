@@ -1,4 +1,4 @@
-# New Settlement Construction
+# Founding New Settlements
 
 This development idea is to allow for the construction of new settlements on Mars by existing settlers (not just sent from Earth).
 
