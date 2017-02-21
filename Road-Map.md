@@ -14,9 +14,9 @@ v3.1.0
 
 v3.08 
 1. Leadership Hierarchy: 
-* create an organizational structure or chain of command for each settlement. 
-* assign each person a role, in addition to the job of a person. 
-* add promotion and ratings.
+a. create an organizational structure or chain of command for each settlement. 
+b. assign each person a role, in addition to the job of a person. 
+c. add promotion and ratings.
 1. Bots: assists human beings in performing certain routine tasks.
 1. Greenhouse operations: amount of sunlight required by each crop varied, each category of crop has unique growth stages.
 1. Weather Panel: keep track of outside weather data, dust storm formation, etc..
