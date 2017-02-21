@@ -48,6 +48,7 @@ D. New Proposals (to be implemented in future)
 1. [[Observatory|Observatory]]
 1. [[Refitting Buildings|Refitting Buildings]]
 1. [[Roads|Roads]]
+1. [[Sound and Music|Sound and Music]]
 1. [[Wear and Tear|Wear and Tear]]
 1. [[Other Ideas|Other Ideas]]
 
