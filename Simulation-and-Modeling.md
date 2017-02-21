@@ -1,8 +1,10 @@
-## 1. How do settlers make decisions on what to do?
+## 1. How do settlers decide what to do?
 
-We developed a heuristic approach using both discrete event modeling and Agent-based Modeling and Simulation (ABMS) in modeling the everyday decision of a settler in mars-sim. 
+We have developed a heuristic approach using both discrete event modeling and Agent-based Modeling and Simulation (ABMS) in modeling the everyday decision of a settler in mars-sim. 
 
-Discrete event simulation is widely used throughout mars-sim for dividing a continuous process into discrete parts to simplify the modeling. For example, we divide the task of tending the greenhouse into 4 distinct phases: tending the crop, inspecting the crop, cleaning, and checking on the equipment. See http://www.anylogic.com/discrete-event-simulation for more info.
+Discrete event simulation is widely used throughout mars-sim for dividing a continuous process into discrete parts to simplify the modeling. 
+
+For example, we divide the task of tending the greenhouse into 4 distinct phases: tending the crop, inspecting the crop, cleaning, and checking on the equipment. See http://www.anylogic.com/discrete-event-simulation for more info.
 
 On the other hand, Agent Modeling and Simulation is a fairly new paradigm of computational modeling that we attempt to implement in a limited sense. See http://www.scholarpedia.org/article/Agent_based_modeling for more info. 
 
@@ -12,7 +14,7 @@ These internal states are represented by discrete variables.
 
 These state variable(s) can affect the agent's behaviors (such as what tasks or missions to perform).
 
-In mars=sim, we initialize the speed of the simulation to 25 frames per second (fps).
+In mars-sim, the speed of the simulation is set to the default of 25 frames per second (or 25 Hz which equals 40 ms per frame) on an eight-cpu-thread-machine. This is also called ticks per second. 
 
 e.g. on each frame, a probability score is computed for each settler for each possible task (and mission) that a person is capable of performing. 
 
