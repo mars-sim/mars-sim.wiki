@@ -43,7 +43,7 @@ D. New Proposals (to be implemented in future)
 1. [[Founding New Settlements|Founding New Settlements]] - existing settlers to set out to found new settlements 
 1. [[Interactive Help|Interactive Help]] - one step beyond the Inline Help
 1. [[New Vehicles|New Vehicles]]
-1. [[The Observatory|The Observatory]]
+1. [[Observatory|Observatory]]
 1. [[Wear and Tear|Wear and Tear]]
 1. [[Other Ideas|Other Ideas]]
 
