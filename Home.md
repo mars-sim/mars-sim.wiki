@@ -41,7 +41,7 @@ D. New Proposals (to be implemented in future)
 1. [[Communication Channels|Communication Channels]]
 1. [[Earth Return Mission|Earth Return Mission]] - allow for settlers to return to Earth using ERV's.
 1. [[Founding New Settlements|Founding New Settlements]]
-1. [[Interactive Help vs. Inline Help|Interactive Help vs. Inline Help]]
+1. [[Interactive Help|Interactive Help]] - one step beyond the Inline Help
 1. [[New Vehicles|New Vehicles]]
 1. [[Wear and Tear|Wear and Tear]]
 1. [[Other Ideas|Other Ideas]]
