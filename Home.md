@@ -27,7 +27,7 @@ B. Core Concepts
 C. Project Development
 
 1. [[Development Roadmap|Road Map]]
-1. [[Using Eclipse|Using Eclipse]]
+1. [[Setting Up Eclipse|Setting Up Eclipse]]
 1. [[Translator Area|Translator Area]]
 1. [[Good to Know|Good to Know]]
 1. [[UML Diagrams|UML Diagrams]]
