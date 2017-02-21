@@ -1,3 +1,5 @@
+# Setting Command Line Environment
+
 ## (1) Required Development Software
 
 The Mars Simulation Project requires the following software for checking out, building, and running from the command line: 
