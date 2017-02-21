@@ -2,7 +2,9 @@
 
 This development idea is to allow for the construction of new settlements on Mars by existing settlers (not just sent from Earth).
 
-For most expansion reasons, it would make more sense for settlers to simply expand existing settlements by constructing new buildings rather than founding new settlements. There are some reasons why settlers might choose to found new settlements, however:
+In most cases, it would make more sense for settlers to simply expand existing settlements by constructing new buildings rather than founding brand new settlements elsewhere. 
+
+There are some reasons why settlers might choose to found new settlements, however:
 
 * Mineral concentration location - It might be more efficient in the long run to construct a new settlement in an area of valuable mineral concentrations so that it can mine and trade them with surrounding settlements.
 * Polar ice location - It might make sense to found a new settlement near one of the polar ice caps for efficient ice/water collection to trade with surrounding settlements.
