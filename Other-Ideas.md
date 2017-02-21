@@ -3,14 +3,10 @@
 * Settler Life Cycle - Settler age tracking, life cycle (birth -> reproduction -> death)
 * [UI_Map_Tool_Improvements] - Improving map and globe display
 * [Sound_and_Music] - sounds and the events that trigger them.
-* [Communication_channels] - Simulating communication among settlements and with Earth.
-* Dynamic Inline Help - Dynamically generated simulation data in inline help tool.
 * Settlement Map Tool - A 2D overhead map of a settlement
 * [Simulation_Configuration_Wizard] - UI wizard for creating a new simulation rather than manually editing XML files.
 * [Notification_system] - popup/fade in+out messages about critical events.
-* [New_Vehicles] - New types of vehicles and vehicle configuration.
 * [Roads] - Cleared trails, paved roads, and rails.
-* [New_Settlement_Construction] - Constructing new settlements at useful locations.
 * [Supply_Depot] - A supply depot to extend rover mission range.
 * [Intersettlement_Relations] - Relations and conflicts among settlements.
 * [Leadership_Hierarchy] - Leadership roles and chain of command at settlements.
