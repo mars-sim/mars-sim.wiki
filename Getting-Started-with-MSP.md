@@ -19,12 +19,12 @@ You need the following tools and plugins:
  3. At the top menu, choose "Help", "Install New Software" to manually install the needed plugins software
  
 
-    [[img src=install.png]]   
+    ![Install](https://github.com/mars-sim/mars-sim/wiki/images/install.png)   
 
  
  4. Type in the following 2 urls at the textfield "Work with:" and click Add to look for these 2 required items
      
-    [[img src=Workwith.png]]   
+    ![Workwith](https://github.com/mars-sim/mars-sim/wiki/images/Workwith.png)   
     
        a. Subclipse: http://subclipse.tigris.org/update_1.12.x
         
