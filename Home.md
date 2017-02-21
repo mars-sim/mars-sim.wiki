@@ -31,6 +31,7 @@ C. Project Development
 1. [[Translator Area|Translator Area]]
 1. [[Good to Know|Good to Know]]
 1. [[UML Diagrams|UML Diagrams]]
+1. [[Miscellaneous|Miscellaneous]]
 1. Developer Meeting Logs (not moved, missing??)
 
 
