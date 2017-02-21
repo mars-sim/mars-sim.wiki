@@ -12,13 +12,13 @@ A. Introduction
 
 B. Core Concepts
 
-1. [[Building Construction Tree|Building Construction Tree]]
 1. [[Building Function|Building Function]]
-1. [[Settlement Objective|Settlement Objective]] - stated goals affecting the overall purpose and function of a settlement.
+1. [[Construction Tree|Construction Tree]]
 1. [[Food Production|Food Production]]
 1. [[Greenhouse Operation|Greenhouse Operation]]
 1. [[Meteorite Impact|Meteorite Impact]]
 1. [[Radiation Exposure|Radiation Exposure]] 
+1. [[Settlement Objective|Settlement Objective]] - the overall purpose and function of a settlement
 1. [[Sponsorship|Sponsorship]] - available space agencies that sponsor a settlement
 1. [[Weather|Weather]] - simulate weather effects and create a simplified climate modeling
 
