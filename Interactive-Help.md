@@ -1,4 +1,4 @@
-# Interactive Help vs. Inline Help
+# Interactive Help
 
 Initially, we set to add dynamically-generated pages to the inline help tool. This would include lists of parts, resources, manufacturing processes, buildings, etc. The lists would include hyperlinked names of subjects that would link to pages with information on the subject. 
 
