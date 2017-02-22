@@ -39,7 +39,7 @@ The 'standard' phases of growth are (1) incubation, (2) planting, (3) germinatio
 
 Beginning v3.1.0, we also implemented numerous alternative growth phases based on the crop category. This mimics the full life-cycle of a food crop.
 
-IN case of Tuber, instead of the 6 standard phases, we have the following :
+In case of Tubers, instead of using the standard growth phases, we have the following 9 phases uniquely defined :
 * INCUBATION
 * PLANTING
 * SPROUTING
@@ -62,16 +62,11 @@ Feel free to discuss with us new ideas in greenhouse farming.
 4. For Roots and tubers, see http://www.fao.org/es/faodef/fdef02e.htm
 
 5. http://healthyeating.sfgate.com/list-fruits-vegetable-high-water-content-8958.html
- a. Vegetables that contain 92 percent water include
-	cauliflower, eggplant, red cabbage, peppers and spinach.
+ a. Vegetables that contain 92 percent water include cauliflower, eggplant, red cabbage, peppers and spinach.
  b. Broccoli is 91 percent water by weight.
- c. Additional healthy hydrating foods include carrots with 87 percent water and
-	green peas and white potatoes with 79 percent water.
- d. water content:
-	http://www2.ca.uky.edu/enri/pubs/enri129.pdf
+ c. Additional healthy hydrating foods include carrots with 87 percent water andgr een peas and white potatoes with 79 percent water.
+ d. Water content. http://www2.ca.uky.edu/enri/pubs/enri129.pdf
 
-6. Typical expected yield for food crop:
-http://www.kzndae.gov.za/Portals/0/Horticulture/Veg%20prod/expected_yields.pdf
+6. Typical expected yield for food crop. http://www.kzndae.gov.za/Portals/0/Horticulture/Veg%20prod/expected_yields.pdf
 
-7. 01ICES-307 Design Parameters for Mars Deployable Greenhouses
-http://www.marshome.org/files2/Bucklin1.pdf
+7. 01ICES-307 Design Parameters for Mars Deployable Greenhouses. http://www.marshome.org/files2/Bucklin1.pdf
