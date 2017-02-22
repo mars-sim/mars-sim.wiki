@@ -32,7 +32,7 @@ C. Project Development
 1. [[Development Roadmap|Road Map]]
 1. [[Setting Command Line Environment|Setting Command Line Environment]]
 1. [[Setting Up Eclipse|Setting Up Eclipse]]
-1. [[Translator Area|Translator Area]]
+1. [[Translation|Translation]]
 1. [[UML Diagrams|UML Diagrams]]
 1. [[Miscellaneous|Miscellaneous]]
 1. Developer Meeting Logs (not moved, missing??)
