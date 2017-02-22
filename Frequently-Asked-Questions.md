@@ -1,11 +1,18 @@
 # Frequently Asked Questions
 
-## What is the purpose of the Mars Simulation Project?
+## What is Mars Simulation Project (mars-sim)?
+
 The Mars Simulation Project is a software simulation of future human settlement of the planet Mars.
-It simulates the day-to-day lives of the settlers living and working on Mars and is not designed to be a computer game, but there are proposals to add more elements of user interactivity to make it more game-like in near future.
-## How do the simulated people make decisions on what to do?
-The everyday decisions of a settler is the result of a heuristic, probability-based Agent Modeling and Simulation System algorithm being developed in-house over the years.
-A probability score is computed in each possible tasks/missions a person may perform.
-This score is affected by a person's internal state, the environmental factors, and the needs of the settlement collective.
-This score reflects the relative likelihood that this person will perform this task/mission.
-The task/mission with the highest score will be chosen for that individual to engage.
+
+It is a micro-simulation of the day-to-day lives of the settlers living and working on Mars with minimal user input. 
+
+It is NOT developed as a visually appealing computer game with attractive user interface (UI). However, we do welcome proposals to add more visual and game-like elements in mars-sim.  
+
+
+## What is the purpose of the Mars Simulation Project?
+
+It simulates the day-to-day lives of the settlers living and working on Mars. Specifically, it simulates the activities of the first generation of settlers on Mars in a virtual environment. Each agent has various human-like characteristics, capable of making distinct decisions on a virtual Mars and interacting with one another living in settlements on the surface of Mars.
+
+It is, however, not designed to be a fast-pased computer game. There are proposals of adding more elements of user interactivity to make it more game-like in near future.
+
+
