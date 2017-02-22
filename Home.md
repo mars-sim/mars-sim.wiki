@@ -4,11 +4,9 @@ a simulation of future human settlement of Mars.
 
 A. Introduction
 
-1. [[Goal|Goal]]
 1. [[FAQ (Frequently Asked Questions)|Frequently Asked Questions]]
-1. [[Good to Know|Good to Know]]
 1. [[Simulation and Modeling|Simulation and Modeling]]
-
+1. [[Good to Know|Good to Know]]
 
 
 B. Core Concepts
