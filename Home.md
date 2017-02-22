@@ -6,6 +6,7 @@ A. Introduction
 
 1. [[Goal|Goal]]
 1. [[FAQ (Frequently Asked Questions)|Frequently Asked Questions]]
+1. [[Good to Know|Good to Know]]
 1. [[Simulation and Modeling|Simulation and Modeling]]
 
 
@@ -32,7 +33,6 @@ C. Project Development
 1. [[Setting Command Line Environment|Setting Command Line Environment]]
 1. [[Setting Up Eclipse|Setting Up Eclipse]]
 1. [[Translator Area|Translator Area]]
-1. [[Good to Know|Good to Know]]
 1. [[UML Diagrams|UML Diagrams]]
 1. [[Miscellaneous|Miscellaneous]]
 1. Developer Meeting Logs (not moved, missing??)
