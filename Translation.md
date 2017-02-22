@@ -1,3 +1,5 @@
+# Translation
+
 Internationalization is a lot of work. Every bit of displayed text on screen and in logs should appear in the target language. If images/icons/pictures are culturally sensitive (e.g. red cross vs. red crescent) or contain text, they need to be translated too. Same goes for sound files with spoken text. More subtle things depend on language as well: decimal formatting, date formatting, naming and numbering conventions for people and items.
 
 I18n ( = "i" + 18 letters + "n") starts by avoiding hard coded Strings during development time and using enums wherever possible, see http://docs.oracle.com/javase/tutorial/java/javaOO/enum.html for a quick intro to enums in java. Reasons for avoiding Strings:
