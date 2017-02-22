@@ -1,6 +1,8 @@
+# Meteorite Impact
+
 ## How does mars-sim account for the likelihood of the meteorite impact? 
 
-In mars-sim, we create a rudimentary model of meteorite impact by making a few liberal assumptions on the size of impacts. 
+Beginning in v3.07 and finishing in v3.1.0, we've implemented a rudimentary model of meteorite impact by making a few liberal assumptions on the size of impacts. 
 
 For instance, a typical meteorite landing on the surface of Mars has an average impact velocity of 1km/s, critical diameter of .0016 cm and average density of 1 g/cm^3, etc., per NASA's studies.
 
@@ -8,9 +10,10 @@ First, we calculate the probability of impact per square meter per sol on the se
 
 Second, we calculate how far the incoming meteorite would penetrate the wall of a typical building vs. a greenhouse that has a transparent rooftop.
 
-Next, we want to implement equations of the probability distribution of different sizes of the meteorites. This will no longer assume that the size and impact speed of the meteorites are homogeneous.
-
 Any observable impact could potentially increase the stress level of the settlers on that building. mars-sim will check if his/her natural attribute of courage and emotional stability are high enough to handle these events and will adjust the stress accordingly.
+
+In future, we would like to implement various equations of the probability distribution of different sizes of the meteorites. This will no longer assume that the size and impact speed of the meteorites are homogeneous. Stay tune.
+
 
 ## REFERENCES
 
