@@ -1,6 +1,6 @@
-# Setting Up Eclipse
+# Setting Up Eclipse IDE
 
-This section explains how to get the Eclipse IDE configured and how to check out the Mars Simulation Project from SVN. 
+This section explains how to check out the Mars Simulation Project from SVN as well as showing the steps of getting the Eclipse IDE configured.
 
 You need the following tools and plugins: 
 
