@@ -4,7 +4,7 @@ In mars-sim, there are three types of radiation events:
 2. Galactic Cosmic Rays (GCR) 
 3. Solar Energetic Particles (SEP)
 
-In a GCR event, EVA operations are minimized but usually not prevent.
+In a GCR event, EVA operations are minimized but are usually not prevented.
 
 In a SEP event, EVA operations are prevented in order to reduce radiation exposure. 
 
