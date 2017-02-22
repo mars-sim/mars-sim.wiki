@@ -1,15 +1,15 @@
 ## Greenhouse Operation
 
-In mars-sim, we implement a simplistic model of crop growth. 
+In mars-sim, we implement a simplistic crop growth model. 
 
-In general, a food crop
+In general, all food crop
 a. require inputs (crop seed, nutrients, water, co2).
 b. produce outputs (more crop seeds, o2, food, other materials).
 c. need favorable environmental factor (temperature, amount of light, fertilizers and soil condition).
 d. need work time (maybe modified by stress, skill, etc.) 
 e. need a specialized building to offer protection and control.
 
-The following six characteristics are defined in crops.xml 
+The following six characteristics are defined in crops.xml for each crop
 (1) growing-time: # of sols
 (2) crop-category : crop type
 (3) edible-biomass : in tonnes per hectare or gram per square meter per day
@@ -19,9 +19,36 @@ The following six characteristics are defined in crops.xml
 
 One could research in details of how the crops are grown in real greenhouses on Earth and pick out more interesting parameters for growing crops.
 
-The standard phases of growth are planting, germination, growing, and harvesting. 
+There are 14 crop categories :
+1. bulbs
+1. corms
+1. flowers
+1. fruits
+1. fungi
+1. grains
+1. grasses
+1. leaves
+1. legumes
+1. roots
+1. seeds
+1. spices
+1. stems
+1. tubers
 
-In version 3.1.0, we have implemented numerous alternative growth phases according to the crop categories. This mimics the full life-cycle of a food crop.
+The 'standard' phases of growth are (1) incubation, (2) planting, (3) germination, (4) growing, (5)harvesting, (6) finished. 
+
+Beginning v3.1.0, we also implemented numerous alternative growth phases based on the crop category. This mimics the full life-cycle of a food crop.
+
+IN case of Tuber, instead of the 6 standard phases, we have the following :
+1. INCUBATION
+1. PLANTING
+1. SPROUTING
+1. LEAF_DEVELOPMENT
+1. TUBER_INITIATION
+1. TUBER_FILLING
+1. MATURING
+1. HARVESTING
+1. FINISHED
 
 Feel free to discuss with us new ideas in greenhouse farming.
 
