@@ -10,45 +10,45 @@ d. need work time (maybe modified by stress, skill, etc.)
 e. need a specialized building to offer protection and control.
 
 The following six characteristics are defined in crops.xml for each crop
-(1) growing-time: # of sols
-(2) crop-category : crop type
-(3) edible-biomass : in tonnes per hectare or gram per square meter per day
-(4) edible-water-content : in proportion of 1 (1 is 100%)
-(5) inedible-biomass : in tonnes per hectare
-(6) daily-PAR : in mole per square meter per day
+* (1) growing-time: # of sols
+* (2) crop-category : crop type
+* (3) edible-biomass : in tonnes per hectare or gram per square meter per day
+* (4) edible-water-content : in proportion of 1 (1 is 100%)
+* (5) inedible-biomass : in tonnes per hectare
+* (6) daily-PAR : in mole per square meter per day
 
 One could research in details of how the crops are grown in real greenhouses on Earth and pick out more interesting parameters for growing crops.
 
 There are 14 crop categories :
-1. bulbs
-1. corms
-1. flowers
-1. fruits
-1. fungi
-1. grains
-1. grasses
-1. leaves
-1. legumes
-1. roots
-1. seeds
-1. spices
-1. stems
-1. tubers
+* bulbs
+* corms
+* flowers
+* fruits
+* fungi
+* grains
+* grasses
+* leaves
+* legumes
+* roots
+* seeds
+* spices
+* stems
+* tubers
 
 The 'standard' phases of growth are (1) incubation, (2) planting, (3) germination, (4) growing, (5)harvesting, (6) finished. 
 
 Beginning v3.1.0, we also implemented numerous alternative growth phases based on the crop category. This mimics the full life-cycle of a food crop.
 
 IN case of Tuber, instead of the 6 standard phases, we have the following :
-1. INCUBATION
-1. PLANTING
-1. SPROUTING
-1. LEAF_DEVELOPMENT
-1. TUBER_INITIATION
-1. TUBER_FILLING
-1. MATURING
-1. HARVESTING
-1. FINISHED
+* INCUBATION
+* PLANTING
+* SPROUTING
+* LEAF_DEVELOPMENT
+* TUBER_INITIATION
+* TUBER_FILLING
+* MATURING
+* HARVESTING
+* FINISHED
 
 Feel free to discuss with us new ideas in greenhouse farming.
 
