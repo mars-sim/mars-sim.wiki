@@ -1,4 +1,6 @@
-## 1. How do settlers decide what to do?
+# Simulation and Modeling
+
+## Question : how does a settler decide what to do?
 
 We have developed a heuristic approach using both discrete event modeling and Agent-based Modeling and Simulation (ABMS) in modeling the everyday decision of a settler in mars-sim. 
 
