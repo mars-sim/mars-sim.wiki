@@ -1,4 +1,4 @@
-# Good to know
+# Good to Know
 
 Below are some links we put together for Mars enthusiasts. 
  
