@@ -18,15 +18,29 @@ see http://www.eclipse.org/subversive/
 OR 
 * version 3.0 uses SVN Kit 1.8 : http://eclipse.tmatesoft.com/svnkit/1.8.x/
 
-Note 1: both Subclipse and Subersive Team Provider make use of SVN Kit (https://en.wikipedia.org/wiki/SVNKit).
+> Note 1: Subversive Team Provider make use of SVN Kit (https://en.wikipedia.org/wiki/SVNKit). Subclipse may use either JavaHL or SVN Kit.
 
-Note 2: e(fx)clipse 2.4.x (http://downloads.efxclipse.bestsolution.at/downloads/nightly/sdk/) has Subclipse/SVNKit and m2e already pre-installed and may save a lot of hassle in setting things up for Java developer.
+> Note 2: e(fx)clipse 2.4.x (http://downloads.efxclipse.bestsolution.at/downloads/nightly/sdk/) has Subclipse/SVNKit and m2e already pre-installed and may save a lot of hassle in setting things up for Java developer.
 
 ## Step-by-Step Instructions
 
-### APPROACH 1
+
+### APPROACH 1 (the quickest)
+
+Alternatively, you may prefer to use e(fx)clipse with subversion, subclipse and m2eclipse plugins already integrated to work correctly for MSP without having to trudged through tedious steps in Approach 1 & 2.
+
+1. Go to <http://downloads.efxclipse.bestsolution.at/downloads/nightly/sdk/> and download the platform OS version of your choice.
+
+For Windows OS, you may want to download eclipse-SDK-4.6.0-win32-x86_64-distro-2.3.0-SNAPSHOT.zip
+
+2. Unzip to a desired directory in your hard drive. Click eclipse.exe to start e(fx)clipse. Define the location of your workspace.
+
+> Note: as in any customized version of eclipse that is tailored to a specific development environment, certain features may have been disabled. For instance, the Eclipse Marketplace is NOT available in e(fx)clipse.
+
  
- 1. Download your prefered Eclipse package for your platform at https://www.eclipse.org/downloads/. "Eclipse IDE for Java Developers" is the most lightweight package. However you may prefer "Eclipse IDE for Java EE Developers" instead since it comes with m2e preinstalled. 
+### APPROACH 2
+ 
+ 1. Download your preferred Eclipse package for your platform at https://www.eclipse.org/downloads/. "Eclipse IDE for Java Developers" is the most lightweight package. However you may prefer "Eclipse IDE for Java EE Developers" instead as it comes with m2e preinstalled. 
   
  2. Unzip to a desired directory in your hard drive. Click eclipse.exe to start eclipse. Define the location of your workspace.
  
@@ -40,9 +54,9 @@ Note 2: e(fx)clipse 2.4.x (http://downloads.efxclipse.bestsolution.at/downloads/
      
     ![Workwith](https://github.com/mars-sim/mars-sim/wiki/images/Workwith.png)   
     
-       a. Subclipse: http://subclipse.tigris.org/update_1.12.x
+       a. Subclipse: https://dl.bintray.com/subclipse/releases/subclipse/latest/ or http://subclipse.tigris.org/update_1.12.x
         
-        Note: you may prefer to go to http://subclipse.tigris.org/servlets/ProjectProcess?pageID=p4wYuA to look for the most current version or the version of your choice.
+> Note: you may prefer to go to https://github.com/subclipse/subclipse/wiki to look for the most current version or the version of your choice.
         
     
     ![subclipse](https://github.com/mars-sim/mars-sim/wiki/images/subclipse.png)
@@ -55,11 +69,11 @@ Note 2: e(fx)clipse 2.4.x (http://downloads.efxclipse.bestsolution.at/downloads/
     ![m2e170](https://github.com/mars-sim/mars-sim/wiki/images/m2e170.png)
     
 
- 5. Note that for each software, the update manager calculates its dependencies and offers you a list of features to install. Depending on your eclipse setup, when installing Subclipse, some other components of subversion may be required. 
+ 5. For each software, the update manager calculates its dependencies and offers you a list of features to install. Depending on your eclipse setup, when installing Subclipse, some other components of subversion may be required. 
   
  6. Select the needed item and click the 'Next >' button. 
 
-### APPROACH 2
+### APPROACH 3
 
 1. Download your preferred Eclipse package for your platform at https://www.eclipse.org/downloads/. Unzip to a desired directory in your hard drive. Click eclipse.exe to start eclipse. Define the location of your workspace.
   
@@ -77,19 +91,6 @@ Note 2: e(fx)clipse 2.4.x (http://downloads.efxclipse.bestsolution.at/downloads/
   ![SVN300Marketplace](https://github.com/mars-sim/mars-sim/wiki/images/SVN300Marketplace.png)
   
 
-### APPROACH 3
-
-Alternatively, you may prefer to use e(fx)clipse with subversion, subclipse and m2eclipse plugins already integrated to work correctly for MSP without having to trudged through tedious steps in Approach 1 & 2.
-
-1. Go to <http://downloads.efxclipse.bestsolution.at/downloads/nightly/sdk/> and download the platform OS version of your choice.
-
-       e.g. for Windows OS, you may want to download eclipse-SDK-4.5.2-win32-x86_64-distro-2.3.0-SNAPSHOT.zip
-
-2. Unzip to a desired directory in your hard drive. Click eclipse.exe to start e(fx)clipse. Define the location of your workspace.
-
-         Note: as in any prerelease version of eclipse or customized version of eclipse that is tailored to a specific development environment, certain features may have been disabled. For instance, the Eclipse Marketplace is NOT available in e(fx)clipse.
-
- 
 ### Check out "mars-sim" project
 
 Regardless the approach you have used above, you will need to check out mars-sim in SVN and import its mavenized version:
@@ -112,10 +113,10 @@ Regardless the approach you have used above, you will need to check out mars-sim
 9. Your Package Explorer should now have all five modules loaded, in addition to the initial "mars-sim[trunk/mars-sim]" that you previously checked out from SVN. 
 10. Finally, you are done with the setup. To run mars-sim in eclipse, open the "mar-sim-main" module and right click on "MarsProjectFX new.launch" and choose "Run As", "1 MarsProjectFX new" and proceed. Viola! you are running mars-sim in eclipse.
  
-     Note 1: "MarsProjectFX new.launch" is simply an eclipse configuration launcher. Running it will simply add the "-new" argument/switch when running the main() in MarsProjectFX.java.
+> Note 1: "MarsProjectFX new.launch" is simply an eclipse configuration launcher. Running it will simply add the "-new" argument/switch when running the main() in MarsProjectFX.java.
     
-     Note 2: MarsProjectFX.java should not be run by itself.
+> Note 2: MarsProjectFX.java should not be run by itself.
     
-      Note 3: after you compiled mars-sim under maven, MarsProjectStarter.java and its main() will replace the role of that eclipse launcher to become the main entry point of mar-sim.
+> Note 3: after you compiled mars-sim under maven, MarsProjectStarter.java and its main() will replace the role of that eclipse launcher to become the main entry point of mar-sim.
     
  ![MarsProjectFXnewlaunch](https://github.com/mars-sim/mars-sim/wiki/images/MarsProjectFXnewlaunch.png)    
