@@ -27,7 +27,7 @@ OR
 
 ### APPROACH 1 (the quickest)
 
-Alternatively, you may prefer to use e(fx)clipse with subversion, subclipse and m2eclipse plugins already integrated to work correctly for MSP without having to trudged through tedious steps in Approach 1 & 2.
+Use e(fx)clipse with subclipse and m2eclipse already pre-installed without having to trudge through tedious steps in Approach 2 & 3.
 
 1. Go to <http://downloads.efxclipse.bestsolution.at/downloads/nightly/sdk/> and download the platform OS version of your choice.
 
@@ -40,7 +40,7 @@ For Windows OS, you may want to download eclipse-SDK-4.6.0-win32-x86_64-distro-2
  
 ### APPROACH 2
  
- 1. Download your preferred Eclipse package for your platform at https://www.eclipse.org/downloads/. "Eclipse IDE for Java Developers" is the most lightweight package. However you may prefer "Eclipse IDE for Java EE Developers" instead as it comes with m2e preinstalled. 
+ 1. Download your preferred Eclipse package for your platform at https://www.eclipse.org/downloads/. "Eclipse IDE for Java Developers" is the most lightweight package. However you may prefer "Eclipse IDE for Java EE Developers" instead as it comes with m2e and Web Tools preinstalled. In this case, you only need to install Subclipse.
   
  2. Unzip to a desired directory in your hard drive. Click eclipse.exe to start eclipse. Define the location of your workspace.
  
@@ -61,9 +61,9 @@ For Windows OS, you may want to download eclipse-SDK-4.6.0-win32-x86_64-distro-2
     
     ![subclipse](https://github.com/mars-sim/mars-sim/wiki/images/subclipse.png)
     
-       b. Maven Integration for Eclipse (m2e): http://download.eclipse.org/technology/m2e/releases/1.7/
+       b. Maven Integration for Eclipse (m2e): http://download.eclipse.org/technology/m2e/releases/1.7/ (already pre-installed if you use Eclipse IDE for Java EE Developers)
         
-        Note: you may prefer to go to http://download.eclipse.org/technology/m2e/releases/ to look for the most current version or the version of your choice.
+> Note: you may prefer to go to http://download.eclipse.org/technology/m2e/releases/ to look for the most current version or the version of your choice.
 
     
     ![m2e170](https://github.com/mars-sim/mars-sim/wiki/images/m2e170.png)
@@ -91,9 +91,9 @@ For Windows OS, you may want to download eclipse-SDK-4.6.0-win32-x86_64-distro-2
   ![SVN300Marketplace](https://github.com/mars-sim/mars-sim/wiki/images/SVN300Marketplace.png)
   
 
-### Check out "mars-sim" project
+### Checking Out 
 
-Regardless the approach you have used above, you will need to check out mars-sim in SVN and import its mavenized version:
+Regardless the approach you have selected above, you will need to check out mars-sim in SVN and import its mavenized version:
 
 1. At the top menu, choose "Window", "Perspective", "Open Perspective", "Other" and choose "SVN Repository Exploring" in order to open up a SVN Repositories side panel. 
 2. Click the icon button with tooltip showing "Add SVN Repository". In the dialog box, at the "Url" textfield, type in <http://svn.code.sf.net/p/mars-sim/code> and click Finish to proceed.  
@@ -115,8 +115,8 @@ Regardless the approach you have used above, you will need to check out mars-sim
  
 > Note 1: "MarsProjectFX new.launch" is simply an eclipse configuration launcher. Running it will simply add the "-new" argument/switch when running the main() in MarsProjectFX.java.
     
-> Note 2: MarsProjectFX.java should not be run by itself.
+> Note 2: MarsProjectFX.java should NOT be run by itself because it requires the use of arguments to be executed properly.
     
-> Note 3: after you compiled mars-sim under maven, MarsProjectStarter.java and its main() will replace the role of that eclipse launcher to become the main entry point of mar-sim.
+> Note 3: If you compile mars-sim under maven, MarsProjectStarter.java will be executed. Eclipse launcher is NOT needed as  entry point of running mar-sim. In this case, go to C:\...\workspace\mars-sim\mars-sim-main\target\ and run the compiled jar file by double clicking it or run "java -jar ___.jar" in the command console to start mars-sim.
     
  ![MarsProjectFXnewlaunch](https://github.com/mars-sim/mars-sim/wiki/images/MarsProjectFXnewlaunch.png)    
