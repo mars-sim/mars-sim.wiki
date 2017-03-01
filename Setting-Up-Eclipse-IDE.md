@@ -4,9 +4,23 @@ This section explains how to check out the Mars Simulation Project from SVN as w
 
 You need the following tools and plugins: 
 
-  * Eclipse IDE/SDK version 4.5.2 / 4.6 or e(fx)clipse 2.3 
-  * Subclipse and/or Subversive (see http://subclipse.tigris.org/ https://eclipse.org/subversive/index.php)
-  * m2eclipse (see http://www.eclipse.org/m2e/)
+  * Eclipse IDE for Java Developers (or Java EE Developers or SDK) version 4.5.x/4.6.x
+  * Maven Integration for Eclipse, m2eclipse (see http://www.eclipse.org/m2e/)
+  * Subclipse or Subversion 
+
+If you prefer Subclipse plug-in providing support for Subversion, 
+* http://subclipse.tigris.org/ 
+* https://dl.bintray.com/subclipse/releases/subclipse/latest/
+
+if you prefer Subversive Team Provider for Eclipse instead of Subclipse, 
+see http://www.eclipse.org/subversive/
+* version 4.0 uses SVN Kit 1.9.x : https://dl.bintray.com/subclipse/archive/release/1.12.x/ 
+OR 
+* version 3.0 uses SVN Kit 1.8 : http://eclipse.tmatesoft.com/svnkit/1.8.x/
+
+Note 1: both Subclipse and Subersive Team Provider make use of SVN Kit (https://en.wikipedia.org/wiki/SVNKit).
+
+Note 2: e(fx)clipse 2.4.x (http://downloads.efxclipse.bestsolution.at/downloads/nightly/sdk/) has Subclipse/SVNKit and m2e already pre-installed and may save a lot of hassle in setting things up for Java developer.
 
 ## Step-by-Step Instructions
 
