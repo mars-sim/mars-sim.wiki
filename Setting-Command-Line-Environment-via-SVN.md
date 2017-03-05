@@ -2,7 +2,9 @@
 
 ## (1) Required Development Software
 
-The Mars Simulation Project requires the following software for checking out, building, and running from the command line: 
+As of 3.1.0-p6, Mars Simulation Project has switched the repository from Sourceforge(SF)'s SVN to GitHub(GH)'s Git. 
+
+At the minimum, mars-sim requires the following software for checking out, building, and running from the command line: 
 
  a. A Java SE Development Kit version 8u77 or higher. [OpenJDK](http://openjdk.java.net/) or [Oracle's JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) should work fine. 
  
@@ -12,15 +14,13 @@ The Mars Simulation Project requires the following software for checking out, bu
  
  c. [Maven](http://maven.apache.org/) version 3.0 or newer. 
 
- d. [Git](https://help.github.com/articles/set-up-git/)
+ d.  GitHub's [Git](https://help.github.com/articles/set-up-git/)
 
 ## (2) Checking out from GitHub's Repository via SVN Client
 
 a. If you are a developer on the project and have read/write access to the code repository, you can check the code out the code as follows: 
     
 > svn co https://github.com/mars-sim/mars-sim-git
-
-Note: more info on checking out the project from GH repository via SVN can be found [here](https://help.github.com/articles/support-for-subversion-clients/). 
 
 ## (3) Building and Running mars-sim 
 
@@ -78,5 +78,7 @@ ii.  Add new features and bug fixes
 iii.  To commit the changes in your local checked-out copy of the project back into the repository, type: 
     
     svn commit -m 'svn commit test 1'
+
+Note: see GH's help on [Support for Subversion clients](https://help.github.com/articles/support-for-subversion-clients/). 
 
 Note : for more information on using subversion, see [Version Control with Subversion](http://svnbook.red-bean.com/en/1.7/). 
