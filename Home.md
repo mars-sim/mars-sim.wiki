@@ -30,7 +30,7 @@ C. Project Development
 
 1. [[Development Roadmap|Road Map]]
 1. [[Setting Command Line Environment|Setting Command Line Environment]]
-1. [[Setting Up Eclipse IDE|Setting Up Eclipse IDE]]
+1. [[Setting Up Eclipse IDE via SVN Client|Setting Up Eclipse IDE via SVN Client]]
 1. [[Translation|Translation]]
 1. [[UML Diagrams|UML Diagrams]]
 1. [[Miscellaneous|Miscellaneous]]
