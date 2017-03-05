@@ -1,6 +1,6 @@
-# Setting Up Eclipse IDE
+# Setting Up Eclipse IDE via SVN Client
 
-This section explains how to check out the Mars Simulation Project from SVN as well as showing the steps of getting the Eclipse IDE configured.
+This section explains how to configure and check out the Mars Simulation Project via the Eclipse IDE using SVN client.
 
 You need the following tools and/or plugins: 
 
@@ -100,8 +100,6 @@ Regardless the approach you have selected above, you will need to check out mars
  3. Click on right arrow head to open up the repository. Click on "trunk". Highlight "mars-sim". Right-click "mars-sim" to open a pop-up menu. Choose "Checkout" and click Finish to proceed.
 
 > Note: if "Check out as Maven project..." is available as an option in the popup menu in your version of Eclipse, choose it instead of "Checkout". This will save you from having to perform steps 6-8 manually.
-
- ![Checkout](https://github.com/mars-sim/mars-sim/wiki/images/Checkout.png) 
  4. Look for Java or Java EE Perspective under Window, Choose Perspective > Open Perspective > Other. In the popup panel called "Open Perspective", choose Java (default) to open the Project/Package Explorer.
   ![Other](https://github.com/mars-sim/mars-sim/wiki/images/Other.png)   
   ![JavaPerspective](https://github.com/mars-sim/mars-sim/wiki/images/JavaPerspective.png) 
