@@ -45,11 +45,15 @@ e. Alternatively, you may want to see the logging statements in the console by t
 
 A. Get the trunk branch and make a copy of the git on your hard drive. The Subversion bridge maps trunk to the Git HEAD branch (which is usually master). Type:
 
-   [...]
+   git clone https://github.com/mars-sim/mars-sim.git
+
+   git pull origin master
+
+   git branch mars-sim
 
 Note: step A above only needs to be done once
 
-B. If other developers commit changes recently
+B. If other developers have committed changes recently
 
 i. Get an empty checkout of the branches directory where all of the non-HEAD branches live and making feature branches :
 
