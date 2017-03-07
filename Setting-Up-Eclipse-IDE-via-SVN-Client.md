@@ -63,12 +63,9 @@ For Windows OS, you may want to download eclipse-SDK-4.6.0-win32-x86_64-distro-2
  4b. Maven Integration for Eclipse (m2e): http://download.eclipse.org/technology/m2e/releases/1.7/ (already pre-installed if you use Eclipse IDE for Java EE Developers)
         
 > Note 5: you may prefer to go to http://download.eclipse.org/technology/m2e/releases/ to look for the most current version or the version of your choice.
-  
 ![m2e170](https://github.com/mars-sim/mars-sim/wiki/images/m2e170.png)
-
- 5. For each software, the update manager calculates its dependencies and offers you a list of features to install. Depending on your eclipse setup, when installing Subclipse, some other components of subversion may be required. 
-  
- 6. Select the needed item and click the 'Next >' button. 
+ 5. For each software, the update manager calculates its dependencies and offers you a list of features to install. Depending on your eclipse setup, when installing Subclipse, some other components of subversion may be required.
+ 6. Select the needed item and click the 'Next >' button.
 
 ### APPROACH 3
 
