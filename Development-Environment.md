@@ -1,7 +1,7 @@
 # Development Environment
 
 A. Command Line :
-* [[Using Git|Setting Command Line Environment via Git]]
+* [[Using Git|Setting Command Line Environment using Git]]
 * [[via SVN|Setting Command Line Environment via SVN]]
 
 B. Eclipse IDE :
