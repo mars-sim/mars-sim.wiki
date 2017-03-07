@@ -54,14 +54,13 @@ For Windows OS, you may want to download eclipse-SDK-4.6.0-win32-x86_64-distro-2
      
     ![Workwith](https://github.com/mars-sim/mars-sim/wiki/images/Workwith.png)   
     
-       a. Subclipse: https://dl.bintray.com/subclipse/releases/subclipse/latest/ or http://subclipse.tigris.org/update_1.12.x
+ 4a. Subclipse: https://dl.bintray.com/subclipse/releases/subclipse/latest/ or http://subclipse.tigris.org/update_1.12.x
         
 > Note: you may prefer to go to https://github.com/subclipse/subclipse/wiki to look for the most current version or the version of your choice.
         
-    
 ![subclipse](https://github.com/mars-sim/mars-sim/wiki/images/subclipse.png)
     
-       b. Maven Integration for Eclipse (m2e): http://download.eclipse.org/technology/m2e/releases/1.7/ (already pre-installed if you use Eclipse IDE for Java EE Developers)
+ 4b. Maven Integration for Eclipse (m2e): http://download.eclipse.org/technology/m2e/releases/1.7/ (already pre-installed if you use Eclipse IDE for Java EE Developers)
         
 > Note: you may prefer to go to http://download.eclipse.org/technology/m2e/releases/ to look for the most current version or the version of your choice.
 
