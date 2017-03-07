@@ -16,13 +16,19 @@ At the minimum, mars-sim requires the following software for checking out, build
 
 ## (2) Checking out from GitHub's Repository
 
-a. If you are a developer on the project and have read/write access to the code repository, you can check the code out the code as follows: 
-    
-> git checkout https://github.com/mars-sim/mars-sim.git
+A. The url for the current codebase is at https://github.com/mars-sim/mars-sim.git
+
+B. Get the trunk branch and make a copy of the git on your hard drive. The Subversion bridge maps trunk to the Git HEAD branch (which is usually master). Type:
+
+   git clone https://github.com/mars-sim/mars-sim.git
+
+   git pull origin master
+
+   git branch mars-sim
+
+Note: the step above needs to be done only once.
 
 ## (3) Building and Running mars-sim 
-
-### Method 1
 
 a. From the directory in which you checked out the Mars Simulation Project code, go to the "mars-sim" subdirectory. 
     
@@ -43,17 +49,7 @@ e. Alternatively, you may want to see the logging statements in the console by t
 
 ## (4) Working with the Subversion Code Repository
 
-A. Get the trunk branch and make a copy of the git on your hard drive. The Subversion bridge maps trunk to the Git HEAD branch (which is usually master). Type:
-
-   git clone https://github.com/mars-sim/mars-sim.git
-
-   git pull origin master
-
-   git branch mars-sim
-
-Note: step A above only needs to be done once
-
-B. If other developers have committed changes recently
+A. If other developers have committed changes recently
 
 i. Get an empty checkout of the branches directory where all of the non-HEAD branches live and making feature branches :
 
@@ -67,7 +63,7 @@ iii. To see what files are different from your local checked-out copy of the pro
     
     git status
 
-C. If you want to commit changes 
+B. If you want to commit changes 
 
 i. Get an empty checkout of the branches directory where all of the non-HEAD branches live and making feature branches :
 
