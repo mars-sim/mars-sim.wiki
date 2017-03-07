@@ -59,14 +59,14 @@ For Windows OS, you may want to download eclipse-SDK-4.6.0-win32-x86_64-distro-2
 > Note: you may prefer to go to https://github.com/subclipse/subclipse/wiki to look for the most current version or the version of your choice.
         
     
-    ![subclipse](https://github.com/mars-sim/mars-sim/wiki/images/subclipse.png)
+![subclipse](https://github.com/mars-sim/mars-sim/wiki/images/subclipse.png)
     
        b. Maven Integration for Eclipse (m2e): http://download.eclipse.org/technology/m2e/releases/1.7/ (already pre-installed if you use Eclipse IDE for Java EE Developers)
         
 > Note: you may prefer to go to http://download.eclipse.org/technology/m2e/releases/ to look for the most current version or the version of your choice.
 
     
-    ![m2e170](https://github.com/mars-sim/mars-sim/wiki/images/m2e170.png)
+![m2e170](https://github.com/mars-sim/mars-sim/wiki/images/m2e170.png)
     
 
  5. For each software, the update manager calculates its dependencies and offers you a list of features to install. Depending on your eclipse setup, when installing Subclipse, some other components of subversion may be required. 
@@ -97,6 +97,9 @@ Regardless the approach you have selected above, you will need to check out mars
 
  1. At the top menu, choose "Window", "Perspective", "Open Perspective", "Other" and choose "SVN Repository Exploring" in order to open up a SVN Repositories side panel. 
  2. Click the icon button with tooltip showing "Add SVN Repository". In the dialog box, at the "Url" textfield, type in https://github.com/mars-sim/mars-sim.git
+
+> Note : the Old SF SVN repo at https://svn.code.sf.net/p/mars-sim/code will be closed. Please switch to GH's repo at https://github.com/mars-sim/mars-sim.git
+
  3. Click on right arrow head to open up the repository. Click on "trunk". Highlight "mars-sim". Right-click "mars-sim" to open a pop-up menu. Choose "Checkout" and click Finish to proceed.
 
 > Note: if "Check out as Maven project..." is available as an option in the popup menu in your version of Eclipse, choose it instead of "Checkout". This will save you from having to perform steps 6-8 manually.
