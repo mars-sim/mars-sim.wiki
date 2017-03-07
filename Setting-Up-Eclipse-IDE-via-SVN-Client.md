@@ -86,13 +86,13 @@ We highly recommend using e(fx)clipse with subclipse and m2eclipse already pre-i
 
 Regardless the approach you have selected above, you will need to check out mars-sim in SVN and import its mavenized version:
 
-1.  At the top menu, choose "Window", "Perspective", "Open Perspective", "Other" and choose "SVN Repository Exploring" in order to open up a SVN Repositories side panel. 
-1.  Click the icon button with tooltip showing "Add SVN Repository". In the dialog box, at the "Url" textfield, type in 
-1. > https://github.com/mars-sim/mars-sim.git
+1. At the top menu, choose "Window", "Perspective", "Open Perspective", "Other" and choose "SVN Repository Exploring" in order to open up a SVN Repositories side panel. 
+1. Click the icon button with tooltip showing "Add SVN Repository". In the dialog box, at the "Url" textfield, type in 
+> https://github.com/mars-sim/mars-sim.git.
 
 > Note 7: the Old SF SVN repo at https://svn.code.sf.net/p/mars-sim/code will be closed. Please switch to GH's repo at https://github.com/mars-sim/mars-sim.git.
 
-1.  Click on right arrow head to open up the repository. Click on "trunk". Highlight "mars-sim". Right-click "mars-sim" to open a pop-up menu. Choose "Checkout" and click Finish to proceed.
+1. Click on right arrow head to open up the repository. Click on "trunk". Highlight "mars-sim". Right-click "mars-sim" to open a pop-up menu. Choose "Checkout" and click Finish to proceed.
 
 > Note 8: if "Check out as Maven project..." is available as an option in the popup menu in your version of Eclipse, choose it instead of "Checkout". This will save you from having to perform steps 6-8 manually.
 
