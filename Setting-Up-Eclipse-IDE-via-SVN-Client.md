@@ -52,28 +52,27 @@ For Windows OS, you may want to download eclipse-SDK-4.6.0-win32-x86_64-distro-2
  
  4. Type in the following 2 urls at the textfield "Work with:" and click Add to look for these 2 required items
      
-    ![Workwith](https://github.com/mars-sim/mars-sim/wiki/images/Workwith.png)   
+  ![Workwith](https://github.com/mars-sim/mars-sim/wiki/images/Workwith.png)   
     
  a. Subclipse: https://dl.bintray.com/subclipse/releases/subclipse/latest/ or http://subclipse.tigris.org/update_1.12.x
         
 > Note 4: you may prefer to go to https://github.com/subclipse/subclipse/wiki to look for the most current version or the version of your choice.
         
-    ![subclipse](https://github.com/mars-sim/mars-sim/wiki/images/subclipse.png)
+  ![subclipse](https://github.com/mars-sim/mars-sim/wiki/images/subclipse.png)
     
  b. Maven Integration for Eclipse (m2e): http://download.eclipse.org/technology/m2e/releases/1.7/ (already pre-installed if you use Eclipse IDE for Java EE Developers)
         
 > Note 5: you may prefer to go to http://download.eclipse.org/technology/m2e/releases/ to look for the most current version or the version of your choice.
         
-    ![m2e170](https://github.com/mars-sim/mars-sim/wiki/images/m2e170.png)
+  ![m2e170](https://github.com/mars-sim/mars-sim/wiki/images/m2e170.png)
 
- 5. For each software, the update manager calculates its dependencies and offers you a list of features to install. Depending on your eclipse setup, when installing Subclipse, some other components of subversion may be required.
- 6. Select the needed item and click the 'Next >' button.
+> Note 6: For each software, the update manager calculates its dependencies and offers you a list of features to install. Depending on your eclipse setup, when installing Subclipse, some other components of subversion may be required. Select the needed item and click the 'Next >' button.
 
 ### APPROACH 3
 
 1. Download your preferred Eclipse package for your platform at https://www.eclipse.org/downloads/. Unzip to a desired directory in your hard drive. Click eclipse.exe to start eclipse. Define the location of your workspace.
   
-2. At the top menu, choose "Help" and "Eclipse Marketplace"
+2. At the top menu, choose "Help" and "Eclipse Marketplace".
   
 3. In Eclipse Marketplace, look for Subclipse 1.10.13 and Maven Integration for Eclipse 1.5 and click install 
 
@@ -82,8 +81,6 @@ For Windows OS, you may want to download eclipse-SDK-4.6.0-win32-x86_64-distro-2
  ![m2eMarketplace](https://github.com/mars-sim/mars-sim/wiki/images/m2eMarketplace.png) 
  
 4. If you want to install "Subversive - SVN Team Provider 3.0.0", instead of Subclipse, you may have to experiment with choosing a compatible subversive connector to make it work. 
-
-
   ![SVN300Marketplace](https://github.com/mars-sim/mars-sim/wiki/images/SVN300Marketplace.png)
   
 
@@ -94,11 +91,12 @@ Regardless the approach you have selected above, you will need to check out mars
  1. At the top menu, choose "Window", "Perspective", "Open Perspective", "Other" and choose "SVN Repository Exploring" in order to open up a SVN Repositories side panel. 
  2. Click the icon button with tooltip showing "Add SVN Repository". In the dialog box, at the "Url" textfield, type in https://github.com/mars-sim/mars-sim.git
 
-> Note 6: the Old SF SVN repo at https://svn.code.sf.net/p/mars-sim/code will be closed. Please switch to GH's repo at https://github.com/mars-sim/mars-sim.git
+> Note 7: the Old SF SVN repo at https://svn.code.sf.net/p/mars-sim/code will be closed. Please switch to GH's repo at https://github.com/mars-sim/mars-sim.git
 
  3. Click on right arrow head to open up the repository. Click on "trunk". Highlight "mars-sim". Right-click "mars-sim" to open a pop-up menu. Choose "Checkout" and click Finish to proceed.
 
-> Note 7: if "Check out as Maven project..." is available as an option in the popup menu in your version of Eclipse, choose it instead of "Checkout". This will save you from having to perform steps 6-8 manually.
+> Note 8: if "Check out as Maven project..." is available as an option in the popup menu in your version of Eclipse, choose it instead of "Checkout". This will save you from having to perform steps 6-8 manually.
+
  4. Look for Java or Java EE Perspective under Window, Choose Perspective > Open Perspective > Other. In the popup panel called "Open Perspective", choose Java (default) to open the Project/Package Explorer.
   ![Other](https://github.com/mars-sim/mars-sim/wiki/images/Other.png)   
   ![JavaPerspective](https://github.com/mars-sim/mars-sim/wiki/images/JavaPerspective.png) 
@@ -113,10 +111,10 @@ Regardless the approach you have selected above, you will need to check out mars
  9. Your Package Explorer should now have all five modules loaded, in addition to the initial "mars-sim[trunk/mars-sim]" that you previously checked out from SVN. 
  10. Finally, you are done with the setup. To run mars-sim in eclipse, open the "mar-sim-main" module and right click on "MarsProjectFX new.launch" and choose "Run As", "1 MarsProjectFX new" and proceed. Viola! you are running mars-sim in eclipse.
  
-> Note 8: "MarsProjectFX new.launch" is simply an eclipse configuration launcher. Running it will simply add the "-new" argument/switch when running the main() in MarsProjectFX.java.
+> Note 9: "MarsProjectFX new.launch" is simply an eclipse configuration launcher. Running it will simply add the "-new" argument/switch when running the main() in MarsProjectFX.java.
     
-> Note 9: MarsProjectFX.java should NOT be run by itself because it requires the use of arguments to be executed properly.
+> Note 10: MarsProjectFX.java should NOT be run by itself because it requires the use of arguments to be executed properly.
     
-> Note 10: If you compile mars-sim under maven, MarsProjectStarter.java will be executed. Eclipse launcher is NOT needed as  entry point of running mar-sim. In this case, go to C:\...\workspace\mars-sim\mars-sim-main\target\ and run the compiled jar file by double clicking it or run "java -jar ___.jar" in the command console to start mars-sim.
+> Note 11: If you compile mars-sim under maven, MarsProjectStarter.java will be executed. Eclipse launcher is NOT needed as  entry point of running mar-sim. In this case, go to C:\...\workspace\mars-sim\mars-sim-main\target\ and run the compiled jar file by double clicking it or run "java -jar ___.jar" in the command console to start mars-sim.
     
  ![MarsProjectFXnewlaunch](https://github.com/mars-sim/mars-sim/wiki/images/MarsProjectFXnewlaunch.png)    
