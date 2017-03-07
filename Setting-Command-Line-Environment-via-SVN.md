@@ -26,6 +26,7 @@ B. Get the trunk branch and make a copy of the git on your hard drive. The Subve
     cd mars-sim.git
     svn up trunk
 
+Note: the step above needs to be done only once.
 
 ## (3) Building and Running mars-sim
 
