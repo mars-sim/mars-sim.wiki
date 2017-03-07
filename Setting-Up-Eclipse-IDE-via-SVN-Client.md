@@ -27,13 +27,11 @@ OR
 
 ### APPROACH 1 (the quickest)
 
-Use e(fx)clipse with subclipse and m2eclipse already pre-installed without having to trudge through tedious steps in Approach 2 & 3.
+ 1. Use e(fx)clipse with subclipse and m2eclipse already pre-installed without having to trudge through tedious steps in Approach 2 & 3.
 
-1. Go to <http://downloads.efxclipse.bestsolution.at/downloads/nightly/sdk/> and download the platform OS version of your choice.
+ a. Go to <http://downloads.efxclipse.bestsolution.at/downloads/nightly/sdk/> and download the platform OS version of your choice. For Windows OS, you may want to download eclipse-SDK-4.6.0-win32-x86_64-distro-2.3.0-SNAPSHOT.zip
 
-For Windows OS, you may want to download eclipse-SDK-4.6.0-win32-x86_64-distro-2.3.0-SNAPSHOT.zip
-
-2. Unzip to a desired directory in your hard drive. Click eclipse.exe to start e(fx)clipse. Define the location of your workspace.
+ 2. Unzip to a desired directory in your hard drive. Click eclipse.exe to start e(fx)clipse. Define the location of your workspace.
 
 > Note 3: as in any customized version of eclipse that is tailored to a specific development environment, certain features may have been disabled. For instance, the Eclipse Marketplace is NOT available in e(fx)clipse.
 
