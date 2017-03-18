@@ -2,13 +2,13 @@
 
 (1). JDK requirement
 
-As of 3.1.0-p6, Mars Simulation Project has switched the repository from Sourceforge(SF)'s SVN to GitHub(GH)'s Git.
+As of 3.1.0-p6, the official repository for mars-sim has been switched from Sourceforge(SF)'s svn to GitHub(GH)'s git.
 
 At the minimum, mars-sim requires Java SE Development Kit version 8u77 or higher. [OpenJDK](http://openjdk.java.net/) or [Oracle's JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) should work fine. 
 
-Note : as of version 3.1.0-p6, OpenJDK/OpenJFK is shown to work in ubuntu. see [discussions]( https://github.com/mars-sim/mars-sim/issues/1)
+Note : as of version 3.1.0-p6, OpenJDK 8 with OpenJFK has been shown to work in ubuntu. see [issue 1]( https://github.com/mars-sim/mars-sim/issues/1)
 
-(2). Approaches 
+(2). Environment 
 
  A. Command Line
 * [[Using Git|Setting Command Line Environment using Git]]
