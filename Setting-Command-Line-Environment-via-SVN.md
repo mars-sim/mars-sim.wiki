@@ -1,18 +1,14 @@
 # Setting Command Line Environment via SVN
 
-## (1) Required Development Software
+## (1) Required tools
 
-As of 3.1.0-p6, Mars Simulation Project has switched the repository from Sourceforge(SF)'s SVN to GitHub(GH)'s Git. 
-
-At the minimum, mars-sim requires the following software for checking out, building, and running from the command line: 
-
- a. A Java SE Development Kit version 8u71 or higher. 
+ a. Java SE Development Kit version 8u71 or higher. 
  
  b. [Subversion](http://subversion.apache.org/) version 1.6 or newer. 
  
  c. [Maven](http://maven.apache.org/) version 3.0 or newer. 
 
- d.  GitHub's [Git](https://help.github.com/articles/set-up-git/)
+ d. GitHub's [Git](https://help.github.com/articles/set-up-git/)
 
 ## (2) Checking out from GitHub's Repository via SVN Client
 
