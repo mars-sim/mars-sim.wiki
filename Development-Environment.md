@@ -8,14 +8,18 @@ At the minimum, mars-sim requires Java SE Development Kit version 8u77 or higher
 
 Note : as of version 3.1.0-p6, OpenJDK/OpenJFK is shown to work in ubuntu. see [discussions]( https://github.com/mars-sim/mars-sim/issues/1)
 
-(2). Approach 
+(2). Approaches 
 
- A. Command Line : 
+ A. Command Line
 * [[Using Git|Setting Command Line Environment using Git]]
 * [[via SVN|Setting Command Line Environment via SVN]]
 
- B. Eclipse IDE :
+ B. Eclipse IDE
 * [[With EGit|Git version control with Eclipse (EGit)]]
 * [[via SVN Client|Setting Up Eclipse IDE via SVN Client]]
+
+ C. IntelliJ IDEA. see https://www.jetbrains.com/idea/
+
+ D. Netbean IDE. see https://netbeans.org/
 
 Note : in all cases, the url for the current GH's repo is https://github.com/mars-sim/mars-sim.git. The old SF's SVN repo at https://svn.code.sf.net/p/mars-sim/code will be closed soon. Please switch to GH's repo asap.
