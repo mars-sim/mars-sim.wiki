@@ -6,7 +6,7 @@ As of 3.1.0-p6, the official repository for mars-sim has been switched from Sour
 
 At the minimum, mars-sim requires Java SE Development Kit version 8u77 or higher. [OpenJDK](http://openjdk.java.net/) or [Oracle's JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) should work fine. 
 
-Note : as of version 3.1.0-p6, OpenJDK 8 with OpenJFK has been shown to work in ubuntu. see [issue 1]( https://github.com/mars-sim/mars-sim/issues/1)
+Note : as of version 3.1.0-p6, OpenJDK 8 with OpenJFX has been shown to work in ubuntu. see [issue 1]( https://github.com/mars-sim/mars-sim/issues/1)
 
 (2). Environment 
 
