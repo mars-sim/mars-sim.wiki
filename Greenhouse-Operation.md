@@ -20,7 +20,7 @@ Then, define the following six characteristics in `crops.xml` for each individua
 * (6) `daily-PAR` : in mole per square meter per day
 
 ### Growth Phases
-EDIT 1 : 31 Mar 2017
+(EDIT 1 : 31 Mar 2017)
 
 There are 14 crop categories :
 * bulbs
@@ -69,10 +69,16 @@ In case of Tubers, instead of using the standard growth phases, we have the foll
 > 					phases.put(8, new Phase(PhaseType.FINISHED, 0.1, 0));
 > 				}
 
-The above code snippet is from CropConfig class, where we define the phases that a Tubers crop (such as "Sweet Potato" and "Yam") has to go through by  percentages of growth. As you can see, the SPROUTING phase is from 0 to 14 % (i.e. 14D above), LEAF_DEVELOPMENT phase is from 15% to 20% (i.e. 5D above). One may compute the MATURING phases to be from 73% to 100%.
+The above code snippet is from CropConfig class, where we define the phases that a Tubers crop (such as "Sweet Potato" and "Yam") has to go through by  percentages of growth. 
+
+As you can see, the SPROUTING phase is from 0 to 14 % (i.e. 14D above), LEAF_DEVELOPMENT phase is from 15% to 20% (i.e. 5D above). 
+
+One may also compute the MATURING phase to be from 73% to 100%. 
+
+At 100%, the crop is good for harvest. 
 
 ### Edible Biomass
-EDIT 1 : 30 Mar 2017
+(EDIT 1 : 30 Mar 2017)
 
 Let's use Taro as the example to illustrate how we derive the edible-biomass,
 
@@ -100,7 +106,7 @@ To obtain the daily harvest mass [g/sqm/day], we divide it by 200 days
 Thus, we arrive at the edible-biomass of 4.7 g/m2/d for Taro
 
 ## Future Modeling 
-EDIT 1 : 31 Mar 2017
+(EDIT 1 : 31 Mar 2017)
 
 MPR Model is a crop model that consists of a set of nonlinear polynomial equations, six for each crop, developed using multivariate polynomial regression (MPR).
 
