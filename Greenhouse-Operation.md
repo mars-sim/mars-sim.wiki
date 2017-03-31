@@ -19,32 +19,6 @@ The following six characteristics are defined in `crops.xml` for each crop
 
 One could research in details of how the crops are grown in real greenhouses on Earth and pick out more interesting parameters for growing crops.
 
-EDIT 1 : 30 Mar 2017
-
-Let's use Taro as the example to illustrate how we derive the edible-biomass,
-
-`<crop name="Taro" growing-time="200.0" crop-category="tubers"`
-	`edible-biomass="4.7" edible-water-content=".706" inedible-biomass=".05" daily-PAR="34.56" />`
-
-First, we obtain the yield from https://en.wikipedia.org/wiki/Taro.
-
-> "The global average yield is 6.2 tones/hectare but varies according to the region. In Asia, average yields reach 12.6 tones/hectare."
-
-We obtain the average tonnages per hectare as follows : 
-
-` (12.6+6.2)/2 T/ha = 9.4 T/ha `
-
-If we convert Tonnes/hectare to gram/square meter.
-
-` 9.4 T/ha = 9400 kg/ha or 940 g/sqm`
-
-For Taro, the average growing-time is 200 days. 
-
-To obtain the daily harvest mass [g/sqm/day], we divide it by 200 days
-
-` 940/200 = 4.7 g/sqm/day`
-
-Thus, we arrive at the edible-biomass of 4.7 g/m2/d for Taro
 
 There are 14 crop categories :
 * bulbs
@@ -76,6 +50,35 @@ In case of Tubers, instead of using the standard growth phases, we have the foll
 * MATURING
 * HARVESTING
 * FINISHED
+
+### Edible Biomass Calculation
+EDIT 1 : 30 Mar 2017
+
+Let's use Taro as the example to illustrate how we derive the edible-biomass,
+
+`<crop name="Taro" growing-time="200.0" crop-category="tubers"`
+	`edible-biomass="4.7" edible-water-content=".706" inedible-biomass=".05" daily-PAR="34.56" />`
+
+First, we obtain the yield from https://en.wikipedia.org/wiki/Taro.
+
+> "The global average yield is 6.2 tones/hectare but varies according to the region. In Asia, average yields reach 12.6 tones/hectare."
+
+We obtain the average tonnages per hectare as follows : 
+
+` (12.6+6.2)/2 T/ha = 9.4 T/ha `
+
+If we convert Tonnes/hectare to gram/square meter.
+
+` 9.4 T/ha = 9400 kg/ha or 940 g/sqm`
+
+For Taro, the average growing-time is 200 days. 
+
+To obtain the daily harvest mass [g/sqm/day], we divide it by 200 days
+
+` 940/200 = 4.7 g/sqm/day`
+
+Thus, we arrive at the edible-biomass of 4.7 g/m2/d for Taro
+
 
 Feel free to discuss with us new ideas in greenhouse farming.
 
