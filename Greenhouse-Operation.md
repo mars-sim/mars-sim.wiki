@@ -57,17 +57,17 @@ In case of Tubers, instead of using the standard growth phases, we have the foll
 * HARVESTING
 * FINISHED
 
-`				} else if (cat == CropCategoryType.TUBERS) {`
-					`phases.put(0, new Phase(PhaseType.INCUBATION, INCUBATION_PERIOD, 0));`
-					`phases.put(1, new Phase(PhaseType.PLANTING, 0.5D, 0));`
-					`phases.put(2, new Phase(PhaseType.SPROUTING, 1D, 14D));`
-					`phases.put(3, new Phase(PhaseType.LEAF_DEVELOPMENT, 1D, 5D));`
-					`phases.put(4, new Phase(PhaseType.TUBER_INITIATION, 1D, 14D));`
-					`phases.put(5, new Phase(PhaseType.TUBER_FILLING, 1D, 40D));`
-					`phases.put(6, new Phase(PhaseType.MATURING, 1D, 27D));`
-					`phases.put(7, new Phase(PhaseType.HARVESTING, 0.75, 0));`
-					`phases.put(8, new Phase(PhaseType.FINISHED, 0.1, 0));`
-				`}`
+`				} else if (cat == CropCategoryType.TUBERS) {
+					phases.put(0, new Phase(PhaseType.INCUBATION, INCUBATION_PERIOD, 0));
+					phases.put(1, new Phase(PhaseType.PLANTING, 0.5D, 0));
+					phases.put(2, new Phase(PhaseType.SPROUTING, 1D, 14D));
+					phases.put(3, new Phase(PhaseType.LEAF_DEVELOPMENT, 1D, 5D));
+					phases.put(4, new Phase(PhaseType.TUBER_INITIATION, 1D, 14D));
+					phases.put(5, new Phase(PhaseType.TUBER_FILLING, 1D, 40D));
+					phases.put(6, new Phase(PhaseType.MATURING, 1D, 27D));
+					phases.put(7, new Phase(PhaseType.HARVESTING, 0.75, 0));
+					phases.put(8, new Phase(PhaseType.FINISHED, 0.1, 0));
+				}`
 
 e.g. we define where each phase is at by the % percent of growth. Therefore, SPROUTING phase is from 0 to 14% (i.e. 14D above) and LEAF_DEVELOPMENT phase is from 15% to 20% (i.e. 5D above) 
 
