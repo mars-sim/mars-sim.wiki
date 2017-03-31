@@ -9,18 +9,25 @@ c. need favorable environmental factor (temperature, amount of light, fertilizer
 d. need work time (maybe modified by stress, skill, etc.) 
 e. need a specialized building to offer protection and control.
 
-The following six characteristics are defined in crops.xml for each crop
-* (1) growing-time: # of sols
-* (2) crop-category : crop type
-* (3) edible-biomass : in tonnes per hectare or gram per square meter per day
-* (4) edible-water-content : in proportion of 1 (1 is 100%)
-* (5) inedible-biomass : in tonnes per hectare
-* (6) daily-PAR : in mole per square meter per day
+The following six characteristics are defined in `crops.xml` for each crop
+* (1) `growing-time` : # of sols
+* (2) `crop-category` : crop type
+* (3) `edible-biomass` : in tonnes per hectare or gram per square meter per day
+* (4) `edible-water-content` : in proportion of 1 (1 is 100%)
+* (5) `inedible-biomass` : in tonnes per hectare
+* (6) `daily-PAR` : in mole per square meter per day
 
 One could research in details of how the crops are grown in real greenhouses on Earth and pick out more interesting parameters for growing crops.
 
-EDIT : 30 Mar 2017
-e.g. In case of Taro, we use the yield data from https://en.wikipedia.org/wiki/Taro, saying "The global average yield is 6.2 tones/hectare but varies according to the region. In Asia, average yields reach 12.6 tones/hectare."
+EDIT 1 : 30 Mar 2017
+
+If we use Taro as the example to illustrate how we derive the edible-biomass,
+`<crop name="Taro" growing-time="200.0" crop-category="tubers"`
+	`edible-biomass="4.7" edible-water-content=".706" inedible-biomass=".05" daily-PAR="34.56" />`
+
+First, we obtain the yield from https://en.wikipedia.org/wiki/Taro.
+
+> "The global average yield is 6.2 tones/hectare but varies according to the region. In Asia, average yields reach 12.6 tones/hectare."
 
 We obtain the average tonnages per hectare as follows : 
 
