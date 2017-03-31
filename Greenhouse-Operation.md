@@ -5,11 +5,11 @@
 In mars-sim, we implement the following crop model : 
 
 First, all food crop
-a. require inputs (crop seed, nutrients, water, co2).
-b. produce outputs (more crop seeds, o2, food, other materials).
-c. need favorable environmental factors (temperature, amount of light, fertilizers and soil condition).
-d. need work time from a settler or a bot (modified by stress, skill, etc.) 
-e. need a specialized building to offer protection and control.
+* a. require inputs (crop seed, nutrients, water, co2).
+* b. produce outputs (more crop seeds, o2, food, other materials).
+* c. need favorable environmental factors (temperature, amount of light, fertilizers and soil condition).
+* d. need work time from a settler or a bot (modified by stress, skill, etc.) 
+* e. need a specialized building to offer protection and control.
 
 Then, define the following six characteristics in `crops.xml` for each individual crop
 * (1) `growing-time` : # of sols
