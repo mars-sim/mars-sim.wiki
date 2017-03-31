@@ -58,7 +58,6 @@ In case of Tubers, instead of using the standard growth phases, we have the foll
 * FINISHED
 
 `				} else if (cat == CropCategoryType.TUBERS) {`
-
 					`phases.put(0, new Phase(PhaseType.INCUBATION, INCUBATION_PERIOD, 0));`
 					`phases.put(1, new Phase(PhaseType.PLANTING, 0.5D, 0));`
 					`phases.put(2, new Phase(PhaseType.SPROUTING, 1D, 14D));`
