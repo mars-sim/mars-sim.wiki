@@ -19,6 +19,8 @@ The following six characteristics are defined in `crops.xml` for each crop
 
 One could research in details of how the crops are grown in real greenhouses on Earth and pick out more interesting parameters for growing crops.
 
+### Growth Phases
+EDIT 1 : 31 Mar 2017
 
 There are 14 crop categories :
 * bulbs
@@ -38,7 +40,11 @@ There are 14 crop categories :
 
 The 'standard' phases of growth are (1) incubation, (2) planting, (3) germination, (4) growing, (5)harvesting, (6) finished. 
 
-Beginning v3.1.0, we also implemented numerous alternative growth phases based on the crop category. This mimics the full life-cycle of a food crop.
+Beginning v3.1.0, we began to implement alternative phenological growth phases (see https://en.wikipedia.org/wiki/Phenology) for each crop category. 
+
+> Phenology is the study of periodic plant and animal life cycle events and how these are influenced by seasonal and interannual variations in climate, as well as habitat factors (such as elevation).
+
+These artificially distinctive phases mimic the fidelity of the life-cycle of a food crop in mars-sim.
 
 In case of Tubers, instead of using the standard growth phases, we have the following 9 phases uniquely defined :
 * INCUBATION
@@ -50,6 +56,19 @@ In case of Tubers, instead of using the standard growth phases, we have the foll
 * MATURING
 * HARVESTING
 * FINISHED
+
+> } else if (cat == CropCategoryType.TUBERS) {
+> 	phases.put(0, new Phase(PhaseType.INCUBATION, INCUBATION_PERIOD, 0));
+> 	phases.put(1, new Phase(PhaseType.PLANTING, 0.5D, 0));
+> 	phases.put(2, new Phase(PhaseType.SPROUTING, 1D, 14D));
+> 	phases.put(3, new Phase(PhaseType.LEAF_DEVELOPMENT, 1D, 5D));
+> 	phases.put(4, new Phase(PhaseType.TUBER_INITIATION, 1D, 14D));
+> 	phases.put(5, new Phase(PhaseType.TUBER_FILLING, 1D, 40D));
+> 	phases.put(6, new Phase(PhaseType.MATURING, 1D, 27D));
+> 	phases.put(7, new Phase(PhaseType.HARVESTING, 0.75, 0));
+> 	phases.put(8, new Phase(PhaseType.FINISHED, 0.1, 0));
+
+e.g. we define where each phase is at by the % percent of growth. Therefore, SPROUTING phase is from 0 to 14% (i.e. 14D above) and LEAF_DEVELOPMENT phase is from 15% to 20% (i.e. 5D above) 
 
 ### Edible Biomass Calculation
 EDIT 1 : 30 Mar 2017
