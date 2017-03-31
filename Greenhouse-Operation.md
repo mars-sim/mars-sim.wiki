@@ -21,7 +21,8 @@ One could research in details of how the crops are grown in real greenhouses on 
 
 EDIT 1 : 30 Mar 2017
 
-If we use Taro as the example to illustrate how we derive the edible-biomass,
+Let's use Taro as the example to illustrate how we derive the edible-biomass,
+
 `<crop name="Taro" growing-time="200.0" crop-category="tubers"`
 	`edible-biomass="4.7" edible-water-content=".706" inedible-biomass=".05" daily-PAR="34.56" />`
 
