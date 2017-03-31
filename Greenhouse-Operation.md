@@ -1,23 +1,23 @@
 ## Greenhouse Operation
 
-In mars-sim, we implement a simplistic crop growth model. 
+### Crop Model
 
-In general, all food crop
+In mars-sim, we implement the following crop model : 
+
+First, all food crop
 a. require inputs (crop seed, nutrients, water, co2).
 b. produce outputs (more crop seeds, o2, food, other materials).
-c. need favorable environmental factor (temperature, amount of light, fertilizers and soil condition).
-d. need work time (maybe modified by stress, skill, etc.) 
+c. need favorable environmental factors (temperature, amount of light, fertilizers and soil condition).
+d. need work time from a settler or a bot (modified by stress, skill, etc.) 
 e. need a specialized building to offer protection and control.
 
-The following six characteristics are defined in `crops.xml` for each crop
+Then, define the following six characteristics in `crops.xml` for each individual crop
 * (1) `growing-time` : # of sols
 * (2) `crop-category` : crop type
 * (3) `edible-biomass` : in tonnes per hectare or gram per square meter per day
 * (4) `edible-water-content` : in proportion of 1 (1 is 100%)
 * (5) `inedible-biomass` : in tonnes per hectare
 * (6) `daily-PAR` : in mole per square meter per day
-
-One could research in details of how the crops are grown in real greenhouses on Earth and pick out more interesting parameters for growing crops.
 
 ### Growth Phases
 EDIT 1 : 31 Mar 2017
@@ -70,7 +70,7 @@ In case of Tubers, instead of using the standard growth phases, we have the foll
 
 e.g. we define where each phase is at by the % percent of growth. Therefore, SPROUTING phase is from 0 to 14% (i.e. 14D above) and LEAF_DEVELOPMENT phase is from 15% to 20% (i.e. 5D above) 
 
-### Edible Biomass Calculation
+### Edible Biomass
 EDIT 1 : 30 Mar 2017
 
 Let's use Taro as the example to illustrate how we derive the edible-biomass,
@@ -98,8 +98,21 @@ To obtain the daily harvest mass [g/sqm/day], we divide it by 200 days
 
 Thus, we arrive at the edible-biomass of 4.7 g/m2/d for Taro
 
+## Future Modeling 
+EDIT 1 : 31 Mar 2017
 
-Feel free to discuss with us new ideas in greenhouse farming.
+MPR Model is a crop model that consists of a set of nonlinear polynomial equations, six for each crop, developed using multivariate polynomial regression (MPR).
+
+The dependent variables for three of the six MPR equations are the relative growth rates of 
+(a) total dry mass prior to formation of yield bearing organs, 
+(b) total dry mass after the formation of yield bearing organs, and 
+(c) yield dry mass.
+
+The independent variables used in each equation include the average PPF, T, and CO2 values (averaged from planting date up to the current time increment t), and the total or yield dry mass at t-1.
+
+The model-based predictive controller adjusts light intensity, atmospheric/elevated atmospheric carbon dioxide concentration, photosynthetic photon flux (PPF), average daily air temperature (T).
+
+see details at  http://www.usmarc.usda.gov/sp2UserFiles/ad_hoc/12755100FullTextPublicationspdf/Publications/fleisher/modelingcontrol2001.pdf
 
 ## Reference :
 1. Crop Production for Advanced Life Support Systems, P.18 Table 6, 8-11-2006
