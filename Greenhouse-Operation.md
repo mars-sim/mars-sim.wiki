@@ -67,6 +67,7 @@ In case of Tubers, instead of using the standard growth phases, we have the foll
 					`phases.put(6, new Phase(PhaseType.MATURING, 1D, 27D));`
 					`phases.put(7, new Phase(PhaseType.HARVESTING, 0.75, 0));`
 					`phases.put(8, new Phase(PhaseType.FINISHED, 0.1, 0));`
+				`}`
 
 e.g. we define where each phase is at by the % percent of growth. Therefore, SPROUTING phase is from 0 to 14% (i.e. 14D above) and LEAF_DEVELOPMENT phase is from 15% to 20% (i.e. 5D above) 
 
