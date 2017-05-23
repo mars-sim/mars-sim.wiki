@@ -18,6 +18,8 @@ Note : as of version 3.1.0-p6, OpenJDK 8 with OpenJFX has been shown to work in 
 * [[With EGit|Git version control with Eclipse (EGit)]]
 * [[via SVN Client|Setting Up Eclipse IDE via SVN Client]]
 
+Note: in order to avoid reporting changes due to # of white spaces in Eclipse. Check the box "Ignore white space" under the pull down menu `windows | preferences | General | Compare/Patch` so that Eclipse may ignore line-endings and white space changes.
+
  C. IntelliJ IDEA. see https://www.jetbrains.com/idea/
 
  D. Netbean IDE. see https://netbeans.org/
