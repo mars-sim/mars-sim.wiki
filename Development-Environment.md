@@ -37,6 +37,7 @@ Note: in order to avoid reporting changes due to # of white spaces in Eclipse. C
 
 ### D. Netbean IDE. see https://netbeans.org/
 
-### E. Codacy code review, see https://www.codacy.com/app/mokun/mars-sim/dashboard?bid=4569479 
-
 > Note : in all cases, the url for the current GH's repo is https://github.com/mars-sim/mars-sim.git. The old SF's SVN repo at https://svn.code.sf.net/p/mars-sim/code will be closed soon. Please switch to GH's repo asap.
+
+
+
