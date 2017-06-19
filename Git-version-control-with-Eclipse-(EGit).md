@@ -6,6 +6,6 @@ You need the following tools and/or plugins:
 
 1. Eclipse IDE for Java Developers (or Java EE Developers or SDK) version 4.5.x/4.6.x/4.7.x
 
-2. Maven Integration for Eclipse (m2e) - see http://www.eclipse.org/m2e/. [m2e Eclipse Plug-in](http://download.eclipse.org/technology/m2e/releases)
+2. m2e Eclipse Plug-in at http://download.eclipse.org/technology/m2e/releases. see Maven Integration for Eclipse at http://www.eclipse.org/m2e/
 
-3. EGit - see http://www.eclipse.org/egit/. [EGit Eclipse Plug-in](http://download.eclipse.org/egit/updates
+3. EGit Eclipse Plug-in at http://www.eclipse.org/egit/. see more at http://download.eclipse.org/egit/updates
