@@ -1,6 +1,6 @@
 # Development Environment
 
-(1). JDK requirement
+## (1). JDK requirement
 
 A. Binaries
 
@@ -21,7 +21,7 @@ b. https://github.com/hgomez/obuildfactory/wiki/How-to-build-and-package-OpenJDK
 c. https://github.com/dmlloyd/openjdk for various branches of openJDK.
 
 
-(2). Environment 
+## (2). Environment 
 
  A. Command Line
 * [[Using Git|Setting Command Line Environment using Git]]
