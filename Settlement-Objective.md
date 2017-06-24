@@ -13,11 +13,13 @@ There are six types of objectives available :
 
 Changing a settlement objective will affect how the GoodsManager calculate the VP of various resources, thereby affecting the priority of manufacturing, food production and crop farming in that settlement.
 
-In version after 3.1.0, we may : 
+In version after 3.1.0, we may add : 
 
-* Add how the commander/mayor may weight in deciding/approving the direction of where the settlement is going.
-* Add the bias of the leadership. e.g. if the commander and the majority of folks in that settlement are researchers, they would probably want the settlement to grow into a research park or district, etc.
-* Add how settlements should have different objectives. If a simulation has numerous settlements, they would not just trade but also help out one another in some tangible ways (such as exchanging experts in a certain field to get passed a research or manufacturing hurdle) as each settlement becomes uniquely important at what it can offer on Mars.
+* how the commander/mayor may weight in deciding/approving the direction of where the settlement is going.
+
+* the bias of the leadership. e.g. if the commander and the majority of folks in that settlement are researchers, they would be more inclined to have the settlement growing into a research park or district, etc.
+
+* how settlements should have a diversity objectives on Mars, especially if a simulation has numerous settlements. A diversity of objectives would promote trade between settlements. These settlements will help out one another in some tangible ways (such as exchanging experts in a certain field to get passed a research or manufacturing hurdle) as each settlement becomes uniquely important in what it can offer on Mars.
 
 In future, starting a new "Construction Missions" should be based on a large goal in mind and that goals should be brought to a town hall meeting for discussion
 
