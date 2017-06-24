@@ -2,29 +2,28 @@
 
 ## (1). JDK requirement
 
-### A. Binaries
+### A. Compiled Binaries
 
-Use Oracle's Java 8 JDK or the open source version of openJDK/openJFX.
+Use either [Oracle's JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or its open source version, namely, [OpenJDK](http://openjdk.java.net/) with openJFX.
 
-see https://github.com/alexkasko/openjdk-unofficial-builds for installers on various platform or compiled openJDK/openJFX binaries.
+Choose one of these older [installers](https://github.com/alexkasko/openjdk-unofficial-builds) on various platform or compiled openJDK/openJFX binaries.
 
-As of 3.1.0-p6, the official repository for mars-sim has been switched from Sourceforge(SF)'s svn to GitHub(GH)'s git.
+At the minimum, mars-sim requires Java SE Development Kit version 8u77 or higher. 
 
-At the minimum, mars-sim requires Java SE Development Kit version 8u77 or higher. [OpenJDK](http://openjdk.java.net/) or [Oracle's JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) should work fine. 
+> NOTE : as of version 3.1.0-p6, OpenJDK 8 with OpenJFX has been shown to work in ubuntu. see [issue 1](https://github.com/mars-sim/mars-sim/issues/1)
 
-> Note : as of version 3.1.0-p6, OpenJDK 8 with OpenJFX has been shown to work in ubuntu. see [issue 1](https://github.com/mars-sim/mars-sim/issues/1)
+### B. Building binaries from source
 
-### B. Building from source
-
-a. Oracle's instruction in https://wiki.openjdk.java.net/display/OpenJFX/Building+OpenJFX
-b. https://github.com/hgomez/obuildfactory/wiki/How-to-build-and-package-OpenJDK-8-with-OpenJFX-on-Linux
-c. https://github.com/dmlloyd/openjdk for various branches of openJDK.
-
+* Oracle's [instruction](https://wiki.openjdk.java.net/display/OpenJFX/Building+OpenJFX)
+* [obuildfactory](https://github.com/hgomez/obuildfactory/wiki/How-to-build-and-package-OpenJDK-8-with-OpenJFX-on-Linux)
+* David M. Lloyd's [compilations](https://github.com/dmlloyd/openjdk) of various OpenJDK branches
 
 ## (2). Tools
 
 We use Maven as the Java build tool. Gradle is NOT being utilized as of 3.1.0-p7. See the GuiGarage's [comments](http://www.guigarage.com/my-thoughts-about-java-build-tools/) on Maven versus Gradle. Also, see this 
 [blog](https://darylmathison.com/2015/04/12/there-is-a-mojo-in-my-dojo-how-to-write-a-maven-plugin/) regarding Maven Plug-in.
+
+> NOTE : as of 3.1.0-p6, the official repository for mars-sim has been switched from Sourceforge(SF)'s svn to GitHub(GH)'s git.
 
 ### A. Command Line
 * [[Using Git|Setting Command Line Environment using Git]]
