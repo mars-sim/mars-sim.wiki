@@ -10,8 +10,19 @@ Once these these goals are "approved", the settlers will work together to re-con
 
 We could repurpose the Resupply Tool to allow users to re-configure the settlement in such a way that more "design" elements of their own can be integrated in the look and functions of a settlement.
 
-In or after version 3.08, the commander/mayor should have weight in deciding/approving the direction of where the settlement is going.
+Since 3.1.0-p4, we have introduced choosing the Settlement Objective for each settlement.
+There are six types of objectives available : 
+* Crop Farm
+* Manufacturing
+* Research Center
+* Transportation Hub
+* Trade Town
+* Tourism
 
-If the commander and the majority of folks in that settlement are researchers, they would probably want the settlement to grow into a research park or district, etc.
+Changing a settlement objective will affect how the GoodsManager calculate the VP of various resources, thereby affecting the priority of manufacturing, food production and crop farming in that settlement.
 
-If a simulation has numerous settlements, they would not just trade but also help out one another in some tangible ways (such as exchanging experts in a certain field to get passed a research or manufacturing hurdle) as each settlement becomes uniquely important at what it can offer on Mars.
+In version after 3.1.0, we may : 
+
+* Add how the commander/mayor may weight in deciding/approving the direction of where the settlement is going.
+* Add the bias of the leadership. e.g. if the commander and the majority of folks in that settlement are researchers, they would probably want the settlement to grow into a research park or district, etc.
+* Add how settlements should have different objectives. If a simulation has numerous settlements, they would not just trade but also help out one another in some tangible ways (such as exchanging experts in a certain field to get passed a research or manufacturing hurdle) as each settlement becomes uniquely important at what it can offer on Mars.
