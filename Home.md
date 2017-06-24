@@ -2,14 +2,15 @@
 This is the Wiki home page for the Mars Simulation Project, a free software Java project to create
 a simulation of future human settlement of Mars.
 
-A. Introduction
+
+### A. Introduction
 
 1. [[FAQ (Frequently Asked Questions)|Frequently Asked Questions]]
 1. [[Simulation and Modeling|Simulation and Modeling]]
 1. [[Good to Know|Good to Know]]
 
 
-B. Core Concepts
+### B. Core Concepts
 
 1. [[Building Function|Building Function]]
 1. [[Construction Tree|Construction Tree]]
@@ -25,8 +26,7 @@ B. Core Concepts
 1. [[Weather|Weather]] - simulate weather effects and create a simplified climate modeling
 
 
-
-C. Project Development
+### C. Project Development
 
 1. [[Development Roadmap|Road Map]]
 1. [[Development Environment|Development Environment]]
@@ -36,8 +36,7 @@ C. Project Development
 1. Developer Meeting Logs (not moved, missing??)
 
 
-
-D. New Proposals (to be implemented in future)
+### D. New Proposals (to be implemented in future)
 
 1. [[Better Mapping Tools|Better Mapping Tools]]
 1. [[Communication Channels|Communication Channels]]
@@ -56,4 +55,4 @@ D. New Proposals (to be implemented in future)
 1. [[Other Ideas|Other Ideas]]
 
 
-Note: you may also click directly on any wiki pages listed alphabetically on the right panel.
+> NOTE : you may click directly on a wiki page listed alphabetically on the right panel.
