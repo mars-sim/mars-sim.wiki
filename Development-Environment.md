@@ -12,11 +12,14 @@ At the minimum, mars-sim requires Java SE Development Kit version 8u77 or higher
 
 > NOTE : as of version 3.1.0-p6, OpenJDK 8 with OpenJFX has been shown to work in ubuntu. see [issue 1](https://github.com/mars-sim/mars-sim/issues/1)
 
-### B. Building binaries from source
+### B. Building Binaries from Source
 
 * Oracle's [instruction](https://wiki.openjdk.java.net/display/OpenJFX/Building+OpenJFX)
-* [obuildfactory](https://github.com/hgomez/obuildfactory/wiki/How-to-build-and-package-OpenJDK-8-with-OpenJFX-on-Linux)
-* David M. Lloyd's [compilations](https://github.com/dmlloyd/openjdk) of various OpenJDK branches
+* Latest build at [ojdkbuild](https://github.com/ojdkbuild/ojdkbuild)
+* obuildfactory's [Instructions](https://github.com/hgomez/obuildfactory/wiki/How-to-build-and-package-OpenJDK-8-with-OpenJFX-on-Linux) on how to build and package 
+* David M. Lloyd's automated [compilations](https://github.com/dmlloyd/openjdk) of various OpenJDK branches
+* SkyLandTW's [old 8u60 build (x64)](https://github.com/SkyLandTW/OpenJFX-binary-windows)
+* OpenJDK's [wiki](https://wiki.openjdk.java.net/display/OpenJFX/Building+OpenJFX) for building OpenJFX binaries
 
 ## (2). Tools
 
