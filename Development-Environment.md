@@ -20,6 +20,7 @@ At the minimum, mars-sim requires Java SE Development Kit version 8u77 or higher
 * David M. Lloyd's automated [compilations](https://github.com/dmlloyd/openjdk) of various OpenJDK branches
 * SkyLandTW's [old 8u60 build (x64)](https://github.com/SkyLandTW/OpenJFX-binary-windows)
 * OpenJDK's [wiki](https://wiki.openjdk.java.net/display/OpenJFX/Building+OpenJFX) for building OpenJFX binaries
+* IcedTea's [wiki](http://icedtea.classpath.org/wiki/Main_Page)
 
 ## (2). Tools
 
