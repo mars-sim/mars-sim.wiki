@@ -23,7 +23,7 @@ c. https://github.com/dmlloyd/openjdk for various branches of openJDK.
 
 ## (2). Tools
 
-We use Maven as the Java build tool. Gradle is NOT being utilized as of 3.1.0-p7. See the GuiGarage's [comments] (http://www.guigarage.com/my-thoughts-about-java-build-tools/) on Maven versus Gradle. Also, see this 
+We use Maven as the Java build tool. Gradle is NOT being utilized as of 3.1.0-p7. See the GuiGarage's [comments](http://www.guigarage.com/my-thoughts-about-java-build-tools/) on Maven versus Gradle. Also, see this 
 [blog](https://darylmathison.com/2015/04/12/there-is-a-mojo-in-my-dojo-how-to-write-a-maven-plugin/) regarding Maven Plug-in.
 
 ### A. Command Line
