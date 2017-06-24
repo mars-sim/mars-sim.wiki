@@ -21,7 +21,7 @@ b. https://github.com/hgomez/obuildfactory/wiki/How-to-build-and-package-OpenJDK
 c. https://github.com/dmlloyd/openjdk for various branches of openJDK.
 
 
-## (2). Environment 
+## (2). Tools
 
 ### A. Command Line
 * [[Using Git|Setting Command Line Environment using Git]]
@@ -31,13 +31,24 @@ c. https://github.com/dmlloyd/openjdk for various branches of openJDK.
 * [[With EGit|Git version control with Eclipse (EGit)]]
 * [[via SVN Client|Setting Up Eclipse IDE via SVN Client]]
 
-Note: in order to avoid reporting changes due to # of white spaces in Eclipse. Check the box "Ignore white space" under the pull down menu `windows | preferences | General | Compare/Patch` so that Eclipse may ignore line-endings and white space changes.
+> NOTE : in order to avoid reporting changes due to # of white spaces in Eclipse. Check the box "Ignore white space" under the pull down menu `windows | preferences | General | Compare/Patch` so that Eclipse may ignore line-endings and white space changes.
 
 ### C. IntelliJ IDEA. see https://www.jetbrains.com/idea/
+As of [r4055](https://github.com/mars-sim/mars-sim/commit/2f194b9f24ef4e9f7d5a2ecdbaf06cb686d005b6), the use of IntelliJ has been verified to work well.
+
+> NOTE :
+> A. One must use groovy (already downloaded as a maven dependency)
+> B. in Intellij's Run Configurations, use the following :
+> - Main class : org.mars_sim.msp.javafx.MarsProjectFX
+> - Program Argument : -new
+> - Working directory: C:\[YOUR PATH]mars-sim\mars-sim-main\src\main\java\
+> - Use classpath of module : mars-sim-main
+> - JRE : C:\Program Files\Java\jdk1.8.0_131\jre (or YOUR PATH to JDK)
+
 
 ### D. Netbean IDE. see https://netbeans.org/
 
-> Note : in all cases, the url for the current GH's repo is https://github.com/mars-sim/mars-sim.git. The old SF's SVN repo at https://svn.code.sf.net/p/mars-sim/code will be closed soon. Please switch to GH's repo asap.
+> NOTE : in all cases, the url for the current GH's repo is https://github.com/mars-sim/mars-sim.git. The old SF's SVN repo at https://svn.code.sf.net/p/mars-sim/code will be closed soon. Please switch to GH's repo asap.
 
 
 
