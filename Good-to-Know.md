@@ -26,13 +26,13 @@ If you've like the idea of mars-sim and believe in settling Mars, you may want t
 * [Mars Foundation](http://www.marsfoundation.org/)
 
 ## Book : 
-* Book: "The Case for Mars", by Robert Zubrin
+* ["The Case for Mars"](https://www.amazon.com/Case-Mars-Plan-Settle-Planet/dp/145160811X), by Robert Zubrin. See [wiki](https://en.wikipedia.org/wiki/The_Case_for_Mars)
 
 ## Novel :
-* "Mars trilogy" by Kim Stanley Robinson. (Note : RGB Mars = Red, Green & Blue Mars)
-* "Moving Mars" by Greg Bear
-* "Mars" and "Return to Mars" by Ben Bova
-* "Rainbow Mars" by Larry Niven
+* ["Mars trilogy"](https://www.amazon.com/MARS-TRILOGY-GREEN-BLUE-MARS/dp/B003U8LZBW/) (Red, Green & Blue Mars) and [The Martians](https://www.amazon.com/Martians-Mars-Trilogy-Stanley-Robinson-ebook/dp/B000FBJEME) by Kim Stanley Robinson. 
+* ["Moving Mars"](https://www.amazon.com/Moving-Mars-Greg-Bear-ebook/dp/B00J3EU3VA/) by Greg Bear
+* Ben Bova's [Mars series](https://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Dstripbooks&field-keywords=Ben+Bova%27s+Mars&rh=n%3A283155%2Ck%3ABen+Bova%27s+Mars) : "Mars", "Moonrise", "Moonwar", "Return to Mars"
+* ["Rainbow Mars"](https://www.amazon.com/Rainbow-Mars-Larry-Niven/dp/0312867778/) by Larry Niven
 * ["Accelerando"](http://manybooks.net/titles/strosscother05accelerando-txt.html) by Charles Stross
 
 ## Video/Audo :
