@@ -9,9 +9,9 @@ List of the available space agencies :
 1. Japan Aerospace Exploration Agency (JAXA)
 1. National Aeronautics and Space Administration (NASA)
 1. Roscosmos (RKA)
-1. * Mars Society (MS)
+1. Mars Society (MS) 
  
-Note *: we list Mars Society here among other government sponsored space agency as we honor the work of the Mars Society as a grassroot organization in promoting the humanity's settlement of Mars. 
+Note : The Mars Society are listed among other government sponsored space agency as we honor its grassroot work of promoting the humanity's settlement of Mars. 
 
 Each settlement will have settlers adopting the common first/last names of the specific country of origin suggested by its sponsoring space agency (with the exception of ESA having a total of 22 participating nations).
 
