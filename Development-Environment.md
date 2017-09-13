@@ -22,12 +22,23 @@ At the minimum, mars-sim requires Java SE Development Kit version 8u77 or higher
 * OpenJDK's [wiki](https://wiki.openjdk.java.net/display/OpenJFX/Building+OpenJFX) for building OpenJFX binaries
 * IcedTea's [wiki](http://icedtea.classpath.org/wiki/Main_Page)
 
-## (2). Tools
+## (2). Package Management Tool
 
-We use Maven as the Java build tool. Gradle is NOT being utilized as of 3.1.0-p7. See the GuiGarage's [comments](http://www.guigarage.com/my-thoughts-about-java-build-tools/) on Maven versus Gradle. Also, see this 
-[blog](https://darylmathison.com/2015/04/12/there-is-a-mojo-in-my-dojo-how-to-write-a-maven-plugin/) regarding Maven Plug-in.
+[Maven](http://maven.apache.org/) has been adopted as mars-sim's build tool a few years ago. 
 
-> NOTE : as of 3.1.0-p6, the official repository for mars-sim has been switched from Sourceforge(SF)'s svn to GitHub(GH)'s git.
+Maven is used for running the junit tests, handling dependencies, creating .class files and generating the jars.
+
+Note that depending on our need, we may switch to Gradle in future if Maven is inadequate. 
+
+See the GuiGarage's [comments](http://www.guigarage.com/my-thoughts-about-java-build-tools/) on Maven versus Gradle. 
+
+Also, see this [blog](https://darylmathison.com/2015/04/12/there-is-a-mojo-in-my-dojo-how-to-write-a-maven-plugin/) regarding Maven Plug-in.
+
+## (3). Repository
+
+As of 3.1.0-p6, the official repository for mars-sim has been switched from SVN on Sourceforge to Git on GitHub.
+
+## (4). IDE
 
 ### A. Command Line
 * [[Using Git|Setting Command Line Environment using Git]]
