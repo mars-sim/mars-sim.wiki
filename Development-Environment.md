@@ -1,8 +1,8 @@
-# Development Environment
+# Development Environment Setup
 
-## (1). JDK requirement
+## (1). JDK Requirement
 
-### A. Compiled Binaries
+### A. Compiled Java Binaries
 
 Use either [Oracle's JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or its open source version, namely, [OpenJDK](http://openjdk.java.net/) with openJFX.
 
@@ -12,7 +12,7 @@ At the minimum, mars-sim requires Java SE Development Kit version 8u77 or higher
 
 > NOTE : as of version 3.1.0-p6, OpenJDK 8 with OpenJFX has been shown to work in ubuntu. see [issue 1](https://github.com/mars-sim/mars-sim/issues/1)
 
-### B. Building Binaries from Source
+### B. Building Java Binaries from Source
 
 * Oracle's [instruction](https://wiki.openjdk.java.net/display/OpenJFX/Building+OpenJFX)
 * Latest build at [ojdkbuild](https://github.com/ojdkbuild/ojdkbuild)
@@ -34,11 +34,13 @@ See the GuiGarage's [comments](http://www.guigarage.com/my-thoughts-about-java-b
 
 Also, see this [blog](https://darylmathison.com/2015/04/12/there-is-a-mojo-in-my-dojo-how-to-write-a-maven-plugin/) regarding Maven Plug-in.
 
-## (3). Repository
+## (3). Repository History
 
 As of 3.1.0-p6, the official repository for mars-sim has been switched from SVN on Sourceforge to Git on GitHub.
 
-## (4). IDE
+While the latest source codes are found in the Master Branch in GitHub, the location for downloading the compiled binary package of mars-sim remains in Sourceforge.
+
+## (4). IDE Tool
 
 ### A. Command Line
 * [[Using Git|Setting Command Line Environment using Git]]
