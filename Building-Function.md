@@ -1,8 +1,8 @@
 ## Building Function
 
-The idea of a "Building Function" is central to mars-sim.
+The idea of a "Function" for a building is central to mars-sim.
 
-A building can have one or multiple building functions.
+A building can have one or multiple functions.
 
 As of v3.1.0, there is a total of 28 available functions :
 * ADMINISTRATION
@@ -34,19 +34,16 @@ As of v3.1.0, there is a total of 28 available functions :
 * THERMAL_STORAGE
 * WASTE_DISPOSAL
 
-Also, some building functions may have sub-functions. 
+These functions are defined in `FunctionType` class and are listed under <functions> tag for each building in buildings.xml.
 
-For instance, RESOURCE_PROCESSING is responsible for liquid/solid/gaseous exchange such as 
-* Sabatier, 
-* Water Electrolysis, 
-* CO2 Reduction, 
-* CO2 Pump, 
-* Grey Water Recycling, 
-* Grey Water Recycling, 
-* Carbon Scrubbing, etc..
+For instance, RESOURCE_PROCESSING is responsible for gaseous exchange such as 
+* Sabatier RWGS Reactor, 
+* Oxygen Generation System, 
+* Grey Water Processor, 
+* Black Water Processor, etc..
 
-Functions usually well defined input and output resources. 
+Each functions has well defined input and output resources. 
 
-For instance, in Carbon Scrubbing process, CO2 is the input resource while O2 is the output resource.
+In case of the Oxygen Generation System, water is the input resource while H2 and O2 is the output resource.
 
-To find out more such as the exchange rate, the power usage requirement, etc. of a resource process, one may look up buildings.xml within the mars-sim-core folder.
+Note that there are also other parameters such as the exchange rate [in kg/sol], the power usage [in kW] requirement, etc. for a resource process. 
