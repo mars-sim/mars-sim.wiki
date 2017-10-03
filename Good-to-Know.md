@@ -26,7 +26,8 @@ If you've like the idea of mars-sim and believe in settling Mars, you may want t
 * [Mars Foundation](http://www.marsfoundation.org/)
 
 ## Book : 
-* ["The Case for Mars"](https://www.amazon.com/Case-Mars-Plan-Settle-Planet/dp/145160811X), by Robert Zubrin. See [wiki](https://en.wikipedia.org/wiki/The_Case_for_Mars)
+* ["The Case for Mars"](https://www.amazon.com/Case-Mars-Plan-Settle-Planet/dp/145160811X), by Robert Zubrin. See [Wikipedia](https://en.wikipedia.org/wiki/The_Case_for_Mars)
+* ["How to Live on Mars"](https://www.amazon.com/gp/offer-listing/0307407187), by Robert Zubrin. 
 
 ## Novel :
 * ["Mars trilogy"](https://www.amazon.com/MARS-TRILOGY-GREEN-BLUE-MARS/dp/B003U8LZBW/) (Red, Green & Blue Mars) and [The Martians](https://www.amazon.com/Martians-Mars-Trilogy-Stanley-Robinson-ebook/dp/B000FBJEME) by Kim Stanley Robinson. 
@@ -35,6 +36,6 @@ If you've like the idea of mars-sim and believe in settling Mars, you may want t
 * ["Rainbow Mars"](https://www.amazon.com/Rainbow-Mars-Larry-Niven/dp/0312867778/) by Larry Niven
 * ["Accelerando"](http://manybooks.net/titles/strosscother05accelerando-txt.html) by Charles Stross
 
-## Video/Audo :
+## Video/Audio :
 * "The Case for Mars" [song](http://symphonyofscience.com/downloads.html )
-* NASA's Mars video [archive](http://mars.nasa.gov/multimedia/videoarchive/)
+* NASA's Mars [video](http://mars.nasa.gov/multimedia/videoarchive/)
