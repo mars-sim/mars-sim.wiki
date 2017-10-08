@@ -36,7 +36,7 @@ If you've like the idea of mars-sim and believe in settling Mars, you may want t
 * ["Rainbow Mars"](https://www.amazon.com/Rainbow-Mars-Larry-Niven/dp/0312867778/) by Larry Niven
 * ["Accelerando"](http://manybooks.net/titles/strosscother05accelerando-txt.html) by Charles Stross
 
-## Videos/Audios 👎 
+## Video/Audio Clips 
 * "The Case for Mars" [song](http://symphonyofscience.com/downloads.html )
 * NASA's Mars [video](http://mars.nasa.gov/multimedia/videoarchive/)
 
