@@ -40,5 +40,5 @@ If you've like the idea of mars-sim and believe in settling Mars, you may want t
 * "The Case for Mars" [song](http://symphonyofscience.com/downloads.html )
 * NASA's Mars [video](http://mars.nasa.gov/multimedia/videoarchive/)
 
-## Journal/Paper :
-* [An Independent Assessment of the Technical Feasibility of the Mars One Mission Plan - Updated Analysis](http://www.sciencedirect.com/science/article/pii/S0094576515004294)
+## Journals/Paper :
+* [An Independent Assessment of the Technical Feasibility of the Mars One Mission Plan - Updated Analysis](http://www.sciencedirect.com/science/article/pii/S0094576515004294) by Sydney Do, Andrew Owens, et al.
