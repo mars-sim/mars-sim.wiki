@@ -4,10 +4,10 @@ Below are some links we put together for Mars enthusiasts.
  
 If you've like the idea of mars-sim and believe in settling Mars, you may want to get acquainted with the Red Planet on the website listed below. 
 
-## Mars wiki :
+## Wiki :
 * [Mars](http://en.wikipedia.org/wiki/Mars) in Wikipedia
 
-## Mapping :
+## Maps :
 * Google Earth has an option for Mars viewing and provide useful geographical information. See [US](https://www.google.com/mars/) version or [UK](https://www.google.co.uk/intl/en_uk/earth/explore/showcase/mars.html) version.
 
 ## Current Mars Missions :
@@ -21,21 +21,24 @@ If you've like the idea of mars-sim and believe in settling Mars, you may want t
 * [Bibliography](http://www.users.globalnet.co.uk/~mfogg/biblio.htm) of non-fictional terraforming literature.
 * A compilation of [links](http://www.users.globalnet.co.uk/~mfogg/links.htm) on terraforming
 
-## Grassroot movement :
+## Grassroot Movement :
 * [The Mars Society](http://www.marssociety.org/)
 * [Mars Foundation](http://www.marsfoundation.org/)
 
-## Book : 
+## Books : 
 * ["The Case for Mars"](https://www.amazon.com/Case-Mars-Plan-Settle-Planet/dp/145160811X), by Robert Zubrin. See [Wikipedia](https://en.wikipedia.org/wiki/The_Case_for_Mars)
 * ["How to Live on Mars"](https://www.amazon.com/gp/offer-listing/0307407187), by Robert Zubrin. 
 
-## Novel :
+## Novels :
 * ["Mars trilogy"](https://www.amazon.com/MARS-TRILOGY-GREEN-BLUE-MARS/dp/B003U8LZBW/) (Red, Green & Blue Mars) and [The Martians](https://www.amazon.com/Martians-Mars-Trilogy-Stanley-Robinson-ebook/dp/B000FBJEME) by Kim Stanley Robinson. 
 * ["Moving Mars"](https://www.amazon.com/Moving-Mars-Greg-Bear-ebook/dp/B00J3EU3VA/) by Greg Bear
 * Ben Bova's [Mars series](https://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Dstripbooks&field-keywords=Ben+Bova%27s+Mars&rh=n%3A283155%2Ck%3ABen+Bova%27s+Mars) : "Mars", "Moonrise", "Moonwar", "Return to Mars"
 * ["Rainbow Mars"](https://www.amazon.com/Rainbow-Mars-Larry-Niven/dp/0312867778/) by Larry Niven
 * ["Accelerando"](http://manybooks.net/titles/strosscother05accelerando-txt.html) by Charles Stross
 
-## Video/Audio :
+## Videos/Audios 👎 
 * "The Case for Mars" [song](http://symphonyofscience.com/downloads.html )
 * NASA's Mars [video](http://mars.nasa.gov/multimedia/videoarchive/)
+
+## Journal/Paper :
+* [An Independent Assessment of the Technical Feasibility of the Mars One Mission Plan - Updated Analysis](http://www.sciencedirect.com/science/article/pii/S0094576515004294)
