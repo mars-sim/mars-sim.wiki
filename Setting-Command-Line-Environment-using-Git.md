@@ -10,21 +10,24 @@
 
 ## (2) Checking out from GitHub's Repository
 
-A. The url for the current codebase is at https://github.com/mars-sim/mars-sim.git
+A. Create a fork out of the current codebase at https://github.com/mars-sim/mars-sim.git. 
+  i.    Log in github with your userid in your browser. 
+  ii.   Go to https://github.com/mars-sim/ 
+  iii.  Click the button "Fork" on the top-right hand corner.
 
-B. Get the trunk branch and make a copy of the git on your hard drive. The Subversion bridge maps trunk to the Git HEAD branch (which is usually master). Type:
+B. Make a copy of the git on your hard drive :
 
-   git clone https://github.com/mars-sim/mars-sim.git
+   git clone https://github.com/[your_user_name_in_github]/mars-sim.git
 
    git pull origin master
 
    git branch mars-sim
 
-Note: the step above needs to be done only once.
+Note: the steps above need to be done only once.
 
 ## (3) Building and Running mars-sim 
 
-a. From the directory in which you checked out the Mars Simulation Project code, go to the "mars-sim" subdirectory. 
+a. From the directory in which you checked out the Mars Simulation Project codebase, go to the "mars-sim" subdirectory. 
     
 b. Run the following three commands in one line to compile the classes in all of the maven projects. 
     
@@ -71,7 +74,3 @@ iii.  To commit the changes in your local checked-out copy of the project back i
     
     git commit -m '[message]'
     git push
-
-Note: see GH's help on [Support for Subversion clients](https://help.github.com/articles/support-for-subversion-clients/). 
-
-Note : for more information on using subversion, see [Version Control with Subversion](http://svnbook.red-bean.com/en/1.7/). 
