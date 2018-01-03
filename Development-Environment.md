@@ -28,7 +28,13 @@ At the minimum, mars-sim requires Java SE Development Kit version 8u77 or higher
 
 Maven is used for running the junit tests, handling dependencies, creating .class files and generating the jars.
 
-Note that depending on our need, we may switch to Gradle in future if Maven is inadequate. 
+However, running Maven under Eclipse IDE is memory intensive and somewhat cumbersome. 
+
+See https://steveperkins.com/using-web-deployment-assembly-options-to-make-eclipse-play-nice-with-maven/
+
+The good news is that, beginning version 4.7, Eclipse IDE for Java Developers come with Maven Plugin for Eclipse pre-installed.
+
+Depending on our need, we may switch to Gradle in future if Maven is inadequate. 
 
 See the GuiGarage's [comments](http://www.guigarage.com/my-thoughts-about-java-build-tools/) on Maven versus Gradle. 
 
@@ -46,11 +52,13 @@ While the latest source codes are found in the Master Branch in GitHub, the loca
 * [[Using Git|Setting Command Line Environment using Git]]
 * [[via SVN|Setting Command Line Environment via SVN]]
 
-### B. Eclipse IDE
+### B. Eclipse IDE 
 * [[With Git|Git version control with Eclipse]]
 * [[via SVN Client|Setting Up Eclipse IDE via SVN Client]]
 
-> NOTE : in order to avoid reporting minor changes due to # of adding/subtracting white spaces in Eclipse. Check the box "Ignore white space" under the pull down menu `windows | preferences | General | Compare/Patch` so that Eclipse may ignore line-endings and white space changes.
+> NOTE 1 : Eclipse Java Oxygen 4.7.2 is recommended 
+
+> NOTE 2 : in order to avoid reporting minor changes due to # of adding/subtracting white spaces in Eclipse. Check the box "Ignore white space" under the pull down menu `windows | preferences | General | Compare/Patch` so that Eclipse may ignore line-endings and white space changes.
 
 ### C. IntelliJ IDEA. see https://www.jetbrains.com/idea/
 As of [r4055](https://github.com/mars-sim/mars-sim/commit/2f194b9f24ef4e9f7d5a2ecdbaf06cb686d005b6), the use of IntelliJ has been verified to work well.
