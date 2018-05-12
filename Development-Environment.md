@@ -58,7 +58,7 @@ While the latest source codes are found in the Master Branch in GitHub, the loca
 
 ## (4). IDE Tool
 
-### A. Command Line
+### A. Console/Terminal/Command Line
 * [[Setting Up Command Line Environment using Git|Setting Up Command Line Environment using Git]]
 * [[Setting Up Command Line Environment via SVN|Setting Up Command Line Environment via SVN]]
 
