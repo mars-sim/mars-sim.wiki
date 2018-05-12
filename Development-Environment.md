@@ -12,11 +12,11 @@
 * [dmlloyd's OpenJDK](https://github.com/dmlloyd/openjdk/releases)
 * [alexkasko's older OpenJDK builds and installers](https://github.com/alexkasko/openjdk-unofficial-builds) on various platform or compiled openJDK/openJFX binaries.
 
-Note 1 : Before Java 11, Oracle's Official JDK has JavaFX incorporated from within. Beginning Java 11, JavaFX is available separately. 
+Note 1 : Before Java 11, Oracle's Official JDK has JavaFX incorporated from within. Beginning Java 11, JavaFX will be available separately. 
 
-Note 2 : For the open source community, beginning from OpenJDK 8, the OpenJFX source code is available separately for download. OpenJDK is the API for using JavaFX UI.
+Note 2 : For the open source community, beginning OpenJDK 8, the OpenJFX source code is available separately for download and compilation. OpenJFX is the open source version of the JavaFX API.
 
-Note 3 : There are some [minor differences](see https://stackoverflow.com/questions/18547362/javafx-and-openjdk), namely the video codec and webstart/browser, between Oracle's JavaFX and OpenJFX. 
+Note 3 : There are some [minor differences](https://stackoverflow.com/questions/18547362/javafx-and-openjdk), namely the video codec and webstart/browser, between Oracle's JavaFX and OpenJFX. 
 
 Note 4 : As of version 3.1.0-p6, OpenJDK 8 with OpenJFX has been shown to work in Ubuntu. see [issue 1](https://github.com/mars-sim/mars-sim/issues/1)
 
