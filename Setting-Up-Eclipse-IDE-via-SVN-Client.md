@@ -8,11 +8,11 @@ You need the following tools and/or plugins:
   * [Maven Integration for Eclipse](http://www.eclipse.org/m2e/). This is known as [m2e Eclipse Plug-in](http://download.eclipse.org/technology/m2e/releases).
   * Subclipse or Subversive Team Provider (for SVN access)
 
-i. If you prefer Subclipse plug-in providing support for Subversion, see
+(i). If you prefer Subclipse plug-in providing support for Subversion, see
 * http://subclipse.tigris.org/ 
 * https://dl.bintray.com/subclipse/releases/subclipse/latest/
 
-ii. If you prefer Subversive Team Provider instead of Subclipse, see http://www.eclipse.org/subversive/
+(ii). If you prefer Subversive Team Provider instead of Subclipse, see http://www.eclipse.org/subversive/
 * version 4.0 uses SVN Kit 1.9.x : https://dl.bintray.com/subclipse/archive/release/1.12.x/ 
 OR 
 * version 3.0 uses SVN Kit 1.8 : http://eclipse.tmatesoft.com/svnkit/1.8.x/
@@ -20,6 +20,7 @@ OR
 > Note 1: Subversive Team Provider make use of SVN Kit (https://en.wikipedia.org/wiki/SVNKit). Subclipse may use either JavaHL or SVN Kit.
 
 > Note 2: e(fx)clipse 2.4.x (http://downloads.efxclipse.bestsolution.at/downloads/nightly/sdk/) has Subclipse/SVNKit and m2e already pre-installed and may save a lot of hassle in setting things up for Java developer.
+
 
 ## Step-by-Step Instructions
 
