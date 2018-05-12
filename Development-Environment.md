@@ -4,15 +4,20 @@
 
 ### A. Compiled Java Binaries
 
-* [Oracle's JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
-* ojdkbuild's [OpenJDK](https://github.com/ojdkbuild/ojdkbuild) with OpenJFX.
-* [Zulu OpenJDK](https://www.azul.com/downloads/zulu/zulu-windows/)
+* [Oracle's Official JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* [OpenJFX's community builds]{https://wiki.openjdk.java.net/display/OpenJFX/Community+Builds)
+* [OpenJFX 11 Early-Access Builds](http://jdk.java.net/openjfx/)
+* [ojdkbuild's OpenJDK](https://github.com/ojdkbuild/ojdkbuild) with OpenJFX.
+* [Zulu's OpenJDK](https://www.azul.com/downloads/zulu/zulu-windows/)
+* [alexkasko's older OpenJDK builds and installers](https://github.com/alexkasko/openjdk-unofficial-builds) on various platform or compiled openJDK/openJFX binaries.
 
-Note 1 : [Older OpenJDK builds and installers](https://github.com/alexkasko/openjdk-unofficial-builds) on various platform or compiled openJDK/openJFX binaries.
+Note 1 : Before Java 11, Oracle's JDK has JavaFX incorporated from within. Beginning Java 11, JavaFX is available separately. 
 
-Note 2 : At the minimum, mars-sim requires Java SE Development Kit version 8u77 or higher. 
+Note 2 : Beginning OpenJDK 8, OpenJFX is available separately for JavaFX UI.
 
-Note 3 : As of version 3.1.0-p6, OpenJDK 8 with OpenJFX has been shown to work in Ubuntu. see [issue 1](https://github.com/mars-sim/mars-sim/issues/1)
+Note 3 : At the minimum, mars-sim requires Java SE Development Kit version 8u77 or higher. 
+
+Note 4 : As of version 3.1.0-p6, OpenJDK 8 with OpenJFX has been shown to work in Ubuntu. see [issue 1](https://github.com/mars-sim/mars-sim/issues/1)
 
 ### B. Building Other Java Binaries
 
