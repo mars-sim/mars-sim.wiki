@@ -57,8 +57,8 @@ While the latest source codes are found in the Master Branch in GitHub, the loca
 ## (4). IDE Tool
 
 ### A. Command Line
-* [[Using Git|Setting Command Line Environment using Git]]
-* [[via SVN|Setting Command Line Environment via SVN]]
+* [[Using Git|Setting Up Command Line Environment using Git]]
+* [[via SVN|Setting Up Command Line Environment via SVN]]
 
 ### B. Eclipse IDE 
 * [[With Git|Git version control with Eclipse]]
