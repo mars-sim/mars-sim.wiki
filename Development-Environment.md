@@ -12,15 +12,15 @@
 * [dmlloyd's OpenJDK](https://github.com/dmlloyd/openjdk/releases)
 * [alexkasko's older OpenJDK builds and installers](https://github.com/alexkasko/openjdk-unofficial-builds) on various platform or compiled openJDK/openJFX binaries.
 
-Note 1 : Before Java 11, Oracle's Official JDK has JavaFX incorporated from within. Beginning Java 11, JavaFX will be available separately. 
+> Note 1 : Before Java 11, Oracle's Official JDK has JavaFX incorporated from within. Beginning Java 11, JavaFX will be available separately. 
 
-Note 2 : For the open source community, beginning OpenJDK 8, the OpenJFX source code is available separately for download and compilation. OpenJFX is the open source version of the JavaFX API.
+> Note 2 : For the open source community, beginning OpenJDK 8, the OpenJFX source code is available separately for download and compilation. OpenJFX is the open source version of the JavaFX API.
 
-Note 3 : There are some [minor differences](https://stackoverflow.com/questions/18547362/javafx-and-openjdk), namely the video codec and webstart/browser, between Oracle's JavaFX and OpenJFX. 
+> Note 3 : There are some [minor differences](https://stackoverflow.com/questions/18547362/javafx-and-openjdk), namely the video codec and webstart/browser, between Oracle's JavaFX and OpenJFX. 
 
-Note 4 : As of version 3.1.0-p6, OpenJDK 8 with OpenJFX has been shown to work in Ubuntu. see [issue 1](https://github.com/mars-sim/mars-sim/issues/1)
+> Note 4 : As of version 3.1.0-p6, OpenJDK 8 with OpenJFX has been shown to work in Ubuntu. see [issue 1](https://github.com/mars-sim/mars-sim/issues/1)
 
-Note 5 : Some linux distributions have already "openjfx" package ready for installation. Be sure to do a search for instructions on whether a particular version of OpenJFX is available on your linux machine. e.g. [Ubuntu 15's openjfx](https://stackoverflow.com/questions/34243982/why-is-javafx-is-not-included-in-openjdk-8-on-ubuntu-wily-15-10); [Debian's openjfx](https://packages.qa.debian.org/o/openjfx.html)
+> Note 5 : Some linux distributions have already "openjfx" package ready for installation. Be sure to do a search for instructions on whether a particular version of OpenJFX is available on your linux machine. e.g. [Ubuntu 15's openjfx](https://stackoverflow.com/questions/34243982/why-is-javafx-is-not-included-in-openjdk-8-on-ubuntu-wily-15-10); [Debian's openjfx](https://packages.qa.debian.org/o/openjfx.html)
 
 ### B. Building Other Java Binaries
 
@@ -34,9 +34,11 @@ Note 5 : Some linux distributions have already "openjfx" package ready for insta
 
 ## (2). Package Management Tool
 
-[Maven](http://maven.apache.org/) has been adopted as mars-sim's build tool a few years ago. 
-Maven is used for running the junit tests, handling dependencies, creating .class files and generating the jars.
-However, running Maven under Eclipse IDE is memory intensive and somewhat cumbersome. 
+[Maven](http://maven.apache.org/) has been adopted as mars-sim's default build tool a few years ago because it's handy for running junit tests, handling dependencies, creating .class files and generating the jars.
+
+However, running Maven under Eclipse IDE is rather memory intensive and somewhat cumbersome. 
+
+> Note 1: you do NOT need to install Maven separately in your machine if you use Eclipse IDE. Eclipse plug-in m2e will suffice.
 
 See https://steveperkins.com/using-web-deployment-assembly-options-to-make-eclipse-play-nice-with-maven/
 
@@ -64,7 +66,7 @@ While the latest source codes are found in the Master Branch in GitHub, the loca
 * [[With Git|Git version control with Eclipse]]
 * [[via SVN Client|Setting Up Eclipse IDE via SVN Client]]
 
-> NOTE 1 : Eclipse Java Oxygen 4.7.2 is recommended 
+> NOTE 1 : Eclipse Java IDE Oxygen 4.7.x is recommended 
 
 > NOTE 2 : in order to avoid reporting minor changes due to # of adding/subtracting white spaces in Eclipse. Check the box "Ignore white space" under the pull down menu `windows | preferences | General | Compare/Patch` so that Eclipse may ignore line-endings and white space changes.
 
