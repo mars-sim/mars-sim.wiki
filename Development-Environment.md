@@ -9,6 +9,7 @@
 * [OpenJFX 11 Early-Access Builds](http://jdk.java.net/openjfx/)
 * [ojdkbuild's OpenJDK](https://github.com/ojdkbuild/ojdkbuild) with OpenJFX.
 * [Zulu's OpenJDK](https://www.azul.com/downloads/zulu/zulu-windows/)
+* [dmlloyd's OpenJDK](https://github.com/dmlloyd/openjdk/releases)
 * [alexkasko's older OpenJDK builds and installers](https://github.com/alexkasko/openjdk-unofficial-builds) on various platform or compiled openJDK/openJFX binaries.
 
 Note 1 : Before Java 11, Oracle's JDK has JavaFX incorporated from within. Beginning Java 11, JavaFX is available separately. 
