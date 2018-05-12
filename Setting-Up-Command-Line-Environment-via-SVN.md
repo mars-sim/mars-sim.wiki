@@ -1,4 +1,4 @@
-# Setting Command Line Environment via SVN
+# Setting Up Command Line Environment via SVN
 
 ## (1) Required tools
 
