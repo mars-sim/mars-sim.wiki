@@ -1,10 +1,10 @@
-# Setting Command Line Environment using Git
+# Setting Up Command Line Environment using Git
 
 ## (1) Required tools
 
  a. Java SE Development Kit version 8u71 or higher. 
  
- b. [Maven](http://maven.apache.org/) version 3.0 or newer. 
+ b. [Maven](http://maven.apache.org/) version 3.0 or newer. See [Mkyong's instructions](https://www.mkyong.com/maven/how-to-install-maven-in-windows/) for installing maven in Windows.
 
  c. GitHub's [Git](https://help.github.com/articles/set-up-git/)
 
