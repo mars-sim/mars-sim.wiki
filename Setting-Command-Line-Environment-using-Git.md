@@ -39,7 +39,7 @@ c. Go to the mars-sim-main/target/ directory. You should see the compiled jar ca
 
 d. To start the simulation, just double click this jar to run it. 
 
-e. Alternatively, you may want to see the logging statements in the console by typing in the following to start the simulation: 
+e. Alternatively, you may want to open a terminal/console(or a command prompt in Windows OS) so that you can see the logging statements. Type the following to start the simulation: 
 
     java -jar mars-sim-main-version#-jar-with-dependencies.jar 
     
