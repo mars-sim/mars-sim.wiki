@@ -1,4 +1,4 @@
-# Git version control with Eclipse
+# Setting Up Eclipse IDE using Git
 
 This section explains how to configure and check out the Mars Simulation Project in the Eclipse IDE using Git or EGit.
 
