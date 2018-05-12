@@ -5,20 +5,23 @@
 ### A. Compiled Java Binaries
 
 * [Oracle's Official JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
-* [OpenJFX's community builds]{https://wiki.openjdk.java.net/display/OpenJFX/Community+Builds)
+* [OpenJFX's community builds](https://wiki.openjdk.java.net/display/OpenJFX/Community+Builds)
 * [OpenJFX 11 Early-Access Builds](http://jdk.java.net/openjfx/)
 * [ojdkbuild's OpenJDK](https://github.com/ojdkbuild/ojdkbuild) with OpenJFX.
 * [Zulu's OpenJDK](https://www.azul.com/downloads/zulu/zulu-windows/)
 * [dmlloyd's OpenJDK](https://github.com/dmlloyd/openjdk/releases)
 * [alexkasko's older OpenJDK builds and installers](https://github.com/alexkasko/openjdk-unofficial-builds) on various platform or compiled openJDK/openJFX binaries.
 
-Note 1 : Before Java 11, Oracle's JDK has JavaFX incorporated from within. Beginning Java 11, JavaFX is available separately. 
+Note 1 : Before Java 11, Oracle's Official JDK has JavaFX incorporated from within. Beginning Java 11, JavaFX is available separately. 
 
-Note 2 : Beginning OpenJDK 8, OpenJFX is available separately for JavaFX UI.
+Note 2 : For the open source community, beginning from OpenJDK 8, the OpenJFX source code is available separately for download. OpenJDK is the API for using JavaFX UI.
 
 Note 3 : At the minimum, mars-sim requires Java SE Development Kit version 8u77 or higher. 
 
 Note 4 : As of version 3.1.0-p6, OpenJDK 8 with OpenJFX has been shown to work in Ubuntu. see [issue 1](https://github.com/mars-sim/mars-sim/issues/1)
+
+Note 5 : Some linux distributions have already "openjfx" package ready for installation. Be sure to do a search for instructions on whether a particular version of OpenJFX is available on your linux machine. e.g. https://stackoverflow.com/questions/34243982/why-is-javafx-is-not-included-in-openjdk-8-on-ubuntu-wily-15-10 discusses how to install OpenJFX in Ubuntu 15. 
+
 
 ### B. Building Other Java Binaries
 
@@ -33,9 +36,7 @@ Note 4 : As of version 3.1.0-p6, OpenJDK 8 with OpenJFX has been shown to work i
 ## (2). Package Management Tool
 
 [Maven](http://maven.apache.org/) has been adopted as mars-sim's build tool a few years ago. 
-
 Maven is used for running the junit tests, handling dependencies, creating .class files and generating the jars.
-
 However, running Maven under Eclipse IDE is memory intensive and somewhat cumbersome. 
 
 See https://steveperkins.com/using-web-deployment-assembly-options-to-make-eclipse-play-nice-with-maven/
