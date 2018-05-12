@@ -4,21 +4,23 @@
 
 ### A. Compiled Java Binaries
 
-Use either [Oracle's JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or its open source version, namely, [OpenJDK](http://openjdk.java.net/) with openJFX.
+* [Oracle's JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* ojdkbuild's [OpenJDK](https://github.com/ojdkbuild/ojdkbuild) with OpenJFX.
+* [Zulu OpenJDK](https://www.azul.com/downloads/zulu/)
 
-Choose one of these older [installers](https://github.com/alexkasko/openjdk-unofficial-builds) on various platform or compiled openJDK/openJFX binaries.
+Note 1 : [Older OpenJDK builds and installers](https://github.com/alexkasko/openjdk-unofficial-builds) on various platform or compiled openJDK/openJFX binaries.
 
-At the minimum, mars-sim requires Java SE Development Kit version 8u77 or higher. 
+Note 2 : At the minimum, mars-sim requires Java SE Development Kit version 8u77 or higher. 
 
-> NOTE : as of version 3.1.0-p6, OpenJDK 8 with OpenJFX has been shown to work in ubuntu. see [issue 1](https://github.com/mars-sim/mars-sim/issues/1)
+Note 3 : As of version 3.1.0-p6, OpenJDK 8 with OpenJFX has been shown to work in Ubuntu. see [issue 1](https://github.com/mars-sim/mars-sim/issues/1)
 
-### B. Building Java Binaries from Source
+### B. Other Java Binaries
 
 * Oracle's [instruction](https://wiki.openjdk.java.net/display/OpenJFX/Building+OpenJFX)
 * Latest build at [ojdkbuild](https://github.com/ojdkbuild/ojdkbuild)
 * obuildfactory's [Instructions](https://github.com/hgomez/obuildfactory/wiki/How-to-build-and-package-OpenJDK-8-with-OpenJFX-on-Linux) on how to build and package 
 * David M. Lloyd's automated [compilations](https://github.com/dmlloyd/openjdk) of various OpenJDK branches
-* SkyLandTW's [old 8u60 build (x64)](https://github.com/SkyLandTW/OpenJFX-binary-windows)
+* SkyLandTW's instructions on building [OpenJFX 8u172-b11](https://github.com/SkyLandTW/OpenJFX-binary-windows) based on Zulu's OpenJDK binary
 * OpenJDK's [wiki](https://wiki.openjdk.java.net/display/OpenJFX/Building+OpenJFX) for building OpenJFX binaries
 * IcedTea's [wiki](http://icedtea.classpath.org/wiki/Main_Page)
 
