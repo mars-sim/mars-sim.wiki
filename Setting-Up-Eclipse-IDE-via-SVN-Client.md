@@ -8,6 +8,8 @@ You need the following tools and/or plugins:
   * [Maven Integration for Eclipse](http://www.eclipse.org/m2e/). This is known as [m2e Eclipse Plug-in](http://download.eclipse.org/technology/m2e/releases).
   * Subclipse or Subversive Team Provider (for SVN access)
 
+> Note 1: you do NOT need to install Maven separately in your machine. Eclipse plug-in m2e will suffice.
+
 (i). If you prefer Subclipse plug-in providing support for Subversion, see
 * http://subclipse.tigris.org/ 
 * https://dl.bintray.com/subclipse/releases/subclipse/latest/
