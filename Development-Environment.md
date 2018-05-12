@@ -20,7 +20,7 @@ Note 3 : There are some [minor differences](see https://stackoverflow.com/questi
 
 Note 4 : As of version 3.1.0-p6, OpenJDK 8 with OpenJFX has been shown to work in Ubuntu. see [issue 1](https://github.com/mars-sim/mars-sim/issues/1)
 
-Note 5 : Some linux distributions have already "openjfx" package ready for installation. Be sure to do a search for instructions on whether a particular version of OpenJFX is available on your linux machine. e.g. for [Ubuntu 15's openjfx](https://stackoverflow.com/questions/34243982/why-is-javafx-is-not-included-in-openjdk-8-on-ubuntu-wily-15-10); for [Debian's openjfx](https://packages.qa.debian.org/o/openjfx.html)
+Note 5 : Some linux distributions have already "openjfx" package ready for installation. Be sure to do a search for instructions on whether a particular version of OpenJFX is available on your linux machine. e.g. [Ubuntu 15's openjfx](https://stackoverflow.com/questions/34243982/why-is-javafx-is-not-included-in-openjdk-8-on-ubuntu-wily-15-10); [Debian's openjfx](https://packages.qa.debian.org/o/openjfx.html)
 
 ### B. Building Other Java Binaries
 
