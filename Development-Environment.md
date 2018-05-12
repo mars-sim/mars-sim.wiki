@@ -64,7 +64,7 @@ While the latest source codes are found in the Master Branch in GitHub, the loca
 
 ### B. Eclipse IDE 
 * [[Setting Up Eclipse IDE using Git|Setting Up Eclipse IDE using Git]]
-* [[Setting Up Eclipse IDE via SVN Client|Setting Up Eclipse IDE via SVN Client]]
+* [[Setting Up Eclipse IDE via SVN|Setting Up Eclipse IDE via SVN]]
 
 > NOTE 1 : Eclipse Java IDE Oxygen 4.7.x is recommended 
 
