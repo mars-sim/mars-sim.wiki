@@ -84,7 +84,8 @@ As of [r4055](https://github.com/mars-sim/mars-sim/commit/2f194b9f24ef4e9f7d5a2e
 
 
 ### D. [Netbean IDE](https://netbeans.org/)
-> A. One must first experiment in setting up how to launch mars-sim from within Netbean.
+One must first experiment in setting up how to launch mars-sim from within Netbean.
+
 > NOTE : in all cases, the url for the current GH's repo is https://github.com/mars-sim/mars-sim.git. The old SF's SVN repo at https://svn.code.sf.net/p/mars-sim/code will be closed soon. Please switch to GH's repo asap.
 
 
