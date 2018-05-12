@@ -6,7 +6,7 @@
 
 * [Oracle's JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * ojdkbuild's [OpenJDK](https://github.com/ojdkbuild/ojdkbuild) with OpenJFX.
-* [Zulu OpenJDK](https://www.azul.com/downloads/zulu/)
+* [Zulu OpenJDK](https://www.azul.com/downloads/zulu/zulu-windows/)
 
 Note 1 : [Older OpenJDK builds and installers](https://github.com/alexkasko/openjdk-unofficial-builds) on various platform or compiled openJDK/openJFX binaries.
 
@@ -14,7 +14,7 @@ Note 2 : At the minimum, mars-sim requires Java SE Development Kit version 8u77 
 
 Note 3 : As of version 3.1.0-p6, OpenJDK 8 with OpenJFX has been shown to work in Ubuntu. see [issue 1](https://github.com/mars-sim/mars-sim/issues/1)
 
-### B. Other Java Binaries
+### B. Building Other Java Binaries
 
 * Oracle's [instruction](https://wiki.openjdk.java.net/display/OpenJFX/Building+OpenJFX)
 * Latest build at [ojdkbuild](https://github.com/ojdkbuild/ojdkbuild)
@@ -62,21 +62,21 @@ While the latest source codes are found in the Master Branch in GitHub, the loca
 
 > NOTE 2 : in order to avoid reporting minor changes due to # of adding/subtracting white spaces in Eclipse. Check the box "Ignore white space" under the pull down menu `windows | preferences | General | Compare/Patch` so that Eclipse may ignore line-endings and white space changes.
 
-### C. IntelliJ IDEA. see https://www.jetbrains.com/idea/
+### C. [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 As of [r4055](https://github.com/mars-sim/mars-sim/commit/2f194b9f24ef4e9f7d5a2ecdbaf06cb686d005b6), the use of IntelliJ has been verified to work well.
 
 > NOTES :
-> A. One must use groovy (already downloaded as a maven dependency)
-> B. in Intellij's Run Configurations, use the following :
+> A. One must install groovy (already downloaded as a maven dependency)
+> B. To launch mars-sim with IntelliJ, in "Run Configurations", set up the following :
 > - Main class : org.mars_sim.msp.javafx.MarsProjectFX
 > - Program Argument : -new
 > - Working directory: C:\[YOUR PATH]mars-sim\mars-sim-main\src\main\java\
 > - Use classpath of module : mars-sim-main
-> - JRE : C:\Program Files\Java\jdk1.8.0_131\jre (or YOUR PATH to JDK)
+> - JRE : C:\Program Files\Java\jdk1.8.0_131\jre (or YOUR PATH to a specific version of JDK)
 
 
-### D. Netbean IDE. see https://netbeans.org/
-
+### D. [Netbean IDE](https://netbeans.org/)
+> A. One must first experiment in setting up how to launch mars-sim from within Netbean.
 > NOTE : in all cases, the url for the current GH's repo is https://github.com/mars-sim/mars-sim.git. The old SF's SVN repo at https://svn.code.sf.net/p/mars-sim/code will be closed soon. Please switch to GH's repo asap.
 
 
