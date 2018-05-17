@@ -16,7 +16,7 @@
 
 > Note 1 : Before Java 11, Oracle's Official JDK has JavaFX incorporated from within. Beginning Java 11, JavaFX will be available separately. 
 
-> Note 2 : For the open source community, beginning OpenJDK 8, the OpenJFX source code is available separately for download and compilation. OpenJFX is the open source version of the JavaFX API.
+> Note 2 : OpenJFX is the open source version of the JavaFX API. Since the beginning of OpenJDK 8, OpenJFX is separate from OpenJDK. One can compile OpenJFX from its source code. 
 
 > Note 3 : There are some [minor differences](https://stackoverflow.com/questions/18547362/javafx-and-openjdk), namely the video codec and webstart/browser, between Oracle's JavaFX and OpenJFX. 
 
