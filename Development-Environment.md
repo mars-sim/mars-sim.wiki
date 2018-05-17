@@ -25,12 +25,11 @@
 
 ### B. Instructions/Wikis for Building Java Binaries
 
-* Oracle's [instruction](https://wiki.openjdk.java.net/display/OpenJFX/Building+OpenJFX)
+* [OpenJDK Wiki on Building OpenJFX binaries](https://wiki.openjdk.java.net/display/OpenJFX/Building+OpenJFX)
 * [OpenJDK Community Builds wiki](https://wiki.openjdk.java.net/display/OpenJFX/Community+Builds)
-* obuildfactory's [Instructions](https://github.com/hgomez/obuildfactory/wiki/How-to-build-and-package-OpenJDK-8-with-OpenJFX-on-Linux) on how to build and package 
+* [obuildfactory's Instructions](https://github.com/hgomez/obuildfactory/wiki/How-to-build-and-package-OpenJDK-8-with-OpenJFX-on-Linux) on how to build and package 
 * [David M. Lloyd](https://github.com/dmlloyd/openjdk)'s automated compilations of various OpenJDK branches
 * [SkyLandTW](https://github.com/SkyLandTW/OpenJFX-binary-windows)'s detailed instructions on building OpenJFX 8u172-b11 based on Zulu's OpenJDK binary
-* [OpenJDK's wiki](https://wiki.openjdk.java.net/display/OpenJFX/Building+OpenJFX) for building OpenJFX binaries
 * [IcedTea's wiki](http://icedtea.classpath.org/wiki/Main_Page)
 
 ## (2). Package Management Tool
