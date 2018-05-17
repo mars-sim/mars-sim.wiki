@@ -5,12 +5,13 @@
 ### A. Compiled Java Binaries
 
 * [Oracle's Official JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
-* [OpenJFX's community builds](https://wiki.openjdk.java.net/display/OpenJFX/Community+Builds)
 * [OpenJFX 11 Early-Access Builds](http://jdk.java.net/openjfx/)
-* [ojdkbuild's OpenJDK](https://github.com/ojdkbuild/ojdkbuild) with OpenJFX.
+* [ojdkbuild's OpenJDK and OpenJFX](https://github.com/ojdkbuild/ojdkbuild)
 * [Zulu's OpenJDK](https://www.azul.com/downloads/zulu/zulu-windows/)
 * [dmlloyd's OpenJDK](https://github.com/dmlloyd/openjdk/releases)
-* [alexkasko's older OpenJDK builds and installers](https://github.com/alexkasko/openjdk-unofficial-builds) on various platform or compiled openJDK/openJFX binaries.
+* [AdoptOpenJDK](https://adoptopenjdk.net/index.html?variant=openjdk8-openj9)
+* [chriswhocodes](https://chriswhocodes.com/)
+* [alexkasko's older builds](https://github.com/alexkasko/openjdk-unofficial-builds)
 
 > Note 1 : Before Java 11, Oracle's Official JDK has JavaFX incorporated from within. Beginning Java 11, JavaFX will be available separately. 
 
@@ -22,15 +23,15 @@
 
 > Note 5 : Some linux distributions have already "openjfx" package ready for installation. Be sure to do a search for instructions on whether a particular version of OpenJFX is available on your linux machine. e.g. [Ubuntu 15's openjfx](https://stackoverflow.com/questions/34243982/why-is-javafx-is-not-included-in-openjdk-8-on-ubuntu-wily-15-10); [Debian's openjfx](https://packages.qa.debian.org/o/openjfx.html)
 
-### B. Building Other Java Binaries
+### B. Instructions/Wikis for Building Java Binaries
 
 * Oracle's [instruction](https://wiki.openjdk.java.net/display/OpenJFX/Building+OpenJFX)
-* Latest build at [ojdkbuild](https://github.com/ojdkbuild/ojdkbuild)
+* [OpenJDK Community Builds wiki](https://wiki.openjdk.java.net/display/OpenJFX/Community+Builds)
 * obuildfactory's [Instructions](https://github.com/hgomez/obuildfactory/wiki/How-to-build-and-package-OpenJDK-8-with-OpenJFX-on-Linux) on how to build and package 
-* David M. Lloyd's automated [compilations](https://github.com/dmlloyd/openjdk) of various OpenJDK branches
-* SkyLandTW's instructions on building [OpenJFX 8u172-b11](https://github.com/SkyLandTW/OpenJFX-binary-windows) based on Zulu's OpenJDK binary
-* OpenJDK's [wiki](https://wiki.openjdk.java.net/display/OpenJFX/Building+OpenJFX) for building OpenJFX binaries
-* IcedTea's [wiki](http://icedtea.classpath.org/wiki/Main_Page)
+* [David M. Lloyd](https://github.com/dmlloyd/openjdk)'s automated compilations of various OpenJDK branches
+* [SkyLandTW](https://github.com/SkyLandTW/OpenJFX-binary-windows)'s detailed instructions on building OpenJFX 8u172-b11 based on Zulu's OpenJDK binary
+* [OpenJDK's wiki](https://wiki.openjdk.java.net/display/OpenJFX/Building+OpenJFX) for building OpenJFX binaries
+* [IcedTea's wiki](http://icedtea.classpath.org/wiki/Main_Page)
 
 ## (2). Package Management Tool
 
