@@ -10,7 +10,7 @@
 * [dmlloyd's OpenJDK](https://github.com/dmlloyd/openjdk/releases)
 * [AdoptOpenJDK](https://adoptopenjdk.net/index.html?variant=openjdk8-openj9)
 * [chriswhocodes](https://chriswhocodes.com/)
-* [SkyLandTW's builds](https://github.com/SkyLandTW/OpenJFX-binary-windows/releases)
+* [SkyLandTW's OpenJFX builds](https://github.com/SkyLandTW/OpenJFX-binary-windows/releases)
 * [OpenJFX 11 Early-Access Builds](http://jdk.java.net/openjfx/)
 * [alexkasko's older builds](https://github.com/alexkasko/openjdk-unofficial-builds)
 
