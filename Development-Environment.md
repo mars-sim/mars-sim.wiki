@@ -5,12 +5,13 @@
 ### A. Compiled Java Binaries
 
 * [Oracle's Official JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
-* [OpenJFX 11 Early-Access Builds](http://jdk.java.net/openjfx/)
 * [ojdkbuild's OpenJDK and OpenJFX](https://github.com/ojdkbuild/ojdkbuild)
 * [Zulu's OpenJDK](https://www.azul.com/downloads/zulu/zulu-windows/)
 * [dmlloyd's OpenJDK](https://github.com/dmlloyd/openjdk/releases)
 * [AdoptOpenJDK](https://adoptopenjdk.net/index.html?variant=openjdk8-openj9)
 * [chriswhocodes](https://chriswhocodes.com/)
+* [SkyLandTW's builds](https://github.com/SkyLandTW/OpenJFX-binary-windows/releases)
+* [OpenJFX 11 Early-Access Builds](http://jdk.java.net/openjfx/)
 * [alexkasko's older builds](https://github.com/alexkasko/openjdk-unofficial-builds)
 
 > Note 1 : Before Java 11, Oracle's Official JDK has JavaFX incorporated from within. Beginning Java 11, JavaFX will be available separately. 
