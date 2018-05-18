@@ -1,4 +1,4 @@
-# Setting Up Command Line Environment using Git
+# Setting Up Command Line Environment with Git
 
 ## (1) Required tools
 
