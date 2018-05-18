@@ -62,7 +62,7 @@ While the latest source codes are found in the Master Branch in GitHub, the loca
 
 ### A. Console/Terminal/Command Line
 * [[Setting Up Command Line Environment using Git|Setting Up Command Line Environment using Git]]
-* [[Setting Up Command Line Environment via SVN|Setting Up Command Line Environment via SVN]]
+* [[Setting Up Command Line Environment with SVN|Setting Up Command Line Environment with SVN]]
 
 ### B. Eclipse IDE 
 * [[Setting Up Eclipse IDE with Git|Setting Up Eclipse IDE with Git]]
