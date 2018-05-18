@@ -1,4 +1,4 @@
-# Setting Up Eclipse IDE via SVN
+# Setting Up Eclipse IDE with SVN
 
 This section explains how to configure and check out the Mars Simulation Project in the Eclipse IDE using SVN client.
 
