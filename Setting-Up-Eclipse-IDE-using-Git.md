@@ -1,6 +1,7 @@
 # Setting Up Eclipse IDE using Git
+Updated : 18 May 2018
 
-This section explains how to configure and check out the Mars Simulation Project in the Eclipse IDE using Git or EGit.
+This section explains how to configure and check out the Mars Simulation Project in the Eclipse IDE using Git.
 
 You must have the following tools and/or plugins:
 
