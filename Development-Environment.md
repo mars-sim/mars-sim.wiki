@@ -69,7 +69,11 @@ While the latest source codes are found in the Master Branch in GitHub, the loca
 
 > NOTE 1 : Eclipse Java IDE Oxygen 4.7.x is recommended 
 
-> NOTE 2 : in order to avoid reporting minor changes due to # of adding/subtracting white spaces in Eclipse. Check the box "Ignore white space" under the pull down menu `windows | preferences | General | Compare/Patch` so that Eclipse may ignore line-endings and white space changes.
+> NOTE 2 : With Java 9 support, a library or a container can now be added to the module path as opposed to the classpath. see [Eclipse Project Oxygen.1a (4.7.1a) - New and Noteworthy](https://www.eclipse.org/eclipse/news/4.7.1a/#java-9)
+
+> NOTE 3 : For Java 10, see [Eclipse Project Oxygen.3a (4.7.3a) - New and Noteworthy](https://www.eclipse.org/eclipse/news/4.7.3a/)
+
+> NOTE 4 : in order to avoid reporting minor changes due to # of adding/subtracting white spaces in Eclipse. Check the box "Ignore white space" under the pull down menu `windows | preferences | General | Compare/Patch` so that Eclipse may ignore line-endings and white space changes.
 
 ### C. [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 As of [r4055](https://github.com/mars-sim/mars-sim/commit/2f194b9f24ef4e9f7d5a2ecdbaf06cb686d005b6), the use of IntelliJ has been verified to work well.
