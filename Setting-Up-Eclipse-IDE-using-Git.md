@@ -3,7 +3,7 @@
 
 This section explains how to configure and check out the Mars Simulation Project in the Eclipse IDE using Git.
 
-You must have the following tools and/or plugins:
+(A). Install the following tools and/or plugins:
 
 1. Eclipse IDE for Java Developers (or Java EE Developers or SDK) version 4.5.x/4.6.x/4.7.x/4.8.x. For your reference, see [a listing of SDK version of Eclipse IDE](http://download.eclipse.org/eclipse/downloads/). 
 
@@ -13,5 +13,30 @@ You must have the following tools and/or plugins:
 
 > Note 1: you do NOT need to install Maven separately in your machine. Eclipse plug-in m2e will suffice.
 
-Next, follow the similar steps for checking out the mars-sim repo as in the [Setting Up Command Line Environment using Git page](https://github.com/mars-sim/mars-sim/wiki/Setting-Up-Command-Line-Environment-using-Git).
+(B). Clone the mars-sim repo in Github
+1. Go to `https://github.com/mars-sim/mars-sim` 
+2. Assume you already have a working GitHub account
+3. Click on `Fork` button on top right corner of the page
+
+(C). Set up Git in Eclipse IDE
+1. Open Menu's `Window | Perspective | Open Perspective | Other...`
+2. Highlight `Git` and Click `Open` Button 
+3. At `Git Repositories` Tab, click on 'Clone a Git repository`
+4. In `URI`, type in the url of your GitHub's account's mars-sim repo that you have just forked (e.g. `https://github.com/[userid]/mars-sim`) of 
+5. Under `Authentication`, type in your GitHub userid (or email) and password 
+6. Click `Next` button
+7. Check the `master` branch (and Uncheck the `develop` branch)
+6. In `Directory`, Type in the desired name of the folder that you want to save the cloned mars-sim file 
+7. Click `Finish` button
+8. In `Git Repositories` Tab, under `mars-sim[master]` repo, click open the triangle on the left of `Working Tree` to see a list of files and folder, including the 7 maven sub-modules for mars-sim
+9. Right-click `Working Tree` and highlight `Import Projects`
+10. In the window panel just popped up, click `Finish` to begin importing all the files and submodules
+
+Now, switch back to the Java Perspective and you are ready to code !
+
+Eclipse IDE has a fully menu-driven interface for committing changes into your git repo. Google to learn more on how to use it. 
+
+Alternatively, you may install Git separately on your machine and follow the similar steps for checking out the mars-sim repo as in the [Setting Up Command Line Environment using Git page](https://github.com/mars-sim/mars-sim/wiki/Setting-Up-Command-Line-Environment-using-Git). 
+
+
 
