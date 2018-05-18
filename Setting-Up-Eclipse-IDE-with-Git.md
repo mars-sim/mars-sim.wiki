@@ -1,4 +1,4 @@
-# Setting Up Eclipse IDE using Git
+# Setting Up Eclipse IDE with Git
 `Updated : 18 May 2018`
 
 This section explains how to configure and check out the Mars Simulation Project in the Eclipse IDE using Git.
