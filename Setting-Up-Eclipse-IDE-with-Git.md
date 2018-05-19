@@ -15,8 +15,9 @@ This section explains how to configure and check out the Mars Simulation Project
 
 (B). Clone the mars-sim repo in Github
 1. Go to `https://github.com/mars-sim/mars-sim` 
-2. Assume you already have a working GitHub account
+2. At the address bar, hit Ctrl+A to select the entire URL and hit Ctrl+C to copy the URL into the keyboard buffer 
 3. Click on `Fork` button on top right corner of the page
+4. Assume you already have a working GitHub account of your own, it will clone the mars-sim repo and save a copy of it on your GitHub account online.
 
 (C). Set up Git in Eclipse IDE
 1. Open Menu's `Window | Perspective | Open Perspective | Other...`
