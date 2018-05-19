@@ -30,7 +30,7 @@ This section explains how to configure and check out the Mars Simulation Project
 5d. Under `Authentication`, type in your GitHub userid (or email) and password 
 6. Click `Next` button
 7. Check the `master` branch (and Uncheck the `develop` branch)
-8. In `Directory`, Type in the desired name of the folder that you want to save the cloned mars-sim file 
+8. In `Directory`, Type in the desired name of the folder that you want to save the cloned mars-sim file (e.g. `D:\eclipse\4.8\git\mars-sim`)
 9. Click `Finish` button
 10. In `Git Repositories` Tab, under `mars-sim[master]` repo, click open the triangle on the left of `Working Tree` to see a list of files and folder, including the 7 maven sub-modules for mars-sim
 11. Right-click `Working Tree` and highlight `Import Projects`
