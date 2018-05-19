@@ -1,5 +1,5 @@
 # Setting Up Eclipse IDE with Git
-`Updated : 18 May 2018`
+`Revised : 19 May 2018`
 
 This section explains how to configure and check out the Mars Simulation Project in the Eclipse IDE using Git.
 
@@ -15,15 +15,15 @@ This section explains how to configure and check out the Mars Simulation Project
 
 (B). Clone the mars-sim repo in Github
 1. Go to `https://github.com/mars-sim/mars-sim` 
-2. At the address bar, hit Ctrl+A to select the entire URL and hit Ctrl+C to copy the URL into the keyboard buffer 
-3. Click on `Fork` button on top right corner of the page
-4. Assume you already have a working GitHub account of your own, it will clone the mars-sim repo and save a copy of it on your GitHub account online.
+2. Click on `Fork` button (on the top right corner of the GitHub page) to clone the mars-sim repo 
+> Note : this will save a copy of the repo on your GitHub account, assuming you already have one
+3. In your own GitHub page's mars-sim repo, hit Ctrl+A to select the entire URL and hit Ctrl+C to copy the URL into the keyboard buffer. 
 
 (C). Set up Git in Eclipse IDE
 1. Open Menu's `Window | Perspective | Open Perspective | Other...`
 2. Highlight `Git` and Click `Open` Button 
 3. At `Git Repositories` Tab, click on 'Clone a Git repository`
-4. If you have already copied the URL of your own mars-sim repo onto the keyboard buffer, it will extract pertinent info for each input field and you may skip 5a-5d below.
+4. If you have already copied the URL of your own mars-sim repo onto the keyboard buffer as in step B3 above, it will automatically populate pertinent info for each input field and you may skip 5a-5d below.
 5a. In `URI`, type in the url of your GitHub's account's mars-sim repo that you have just forked (e.g. `https://github.com/[userid]/mars-sim`)
 5b. In `Host`, type in `github.com`
 5c. In `Repository path`, type in `[userid]/mars-sim`
