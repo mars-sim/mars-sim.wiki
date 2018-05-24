@@ -1,10 +1,11 @@
 # Setting Up Eclipse IDE with SVN
+`Revised : 24 May 2018`
 
 This section explains how to configure and check out the Mars Simulation Project in the Eclipse IDE using SVN client.
 
 You need the following tools and/or plugins: 
 
-  * Eclipse IDE for Java Developers (or Java EE Developers or SDK) version 4.5.x/4.6.x
+  * Eclipse IDE for Java Developers (or Java EE Developers or SDK) version 4.5.x/4.6.x/4.7.x/4.8.x
   * [Maven Integration for Eclipse](http://www.eclipse.org/m2e/). This is known as [m2e Eclipse Plug-in](http://download.eclipse.org/technology/m2e/releases).
   * Subclipse or Subversive Team Provider (for SVN access)
 
@@ -115,3 +116,18 @@ Regardless the approach you have selected above, you will need to check out mars
 > Note 11: If you compile mars-sim under maven, MarsProjectStarter.java will be executed. Eclipse launcher is NOT needed as  entry point of running mar-sim. In this case, go to C:\...\workspace\mars-sim\mars-sim-main\target\ and run the compiled jar file by double clicking it or run "java -jar ___.jar" in the command console to start mars-sim.
     
  ![MarsProjectFXnewlaunch](https://github.com/mars-sim/mars-sim/wiki/images/MarsProjectFXnewlaunch.png)    
+
+
+
+## Building mars-sim for distribution
+
+a. From Eclipse's Menu, Choose `Run | Run Configurations` to open a new window panel.
+
+b. In the `Main` tab, below `Base directory` , type `${workspace_loc:/mars-sim}` in the empty textfield.
+
+c. On the right of `Goals`, type `clean package install` in the empty textfield.
+
+d. In the `JRE` tab, below the `Runtime JRE`, choose the target version of jdk that you will use to compile.
+
+e. Click `Run` when done.
+
