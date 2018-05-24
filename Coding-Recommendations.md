@@ -1,3 +1,6 @@
+# Coding Recommendations
+`Revised : 24 May 2018`
+
 Herein are a few basic recommendations for contributing to mars-sim:
 
 ### Format your code using standard rules.
