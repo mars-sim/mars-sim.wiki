@@ -98,5 +98,6 @@ One must first experiment in setting up how to launch mars-sim from within Netbe
 
 > NOTE : in all cases, the url for the current GH's repo is https://github.com/mars-sim/mars-sim.git. The old SF's SVN repo at https://svn.code.sf.net/p/mars-sim/code will be closed soon. Please switch to GH's repo asap.
 
-
+## (5). Coding Guideline
+We are in the process of developing a coding guideline. See [[Coding Recommendations|Coding Recommendations]].
 
