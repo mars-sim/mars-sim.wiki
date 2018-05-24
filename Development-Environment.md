@@ -1,5 +1,5 @@
 # Development Environment Setup
-`Updated : 18 May 2018`
+`Revised : 24 May 2018`
 
 ## (1). JDK Requirement
 
@@ -61,7 +61,7 @@ While the latest source codes are found in the Master Branch in GitHub, the loca
 ## (4). IDE Tool
 
 ### A. Console/Terminal/Command Line
-* [[Setting Up Command Line Environment using Git|Setting Up Command Line Environment using Git]]
+* [[Setting Up Command Line Environment uith Git|Setting Up Command Line Environment with Git]]
 * [[Setting Up Command Line Environment with SVN|Setting Up Command Line Environment with SVN]]
 
 ### B. Eclipse IDE 
