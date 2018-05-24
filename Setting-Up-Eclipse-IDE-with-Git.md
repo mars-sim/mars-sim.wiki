@@ -1,5 +1,5 @@
 # Setting Up Eclipse IDE with Git
-`Revised : 19 May 2018`
+`Revised : 24 May 2018`
 
 This section explains how to configure and check out the Mars Simulation Project in the Eclipse IDE using Git.
 
@@ -41,6 +41,18 @@ Now, switch back to the Java Perspective and you are ready to code !
 Eclipse IDE has a fully menu-driven interface for committing changes into your git repo. Google to learn more on how to use it. 
 
 Alternatively, you may install Git separately on your machine and follow the similar steps for checking out the mars-sim repo as in the [Setting Up Command Line Environment using Git page](https://github.com/mars-sim/mars-sim/wiki/Setting-Up-Command-Line-Environment-using-Git). 
+
+(D). Building mars-sim for distribution
+
+a. From Eclipse's Menu, Choose `Run | Run Configurations` to open a new window panel.
+
+b. In the `Main` tab, below `Base directory` , type `${workspace_loc:/mars-sim}` in the empty textfield.
+
+c. On the right of `Goals`, type `clean package install` in the empty textfield.
+
+d. In the `JRE` tab, below the `Runtime JRE`, choose the target version of jdk that you will use to compile.
+
+e. Click `Run` when done.
 
 
 
