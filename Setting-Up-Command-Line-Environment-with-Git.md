@@ -1,4 +1,5 @@
 # Setting Up Command Line Environment with Git
+`Revised : 24 May 2018`
 
 ## (1) Required tools
 
@@ -44,7 +45,7 @@ e. Alternatively, you may want to open a terminal/console(or a command prompt in
     java -jar mars-sim-main-version#-jar-with-dependencies.jar 
     
 
-## (4) Working with the Subversion Code Repository
+## (4) Working with Git
 
 A. If other developers have committed changes recently
 
