@@ -1,5 +1,7 @@
-# Development Environment Setup
+# Development Environment
 `Revised : 24 May 2018`
+
+To be able to test, compile and write codes for mars-sim, one would have to set up the initial development environment by obtaining the following software and installing them on your machine at the minimum : 
 
 ## (1). JDK Requirement
 
