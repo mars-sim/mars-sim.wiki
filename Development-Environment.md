@@ -5,7 +5,7 @@ To be able to test, compile and write codes for mars-sim, one would have to set 
 
 ## (1). JDK Requirement
 
-As of [r4268](https://github.com/mars-sim/mars-sim/commits/master), our master branch has officially been switched to using jdk 9 or above (incompatible with jdk 8 from now on) as agreed upon in issue #37. Find your desired jdk package (Java 9 and above) and install it in your machine.
+As of [r4268](https://github.com/mars-sim/mars-sim/commit/a46096bf0feab7f2bf8904df24520198bde47c18), our master branch has officially been switched to using jdk 9 or above (incompatible with jdk 8 from now on) as agreed upon in [issue 37](https://github.com/mars-sim/mars-sim/issues/37). Find your desired jdk package (Java 9 and above) and install it in your machine.
 
 ### A. Compiled Java Binaries
 
@@ -92,7 +92,7 @@ As of [r4055](https://github.com/mars-sim/mars-sim/commit/2f194b9f24ef4e9f7d5a2e
 > - Program Argument : -new
 > - Working directory: C:\[YOUR PATH]mars-sim\mars-sim-main\src\main\java\
 > - Use classpath of module : mars-sim-main
-> - JRE : C:\Program Files\Java\jdk1.8.0_131\jre (or YOUR PATH to a specific version of JDK)
+> - JRE : C:\Program Files\Java\jdk-10.0.1\jre (or YOUR PATH to a specific version of JDK)
 
 
 ### D. [Netbean IDE](https://netbeans.org/)
