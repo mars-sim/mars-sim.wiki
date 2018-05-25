@@ -5,6 +5,8 @@ To be able to test, compile and write codes for mars-sim, one would have to set 
 
 ## (1). JDK Requirement
 
+As of [r4268](https://github.com/mars-sim/mars-sim/commits/master), our master branch has officially been switched to using jdk 9 or above (incompatible with jdk 8 from now on) as agreed upon in issue #37. Find your desired jdk package (Java 9 and above) and install it in your machine.
+
 ### A. Compiled Java Binaries
 
 * [Oracle's Official JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
