@@ -85,9 +85,8 @@ While the latest source codes are found in the Master Branch in GitHub, the loca
 ### C. [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 As of [r4055](https://github.com/mars-sim/mars-sim/commit/2f194b9f24ef4e9f7d5a2ecdbaf06cb686d005b6), the use of IntelliJ has been verified to work well.
 
-> NOTES :
-> A. One must install groovy (already downloaded as a maven dependency)
-> B. To launch mars-sim with IntelliJ, in "Run Configurations", set up the following :
+> Note A. One must install groovy (already downloaded as a maven dependency)
+> Note B. To launch mars-sim with IntelliJ, in "Run Configurations", set up the following :
 > - Main class : org.mars_sim.msp.javafx.MarsProjectFX
 > - Program Argument : -new
 > - Working directory: C:\[YOUR PATH]mars-sim\mars-sim-main\src\main\java\
@@ -98,7 +97,7 @@ As of [r4055](https://github.com/mars-sim/mars-sim/commit/2f194b9f24ef4e9f7d5a2e
 ### D. [Netbean IDE](https://netbeans.org/)
 One must first experiment in setting up how to launch mars-sim from within Netbean.
 
-> NOTE : in all cases, the url for the current GH's repo is https://github.com/mars-sim/mars-sim.git. The old SF's SVN repo at https://svn.code.sf.net/p/mars-sim/code will be closed soon. Please switch to GH's repo asap.
+> Note : in all cases, the url for the current GH's repo is https://github.com/mars-sim/mars-sim.git. The old SF's SVN repo at https://svn.code.sf.net/p/mars-sim/code will be closed soon. Please switch to GH's repo asap.
 
 ## (5). Coding Guideline
 We are in the process of developing a coding guideline. See [[Coding Recommendations|Coding Recommendations]].
