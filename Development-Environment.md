@@ -85,13 +85,14 @@ While the latest source codes are found in the Master Branch in GitHub, the loca
 ### C. [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 As of [r4055](https://github.com/mars-sim/mars-sim/commit/2f194b9f24ef4e9f7d5a2ecdbaf06cb686d005b6), the use of IntelliJ has been verified to work well.
 
-> Note A. One must install groovy (already downloaded as a maven dependency)
-> Note B. To launch mars-sim with IntelliJ, in "Run Configurations", set up the following :
-> - Main class : org.mars_sim.msp.javafx.MarsProjectFX
-> - Program Argument : -new
-> - Working directory: C:\[YOUR PATH]mars-sim\mars-sim-main\src\main\java\
-> - Use classpath of module : mars-sim-main
-> - JRE : C:\Program Files\Java\jdk-10.0.1\jre (or YOUR PATH to a specific version of JDK)
+> Note A : One must install groovy (already downloaded as a maven dependency)
+
+> Note B : To launch mars-sim with IntelliJ, in "Run Configurations", set up the following : 
+>  - Main class : org.mars_sim.msp.javafx.MarsProjectFX
+>  - Program Argument : -new
+>  - Working directory: C:\[YOUR PATH]mars-sim\mars-sim-main\src\main\java\
+>  - Use classpath of module : mars-sim-main
+>  - JRE : C:\Program Files\Java\jdk-10.0.1\jre (or YOUR PATH to a specific version of JDK)
 
 
 ### D. [Netbean IDE](https://netbeans.org/)
