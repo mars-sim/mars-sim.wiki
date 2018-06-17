@@ -1,9 +1,9 @@
 # Setting Up Eclipse IDE with Git
-`Revised : 24 May 2018`
+`Revised : 17 Jun 2018`
 
 This section explains how to configure and check out the Mars Simulation Project in the Eclipse IDE using Git.
 
-(A). Install the following tools and/or plugins:
+## (A). Install the following tools and/or plugins:
 
 1. Eclipse IDE for Java Developers (or Java EE Developers or SDK) version 4.5.x/4.6.x/4.7.x/4.8.x. For your reference, see [a listing of SDK version of Eclipse IDE](http://download.eclipse.org/eclipse/downloads/). 
 
@@ -13,13 +13,13 @@ This section explains how to configure and check out the Mars Simulation Project
 
 > Note 1: you do NOT need to install Maven separately in your machine. Eclipse plug-in m2e will suffice.
 
-(B). Clone the mars-sim repo in Github
+## (B). Clone the mars-sim repo in Github
 1. Go to `https://github.com/mars-sim/mars-sim` 
 2. Click on `Fork` button (on the top right corner of the GitHub page) to clone the mars-sim repo 
 > Note : this will save a copy of the repo on your GitHub account, assuming you already have one
 3. In your own GitHub page's mars-sim repo, hit Ctrl+A to select the entire URL and hit Ctrl+C to copy the URL into the keyboard buffer. 
 
-(C). Set up Git in Eclipse IDE
+## (C). Set up Git in Eclipse IDE
 1. Open Menu's `Window | Perspective | Open Perspective | Other...`
 2. Highlight `Git` and Click `Open` Button 
 3. At `Git Repositories` Tab, click on 'Clone a Git repository`
@@ -42,7 +42,25 @@ Eclipse IDE has a fully menu-driven interface for committing changes into your g
 
 Alternatively, you may install Git separately on your machine and follow the similar steps for checking out the mars-sim repo as in the [Setting Up Command Line Environment using Git page](https://github.com/mars-sim/mars-sim/wiki/Setting-Up-Command-Line-Environment-using-Git). 
 
-(D). Building mars-sim for distribution
+## (D). Setting up Java Build Path 
+
+On each maven submodule, make sure that the `JRE System Library` is set to at least `JavaSE-9` or above, if not, mars-sim will not compile.
+
+To change the build path's library to JavaSE-9 or above in each submodule (such as mars-sim-core) in the `Package Explorer`, 
+
+1. Click the arrowhead in front of the name of the submodule to expand its content.
+
+2. Click on `JRE System Library [JavaSE-1.8]` to highlight it.
+
+3. Right-click to pop up a panel, choose `Properties`.
+
+4. In `Properties` | `Java Build Path` | `Libraries` tab | `Modulepath`,
+   click on the arrowhead to expand in order to see which version of `JRE System Library [JavaSE-__]` is in use.
+   
+5. If it's `JRE System Library [JavaSE-1.8]` or `JRE System Library [JavaSE-9.0]`, click on `Edit...` button on the right side panel. It will open up a new window so that you may change the `Execution environment:` into your targeted JDK version, for instance, `JavaSE-10 (jdk-10.0.1)`
+
+
+## (E). Building mars-sim for distribution
 
 a. From Eclipse's Menu, Choose `Run | Run Configurations` to open a new window panel.
 
