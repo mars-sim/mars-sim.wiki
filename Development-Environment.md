@@ -1,5 +1,5 @@
 # Development Environment
-`Revised : 24 May 2018`
+`Revised : 17 Jun 2018`
 
 To be able to test, compile and write codes for mars-sim, one would have to set up the initial development environment by obtaining the following software and installing them on your machine at the minimum : 
 
@@ -78,7 +78,7 @@ While the latest source codes are found in the Master Branch in GitHub, the loca
 
 > NOTE 3 : For Java 10, see [Eclipse Project Oxygen.3a (4.7.3a) - New and Noteworthy](https://www.eclipse.org/eclipse/news/4.7.3a/)
 
-> NOTE 4 : If you have multiple versions of JDK installed in your machine, make sure you set the Java Compiler to your desire version (such as 1.8) at Menu's `Window | Preferences | Java | Compiler | Compiler compliance level : 1.8`
+> NOTE 4 : If you have multiple versions of JDK installed in your machine, make sure you have the following setup correctly : (1) Match the Java Compiler with your desire version (such as 9 or 10) at Menu's `Window | Preferences | Java | Compiler | Compiler compliance level : 1.9` (2) Match the `JRE System Library` to `JavaSE-9` or `JavaSE-10`. Double check it in `Properties` | `Java Build Path` | `Libraries` tab | `Modulepath`.
 
 > NOTE 5 : in order to avoid reporting minor changes due to # of adding/subtracting white spaces in Eclipse. Check the box "Ignore white space" at Menu's `Window | Preferences | General | Compare/Patch` so that Eclipse may ignore line-endings and white space changes.
 
