@@ -1,5 +1,5 @@
 # Setting Up Eclipse IDE with SVN
-`Revised : 24 May 2018`
+`Revised : 17 Jun 2018`
 
 This section explains how to configure and check out the Mars Simulation Project in the Eclipse IDE using SVN client.
 
@@ -27,8 +27,9 @@ OR
 
 ## Step-by-Step Instructions
 
+### (A.) Setup Method  
 
-### APPROACH 1 (the quickest)
+#### APPROACH 1 (the quickest)
 
 We highly recommend using e(fx)clipse with subclipse and m2eclipse already pre-installed to save time without having to trudge through tedious steps presented in Approach 2 & 3.
 
@@ -39,7 +40,7 @@ We highly recommend using e(fx)clipse with subclipse and m2eclipse already pre-i
 > Note 3: As in any customized version of eclipse that is tailored to a specific development environment, certain features may have been disabled. For instance, the Eclipse Marketplace is NOT available in e(fx)clipse.
 
  
-### APPROACH 2
+#### APPROACH 2
  
  1. Download your preferred Eclipse package for your platform at https://www.eclipse.org/downloads/. "Eclipse IDE for Java Developers" is the most lightweight package. However you may prefer "Eclipse IDE for Java EE Developers" instead as it comes with m2e and Web Tools preinstalled. In this case, you only need to install Subclipse.
   
@@ -69,7 +70,7 @@ We highly recommend using e(fx)clipse with subclipse and m2eclipse already pre-i
 
 > Note 6: For each software, the update manager calculates its dependencies and offers you a list of features to install. Depending on your eclipse setup, when installing Subclipse, some other components of subversion may be required. Select the needed item and click the 'Next >' button.
 
-### APPROACH 3
+#### APPROACH 3
 
 1. Download your preferred Eclipse package for your platform at https://www.eclipse.org/downloads/. Unzip to a desired directory in your hard drive. Click eclipse.exe to start eclipse. Define the location of your workspace.
   
@@ -85,7 +86,7 @@ We highly recommend using e(fx)clipse with subclipse and m2eclipse already pre-i
   ![SVN300Marketplace](https://github.com/mars-sim/mars-sim/wiki/images/SVN300Marketplace.png)
   
 
-## Checking Out 
+## (B). Obtaining the Codes
 
 Regardless the approach you have selected above, you will need to check out mars-sim in SVN and import its mavenized version:
 
@@ -118,8 +119,25 @@ Regardless the approach you have selected above, you will need to check out mars
  ![MarsProjectFXnewlaunch](https://github.com/mars-sim/mars-sim/wiki/images/MarsProjectFXnewlaunch.png)    
 
 
+## (C). Setting up Java Build Path 
 
-## Building mars-sim for distribution
+On each maven submodule, make sure that the `JRE System Library` is set to at least `JavaSE-9` or above, if not, mars-sim will not compile.
+
+To change the build path's library to JavaSE-9 or above in each submodule (such as mars-sim-core) in the `Package Explorer`, 
+
+1. Click the arrowhead in front of the name of the submodule to expand its content.
+
+2. Click on `JRE System Library [JavaSE-1.8]` to highlight it.
+
+3. Right-click to pop up a panel, choose `Properties`.
+
+4. In `Properties` | `Java Build Path` | `Libraries` tab | `Modulepath`,
+   click on the arrowhead to expand in order to see which version of `JRE System Library [JavaSE-__]` is in use.
+   
+5. If it's `JRE System Library [JavaSE-1.8]` or `JRE System Library [JavaSE-9.0]`, click on `Edit...` button on the right side panel. It will open up a new window so that you may change the `Execution environment:` into your targeted JDK version, for instance, `JavaSE-10 (jdk-10.0.1)`
+
+
+## (D). Building mars-sim for distribution
 
 a. From Eclipse's Menu, Choose `Run | Run Configurations` to open a new window panel.
 
