@@ -1,5 +1,5 @@
 # Development Environment
-`Revised : 17 Jun 2018`
+`Revised : 20 Jun 2018`
 
 To be able to test, compile and write codes for mars-sim, one would have to set up the initial development environment by obtaining the following software and installing them on your machine at the minimum : 
 
@@ -7,7 +7,7 @@ To be able to test, compile and write codes for mars-sim, one would have to set 
 
 As of [r4268](https://github.com/mars-sim/mars-sim/commit/a46096bf0feab7f2bf8904df24520198bde47c18), our master branch has officially been switched to using jdk 9 or above (incompatible with jdk 8 from now on) as agreed upon in [issue 37](https://github.com/mars-sim/mars-sim/issues/37). Find your desired jdk package (Java 9 and above) and install it in your machine.
 
-### A. Compiled Java Binaries
+### A. Install a Compiled JDK 9/10 available from : 
 
 * [Oracle's Official JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [ojdkbuild's OpenJDK and OpenJFX](https://github.com/ojdkbuild/ojdkbuild)
@@ -29,7 +29,7 @@ As of [r4268](https://github.com/mars-sim/mars-sim/commit/a46096bf0feab7f2bf8904
 
 > Note 5 : Some linux distributions have already "openjfx" package ready for installation. Be sure to do a search for instructions on whether a particular version of OpenJFX is available on your linux machine. e.g. [Ubuntu 15's openjfx](https://stackoverflow.com/questions/34243982/why-is-javafx-is-not-included-in-openjdk-8-on-ubuntu-wily-15-10); [Debian's openjfx](https://packages.qa.debian.org/o/openjfx.html)
 
-### B. Instructions/Wikis for Building Java Binaries
+### B. Build your own Java 9/10 binary :  
 
 * [OpenJDK Wiki on Building OpenJFX binaries](https://wiki.openjdk.java.net/display/OpenJFX/Building+OpenJFX)
 * [OpenJDK Community Builds wiki](https://wiki.openjdk.java.net/display/OpenJFX/Community+Builds)
@@ -37,6 +37,20 @@ As of [r4268](https://github.com/mars-sim/mars-sim/commit/a46096bf0feab7f2bf8904
 * [David M. Lloyd](https://github.com/dmlloyd/openjdk)'s automated compilations of various OpenJDK branches
 * [SkyLandTW](https://github.com/SkyLandTW/OpenJFX-binary-windows)'s detailed instructions on building OpenJFX 8u172-b11 based on Zulu's OpenJDK binary
 * [IcedTea's wiki](http://icedtea.classpath.org/wiki/Main_Page)
+
+### C. Manage your Java environment
+
+If you have multiple versions of JDK/JRE installed, switch to Java 9/10 when developing mars-sim.
+
+If your platform is linux/MacOS, you may use [jenv](http://www.jenv.be/) to simplify switching between Java 8 and Java 9/10. 
+
+> Note that most Java apps are compiled under Java 8 and can only run on Java 8.
+
+If you are on Windows OS, you may use the Oracle `Java Control Panel` (Note : it came with Oracle Official JDK) to switch between various versions of Java. 
+
+Go to `Desktop Settings` tab and choose the one you want. However, it doesn't always work, especially if you or an Java app that you have installed have already manually inserted a `JAVA_HOME` variable in your system path. 
+
+In that case, you can always go to `Environment Variables` panel to manually alter the `Path` variable in such a way that you decide which whichever Java version will be run. Note that the order of precedence is paramount.   
 
 ## (2). Package Management Tool
 
