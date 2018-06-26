@@ -15,13 +15,13 @@ For instance, a typical meteorite landing on the surface of Mars has the followi
 Steps : 
 1. Calculate the `probability of impact per square meter per sol` on the settlement for each settlement. 
 
-2. Calculate how far the incoming meteorite would penetrate the wall of a typical building vs. a greenhouse that has a transparent rooftop.
+2. Calculate the `penetration length` of the incoming meteorite on the wall of a typical building vs. a greenhouse that has a transparent rooftop.
 
 > Note that any observable impact will inadvertently increase the `stress level` of the settlers at the site of the impact (a building). 
 
 3. Calculate a composite score based on a settler's natural attribute of courage and emotional stability and adjust the stress level accordingly.
 
-In future, we would like to implement various equations of the probability distribution of different sizes of the meteorites. 
+In future, we would like to implement various equations of the `probability distribution of different sizes` of  meteorites. 
 
 In doing so, we will no longer assume that the size and impact speed of the meteorites are homogeneous. 
 
