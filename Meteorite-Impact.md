@@ -1,19 +1,31 @@
 # Meteorite Impact
+`Revised : 25 Jun 2018`
 
 ## How does mars-sim account for the likelihood of the meteorite impact? 
 
-Beginning in v3.07 and finishing in v3.1.0, we've implemented a rudimentary model of meteorite impact by making a few liberal assumptions on the size of impacts. 
+Beginning in v3.07, we implemented a rudimentary model of meteorite impact. 
 
-For instance, a typical meteorite landing on the surface of Mars has an average impact velocity of 1km/s, critical diameter of .0016 cm and average density of 1 g/cm^3, etc., per NASA's studies.
+We made a few liberal assumptions on the size of impacts per NASA's studies.
 
-First, we calculate the probability of impact per square meter per sol on the settlement is calculated for each settlement. 
+For instance, a typical meteorite landing on the surface of Mars has the following characteristics : 
+1. Average impact velocity : 1km/s
+2. Critical diameter : .0016 cm
+3. Average density : 1 g/cm^3
 
-Second, we calculate how far the incoming meteorite would penetrate the wall of a typical building vs. a greenhouse that has a transparent rooftop.
+Steps : 
+1. Calculate the `probability of impact per square meter per sol` on the settlement for each settlement. 
 
-Any observable impact could potentially increase the stress level of the settlers on that building. mars-sim will check if his/her natural attribute of courage and emotional stability are high enough to handle these events and will adjust the stress accordingly.
+2. Calculate how far the incoming meteorite would penetrate the wall of a typical building vs. a greenhouse that has a transparent rooftop.
 
-In future, we would like to implement various equations of the probability distribution of different sizes of the meteorites. This will no longer assume that the size and impact speed of the meteorites are homogeneous. Stay tune.
+> Note that any observable impact will inadvertently increase the `stress level` of the settlers at the site of the impact (a building). 
 
+3. Calculate a composite score based on a settler's natural attribute of courage and emotional stability and adjust the stress level accordingly.
+
+In future, we would like to implement various equations of the probability distribution of different sizes of the meteorites. 
+
+In doing so, we will no longer assume that the size and impact speed of the meteorites are homogeneous. 
+
+Stay tune.
 
 ## REFERENCES
 
