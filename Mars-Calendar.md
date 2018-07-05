@@ -15,9 +15,7 @@ This is a convenient designation since `Ls` does a good job of defining the seas
 
 ## Design of the Mars Calendar
 
-The Martian calendar used in mars-sim is a variant form of Shaun Moss's Areosynchronous Calendar.
-
-The Areosynchronous Calendar is heavily derived from Tom Gangale's Darian Calendar.
+The Martian calendar used in mars-sim is a variant form of Shaun Moss's [Utopia Calendar](https://marscalendar.com/background) for the Mars Society. It was heavily derived from Tom Gangale/Frans Blok's Darian Calendar.
 
 A day on Mars is called `sol`. One Martian year is referred to as an `orbit`. It is 668.5921 Martian sols long. 
 
