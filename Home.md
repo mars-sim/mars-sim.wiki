@@ -13,7 +13,7 @@ a simulation of future human settlement of Mars.
 
 
 ### B. Core Concepts
-1. [Mars Calendar|Mars Calendar]
+1. [[Mars Calendar|Mars Calendar]]
 1. [[Building Function|Building Function]]
 1. [[Construction Tree|Construction Tree]]
 1. [[Food Production|Food Production]]
