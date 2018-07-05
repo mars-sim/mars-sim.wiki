@@ -1,6 +1,8 @@
 # Mars Calendar
 `Revised : 5 Jul 2018`
 
+## Timekeeping on Mars
+
 It's no secret that living on Mars will need a new calendar to cope with the time and seasons.
 
 There have been numerous proposal of how to keep track of time on Mars. 
@@ -11,6 +13,73 @@ Planetary Society's [Mars' Calendar](http://planetary.org/explore/space-topics/m
 
 The advantage of this earth date is that it coincided with the `areocentric solar longitude (Ls)` at zero degree, i.e. Ls=0°. 
 
-This is a convenient designation since `Ls` does a good job of defining the seasons of Mars. Ls is 0° at the vernal equinox (beginning of northern spring), 90° at summer solstice, 180° at autumnal equinox, and 270° at winter solstice. 
+This is a convenient designation since `Ls` does a good job of defining the seasons of Mars. From the point of view of the northern hemisphere, Ls is 0° at the vernal equinox (beginning of northern spring), 90° at summer solstice, 180° at autumnal equinox, and 270° at winter solstice. 
 
-In mars-sim, we adopt a variant form of Shaun Moss' Mars timekeeping calendar. 
+## Design of the Mars Calendar
+
+The Martian calendar used in mars-sim is a variant form of  Shaun Moss's Areosynchronous Calendar.
+
+The Areosynchronous Calendar is heavily derived from Tom Gangale's Darian Calendar.
+
+A day on Mars is called `sol`. One Martian year is referred to as an `orbit`. It is 668.5921 Martian sols long. 
+
+In mars-sim, about half of the orbits are 668 Sols long, and the other half are `leap-orbits` with 669 Sols. 
+
+### Martian Month 
+
+An orbit has 24 months with either 27 or 28 Sols:
+
+Month Name    # of Sols
+Adir	 	28
+Bora	 	28
+Coan	 	28
+Deti	 	28
+Edal	 	28
+Flo	 	27
+Geor	 	28
+Heliba	 	28
+Idanon	 	28
+Jowani	 	28
+Kireal	 	28
+Larno	 	27
+Medior	 	28
+Neturima	28
+Ozulikan	28
+Pasurabi	28
+Rudiakel	28
+Safundo	 	27
+Tiunor	 	28
+Ulasja	 	28
+Vadeun	 	28
+Wakumi	 	28
+Xetual	 	28
+Zungo	 	27 or 28 if a leap-orbit
+
+The month names are based on Frans Blok's Rotterdam System.
+
+
+### Martian Week 
+
+There are seven sols in a Martian week with the following week names:
+
+Heliosol
+Neriosol
+Libersol
+Terrasol
+Venusol
+Mercusol
+Jovisol
+
+Every Martian month has 4 weeks. On months with 27 Sols, the last week only has six Sols and Jovisol is clipped. This allows the first Sol of every month and every orbit to be Heliosol.
+
+The calendar uses metric time for Mars with the Sol broken up into the following common units:
+
+decasol = 1/10 Sol = 2.46 Earth hours
+centisol = 1/100 Sol = 14.8 Earth minutes
+millisol = 1/1000 Sol = 1.48 Earth minutes
+
+Martian time of the Sol is usually written in three-digit millisol format to three decimal points. ex. from `000.000` to `999.999`.
+
+The common timestamp format for Mars date/time is `orbit-month-sol millisols`. ex. `0017-Adir-03 523.234`
+
+The time of the day is based on Bruce Mackenzie's Metric Time for Mars.
