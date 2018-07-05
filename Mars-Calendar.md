@@ -29,31 +29,32 @@ In mars-sim, about half of the orbits are 668 Sols long, and the other half are 
 
 An orbit has 24 months with either 27 or 28 Sols:
 
-* Month Name    # of Sols
-* Adir	 	28
-* Bora	 	28
-* Coan	 	28
-* Deti	 	28
-* Edal	 	28
-* Flo	 	27
-* Geor	 	28
-* Heliba	28
-* Idanon	28
-* Jowani	28
-* Kireal	28
-* Larno	 	27
-* Medior	28
-* Neturima	28
-* Ozulikan	28
-* Pasurabi	28
-* Rudiakel	28
-* Safundo	27
-* Tiunor	28
-* Ulasja	28
-* Vadeun	28
-* Wakumi	28
-* Xetual	28
-* Zungo	 	27 or 28 if a leap-orbit
+| Month Name | of Sols |
+| --- | --- |
+| Adir | 28 |
+| Bora | 28 |
+| Coan | 28 |
+| Deti | 28 |
+| Edal | 28 |
+| Flo | 27 |
+| Geor | 28 |
+| Heliba | 28 |
+| Idanon | 28 |
+| Jowani | 28 |
+| Kireal | 28 |
+| Larno	 | 27 |
+| Medior | 28 |
+| Neturima | 28 |
+| Ozulikan | 28 |
+| Pasurabi | 28 |
+| Rudiakel | 28 |
+| Safundo | 27 |
+| Tiunor | 28 |
+| Ulasja | 28 |
+| Vadeun | 28 |
+| Wakumi | 28 |
+| Xetual | 28 |
+| Zungo	 | 27 (or 28 if a leap-orbit) |
 
 The month names are based on Frans Blok's Rotterdam System.
 
@@ -62,13 +63,15 @@ The month names are based on Frans Blok's Rotterdam System.
 
 There are seven sols in a Martian week with the following week names:
 
-* Heliosol
-* Neriosol
-* Libersol
-* Terrasol
-* Venusol
-* Mercusol
-* Jovisol
+| Week |
+| --- |
+| Heliosol |
+| Neriosol |
+| Libersol |
+| Terrasol |
+| Venusol |
+| Mercusol |
+| Jovisol |
 
 Every Martian month has 4 weeks. On months with 27 Sols, the last week only has six Sols and Jovisol is clipped. This allows the first Sol of every month and every orbit to be Heliosol.
 
