@@ -3,9 +3,9 @@
 
 ## Timekeeping on Mars
 
-It's no secret that living on Mars will need a new calendar to cope with the time and seasons and there have been numerous discussion on how to keep track of time on Mars. 
+We have come a long way from having ambitions to send humans to Mars. In preparing for humanity to one day settling on Mars and begins a whole new way of life, it is conceivable that a brand new calendar be created to cope with the change of time and seasons for this unique planet. [Discussions](http://ops-alaska.com/time/) on how to keep track of time on Mars are numerous on the internet.
 
-Question : what day and time on Earth should a future colonist declare as year 1 on Mars ?
+One basic question is that what day and time on Earth a future colonist should declare as the year one on Mars.
 
 Planetary Society's [Mars' Calendar](http://planetary.org/explore/space-topics/mars/mars-calendar.html) considers `April 11, 1955` as the beginning of year 1. 
 
@@ -15,7 +15,7 @@ This is a convenient designation since `Ls` does a good job of defining the seas
 
 ## Design of the Mars Calendar
 
-The Martian calendar used in mars-sim is a variant form of Shaun Moss's [Utopia Calendar](https://marscalendar.com/background) for the Mars Society. It was heavily derived from Tom Gangale/Frans Blok's Darian Calendar.
+The Martian calendar used in mars-sim is a variant form of Shaun Moss's [Utopian Calendar](https://marscalendar.com/background) for the Mars Society. It was based on Tom Gangale/Frans Blok's Darian Calendar.
 
 A day on Mars is called `sol`. One Martian year is referred to as an `orbit`. It is 668.5921 Martian sols long. 
 
