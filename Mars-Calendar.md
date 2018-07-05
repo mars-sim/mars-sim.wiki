@@ -3,11 +3,9 @@
 
 ## Timekeeping on Mars
 
-It's no secret that living on Mars will need a new calendar to cope with the time and seasons.
+It's no secret that living on Mars will need a new calendar to cope with the time and seasons and there have been numerous discussion on how to keep track of time on Mars. 
 
-There have been numerous proposal of how to keep track of time on Mars. 
-
-For instance, what day and time on Earth should a future colonist declare as year 1 on Mars ?
+Question : what day and time on Earth should a future colonist declare as year 1 on Mars ?
 
 Planetary Society's [Mars' Calendar](http://planetary.org/explore/space-topics/mars/mars-calendar.html) considers `April 11, 1955` as the beginning of year 1. 
 
@@ -17,7 +15,7 @@ This is a convenient designation since `Ls` does a good job of defining the seas
 
 ## Design of the Mars Calendar
 
-The Martian calendar used in mars-sim is a variant form of  Shaun Moss's Areosynchronous Calendar.
+The Martian calendar used in mars-sim is a variant form of Shaun Moss's Areosynchronous Calendar.
 
 The Areosynchronous Calendar is heavily derived from Tom Gangale's Darian Calendar.
 
