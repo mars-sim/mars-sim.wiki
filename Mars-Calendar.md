@@ -77,9 +77,11 @@ The time of the day, i.e. a sol, is loosely based on Bruce Mackenzie's [Metric T
 
 One may break down the metric time in a sol into the following common units:
 
-decasol = 1/10 Sol = 2.46 Earth hours
-centisol = 1/100 Sol = 14.8 Earth minutes
-millisol = 1/1000 Sol = 1.48 Earth minutes
+| Units | fraction of a Sol | Earth Time |
+| --- | --- | --- |
+| decasol | 1/10 | 2.46 hours | 
+| centisol | 1/100 | 14.8 minutes | 
+| millisol | 1/1000 | 1.48 minutes | 
 
 mars-sim, however, adopts only the `millisol` as the unit of keeping track of time in a sol.
 
