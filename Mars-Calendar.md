@@ -71,14 +71,18 @@ There are seven sols in a Martian week with the following week names:
 
 Every Martian month has 4 weeks. On months with 27 Sols, the last week only has six Sols and Jovisol is clipped. This allows the first Sol of every month and every orbit to be Heliosol.
 
-The calendar uses metric time for Mars with the Sol broken up into the following common units:
+The time of the day is loosely based on Bruce Mackenzie's Metric Time for Mars.
+
+One may break down the metric time in a sol into the following common units:
 
 decasol = 1/10 Sol = 2.46 Earth hours
 centisol = 1/100 Sol = 14.8 Earth minutes
 millisol = 1/1000 Sol = 1.48 Earth minutes
 
-Martian time of the Sol is usually written in three-digit millisol format to three decimal points. ex. from `000.000` to `999.999`.
+mars-sim, however, adopts only the `millisol` as the unit of keeping track of time in a sol.
 
-The common timestamp format for Mars date and time is `orbit-month-sol:millisols`. ex. `0017-Adir-03:523.234`
+It's either in three-digit millisol format without the decimals, e.g. from `000` to `999`. Or it may be shown in three-digit millisol format with three decimal points. e.g. from `000.000` to `999.999`.
 
-The time of the day is based on Bruce Mackenzie's Metric Time for Mars.
+Therefore, after putting the date and the time together, you will see `0017-Adir-03:523.234`.
+
+As you may have guessed, the date/time stamp format is `orbit-month-sol:millisols`.
