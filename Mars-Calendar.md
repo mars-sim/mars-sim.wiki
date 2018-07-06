@@ -87,6 +87,6 @@ mars-sim, however, adopts only the `millisol` as the unit of keeping track of ti
 
 It's either in 3-digit millisol format without the decimals, e.g. from `000` to `999`. Or it may be shown in 3-digit millisol format with 3 decimal points. e.g. from `000.000` to `999.999`.
 
-Therefore, after putting the date and the time together, you will see `0017-Adir-03:523.234`.
+Therefore, after putting the date and the time together with a colon separator in between, you will see `0017-Adir-03:523.234`.
 
 As you may have guessed, the date/time stamp format is `orbit-month-sol:millisols`.
