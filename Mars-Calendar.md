@@ -69,9 +69,11 @@ There are seven sols in a Martian week with the following week names:
 | Mercusol |
 | Jovisol |
 
-Every Martian month has 4 weeks. On months with 27 Sols, the last week only has six Sols and Jovisol is clipped. This allows the first Sol of every month and every orbit to be Heliosol.
+Every Martian month has 4 weeks. On months with 27 sols, the last week only has 6 sols and `Jovisol` is clipped. 
 
-The time of the day is loosely based on Bruce Mackenzie's Metric Time for Mars.
+This allows the first sol of every month and every orbit to be `Heliosol`.
+
+The time of the day, i.e. a sol, is loosely based on Bruce Mackenzie's [Metric Time for Mars](http://ops-alaska.com/time/mckenzie/mckenzie.htm).
 
 One may break down the metric time in a sol into the following common units:
 
