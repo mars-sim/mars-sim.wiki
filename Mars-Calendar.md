@@ -25,7 +25,7 @@ In mars-sim, about half of the orbits are 668 Sols long, and the other half are 
 
 An orbit has 24 months with either 27 or 28 Sols:
 
-| Month Name | of Sols |
+| Month Name | # of Sols |
 | --- | --- |
 | Adir | 28 |
 | Bora | 28 |
@@ -50,7 +50,7 @@ An orbit has 24 months with either 27 or 28 Sols:
 | Vadeun | 28 |
 | Wakumi | 28 |
 | Xetual | 28 |
-| Zungo	 | 27 (or 28 if a leap-orbit) |
+| Zungo	 | 27 (or 28 if in leap orbit) |
 
 The month names are based on Frans Blok's Rotterdam System.
 
@@ -77,7 +77,7 @@ The time of the day, i.e. a sol, is loosely based on Bruce Mackenzie's [Metric T
 
 One may break down the metric time in a sol into the following common units:
 
-| Units | fraction of a Sol | Earth Time |
+| Units | Fraction of a Sol | Earth Time |
 | --- | --- | --- |
 | decasol | 1/10 | 2.46 hours | 
 | centisol | 1/100 | 14.8 minutes | 
@@ -85,7 +85,7 @@ One may break down the metric time in a sol into the following common units:
 
 mars-sim, however, adopts only the `millisol` as the unit of keeping track of time in a sol.
 
-It's either in three-digit millisol format without the decimals, e.g. from `000` to `999`. Or it may be shown in three-digit millisol format with three decimal points. e.g. from `000.000` to `999.999`.
+It's either in 3-digit millisol format without the decimals, e.g. from `000` to `999`. Or it may be shown in 3-digit millisol format with 3 decimal points. e.g. from `000.000` to `999.999`.
 
 Therefore, after putting the date and the time together, you will see `0017-Adir-03:523.234`.
 
