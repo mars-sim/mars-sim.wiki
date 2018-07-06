@@ -79,6 +79,6 @@ millisol = 1/1000 Sol = 1.48 Earth minutes
 
 Martian time of the Sol is usually written in three-digit millisol format to three decimal points. ex. from `000.000` to `999.999`.
 
-The common timestamp format for Mars date/time is `orbit-month-sol millisols`. ex. `0017-Adir-03 523.234`
+The common timestamp format for Mars date and time is `orbit-month-sol:millisols`. ex. `0017-Adir-03:523.234`
 
 The time of the day is based on Bruce Mackenzie's Metric Time for Mars.
