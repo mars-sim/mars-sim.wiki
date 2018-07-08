@@ -1,21 +1,21 @@
 # Mars Calendar
-`Revised : 5 Jul 2018`
+`Revised : 8 Jul 2018`
 
 ## Timekeeping on Mars
 
 We have come a long way from having ambitions to send humans to Mars. In preparing for humanity to one day settling on Mars and begins a whole new way of life, it is conceivable that a brand new calendar be created to cope with the change of time and seasons for this unique planet. [Discussions](http://ops-alaska.com/time/) on how to keep track of time on Mars are numerous on the internet.
 
-One basic question is that what day and time on Earth a future colonist should declare as the year one on Mars.
+One basic question is that what day and time on Earth a future colonist should declare as the year 0 on Mars.
 
-Planetary Society's [Mars' Calendar](http://planetary.org/explore/space-topics/mars/mars-calendar.html) considers `April 11, 1955` as the beginning of year 1. 
+While the Planetary Society's [Mars' Calendar](http://planetary.org/explore/space-topics/mars/mars-calendar.html) considers `April 11, 1955` as the prime candidate, [Shaun Moss](https://marscalendar.com/epoch) of the Mars Society and Peter Kokh of the Moon Society proposed that "March 12, 1609" be the most fitting one. 
 
-The advantage of this earth date is that it coincided with the `areocentric solar longitude (Ls)` at zero degree, i.e. Ls=0°. 
+The advantage of this particular earth date was that it coincided with the `areocentric solar longitude (Ls)` at zero degree, i.e. Ls=0°. It also bore the testament of the beginning of humankind's first love affairs with Mars with the invention of Galileo's telescope and his scientific observations circa 1609. 
 
 This is a convenient designation since `Ls` does a good job of defining the seasons of Mars. From the point of view of the northern hemisphere, Ls is 0° at the vernal equinox (beginning of northern spring), 90° at summer solstice, 180° at autumnal equinox, and 270° at winter solstice. 
 
 ## Design of the Mars Calendar
 
-The Martian calendar used in mars-sim is a variant form of Shaun Moss's [Utopian Calendar](https://marscalendar.com/background) for the Mars Society. It was based on Tom Gangale/Frans Blok's Darian Calendar.
+The Martian calendar used in mars-sim is a variant form of the [Utopian Calendar](https://marscalendar.com/background) for the Mars Society. It was based on Tom Gangale/Frans Blok's Darian Calendar.
 
 A day on Mars is called `sol`. One Martian year is referred to as an `orbit`. It is 668.5921 Martian sols long. 
 
