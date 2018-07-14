@@ -40,18 +40,19 @@ As of v3.1.0, there is a total of 29 available functions :
 | THERMAL_STORAGE |
 | WASTE_DISPOSAL** |
 
-> Note * : NOT implemented yet.
-> Note **: only partially implemented.
+Note * : NOT implemented yet.
+
+Note **: only partially implemented.
 
 These functions are defined in [FunctionType](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/structure/building/function/FunctionType.java) class and are listed under its attribute tag for each building in [buildings.xml](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/resources/conf/buildings.xml).
 
 The `COOKING` function is implemented as follows :
-`<cooking capacity="2">`
-   `<activity>`
-     `<activity-spot xloc="3.13" yloc="-1.02" />`
-     `<activity-spot xloc="2.8" yloc="-1.35" />`
-   `</activity>`
-`</cooking>`
+> <cooking capacity="2">
+>    <activity>
+>      <activity-spot xloc="3.13" yloc="-1.02" />
+>      <activity-spot xloc="2.8" yloc="-1.35" />
+>    </activity>
+> </cooking>
 
 In case of the `RESOURCE_PROCESSING` function that is responsible for gaseous exchange, it comprises the following 4 subsystems or processes functionally modeled : 
 
@@ -66,13 +67,13 @@ In mars-sim, each resource process has well defined input and output resources.
 
 In case of the `Oxygen Generation System`, the input resource is H2O while the output resources are H2 and O2, as in a chemical formula.
 
-`<resource-processing power-down-level=".5">`
-`  <process name="Oxygen Generation System" power-required="3.0" default="on">`			`
-	`<input resource="water" rate="72" ambient="false" />`
-	`<output resource="hydrogen" rate="8" ambient="false" />`
-	`<output resource="oxygen" rate="64" ambient="false" />`
-`  </process>`
-`</resource-processing>`
+> <resource-processing power-down-level=".5">
+>     <process name="Oxygen Generation System" power-required="3.0" default="on">`		`
+> 	<input resource="water" rate="72" ambient="false" />
+> 	<output resource="hydrogen" rate="8" ambient="false" />
+> 	<output resource="oxygen" rate="64" ambient="false" />
+>     </process>
+> </resource-processing>
 
 Note that other parameters such as the exchange rate [in kg/sol], the power usage [in kW] requirement, etc. for a resource process are being modeled.
 
