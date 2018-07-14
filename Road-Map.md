@@ -61,4 +61,4 @@
 ### v3.07
 * Activity spots in inhabitable buildings/vehicles, tunnel connections between underground buildings, improved simulation performance.
 
-Note: this roadmap is NOT set in stone and is subject to change throughout development.
+> Note: this roadmap is NOT set in stone and is subject to change throughout development.
