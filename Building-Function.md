@@ -1,49 +1,79 @@
 ## Building Function
 
+`Revised : 14 Jul 2018`
+
 The idea of a "Function" for a building is central to mars-sim.
 
 A building can have one or multiple functions.
 
-As of v3.1.0, there is a total of 28 available functions :
-* ADMINISTRATION
-* ASTRONOMICAL_OBSERVATIONS
-* BUILDING_CONNECTION
-* COMMUNICATION
-* COOKING
-* DINING
-* EARTH_RETURN
-* EVA
-* EXERCISE
-* FARMING
-* FOOD_PRODUCTION
-* GROUND_VEHICLE_MAINTENANCE
-* LIFE_SUPPORT
-* LIVING_ACCOMMODATIONS
-* MANAGEMENT
-* MANUFACTURE
-* MEDICAL_CARE
-* POWER_GENERATION
-* POWER_STORAGE
-* PREPARING_DESSERT
-* RECREATION
-* RESEARCH
-* RESOURCE_PROCESSING
-* ROBOTIC_STATION
-* STORAGE
-* THERMAL_GENERATION
-* THERMAL_STORAGE
-* WASTE_DISPOSAL
+As of v3.1.0, there is a total of 29 available functions :
 
-These functions are defined in `FunctionType` class and are listed under <functions> tag for each building in buildings.xml.
+| Functions |
+| --- |
+| ADMINISTRATION |
+| ASTRONOMICAL_OBSERVATIONS |
+| BUILDING_CONNECTION |
+| COMMUNICATION |
+| COOKING |
+| DINING |
+| EARTH_RETURN |
+| EVA |
+| EXERCISE |
+| FARMING |
+| FIELD_STUDY* |
+| FOOD_PRODUCTION |
+| GROUND_VEHICLE_MAINTENANCE |
+| LIFE_SUPPORT |
+| LIVING_ACCOMMODATIONS |
+| MANAGEMENT |
+| MANUFACTURE |
+| MEDICAL_CARE |
+| POWER_GENERATION |
+| POWER_STORAGE |
+| PREPARING_DESSERT |
+| RECREATION |
+| RESEARCH |
+| RESOURCE_PROCESSING |
+| ROBOTIC_STATION |
+| STORAGE |
+| THERMAL_GENERATION |
+| THERMAL_STORAGE |
+| WASTE_DISPOSAL** |
 
-For instance, RESOURCE_PROCESSING is responsible for gaseous exchange such as 
-* Sabatier RWGS Reactor, 
-* Oxygen Generation System, 
-* Grey Water Processor, 
-* Black Water Processor, etc..
+Note * : NOT implemented yet.
+Note **: only partially implemented.
 
-Each functions has well defined input and output resources. 
+These functions are defined in [FunctionType](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/structure/building/function/FunctionType.java) class and are listed under its attribute tag for each building in [buildings.xml](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/resources/conf/buildings.xml).
 
-In case of the Oxygen Generation System, water is the input resource while H2 and O2 is the output resource.
+e.g. 
+><cooking capacity="2">
+>   <activity>`
+>     <activity-spot xloc="3.13" yloc="-1.02" />
+>     <activity-spot xloc="2.8" yloc="-1.35" />
+>   </activity>
+></cooking>
 
-Note that there are also other parameters such as the exchange rate [in kg/sol], the power usage [in kW] requirement, etc. for a resource process. 
+In case of the `RESOURCE_PROCESSING` function that is responsible for gaseous exchange, it comprises the following 4 subsystems or process being functionally modeled : 
+
+| RESOURCE_PROCESSING|
+| --- | 
+| Sabatier RWGS Reactor | 
+| Oxygen Generation System | 
+| Grey Water Processor |
+| Black Water Processor |
+
+In mars-sim, each resource process has well defined input and output resources. 
+
+In case of the `Oxygen Generation System`, the input resource is H2O while the output resources are H2 and O2, as in a chemical formula.
+
+`<resource-processing power-down-level=".5">
+`  <process name="Oxygen Generation System" power-required="3.0" default="on">				`
+	`<input resource="water" rate="72" ambient="false" />`
+	`<output resource="hydrogen" rate="8" ambient="false" />`
+	`<output resource="oxygen" rate="64" ambient="false" />`
+`  </process>`
+`</resource-processing>`
+
+Look for the <resource-processing> attribute tag being used in some of the buildings in [buildings.xml](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/resources/conf/buildings.xml) such as a `Lander Hab`
+
+Note that there are also other parameters such as the exchange rate [in kg/sol], the power usage [in kW] requirement, etc. for a resource process being modeled.
