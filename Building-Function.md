@@ -40,22 +40,22 @@ As of v3.1.0, there is a total of 29 available functions :
 | THERMAL_STORAGE |
 | WASTE_DISPOSAL** |
 
-Note * : NOT implemented yet.
-Note **: only partially implemented.
+> Note * : NOT implemented yet.
+> Note **: only partially implemented.
 
 These functions are defined in [FunctionType](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/structure/building/function/FunctionType.java) class and are listed under its attribute tag for each building in [buildings.xml](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/resources/conf/buildings.xml).
 
-e.g. 
-><cooking capacity="2">
->   <activity>
->     <activity-spot xloc="3.13" yloc="-1.02" />
->     <activity-spot xloc="2.8" yloc="-1.35" />
->   </activity>
-></cooking>
+The `COOKING` function is implemented as follows :
+`<cooking capacity="2">`
+   `<activity>`
+     `<activity-spot xloc="3.13" yloc="-1.02" />`
+     `<activity-spot xloc="2.8" yloc="-1.35" />`
+   `</activity>`
+`</cooking>`
 
-In case of the `RESOURCE_PROCESSING` function that is responsible for gaseous exchange, it comprises the following 4 subsystems or process being functionally modeled : 
+In case of the `RESOURCE_PROCESSING` function that is responsible for gaseous exchange, it comprises the following 4 subsystems or processes functionally modeled : 
 
-| RESOURCE_PROCESSING |
+| Process Name |
 | --- | 
 | Sabatier RWGS Reactor | 
 | Oxygen Generation System | 
