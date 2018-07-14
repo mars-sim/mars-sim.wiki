@@ -2,7 +2,11 @@
 
 `Revised : 14 Jul 2018`
 
-## Anticipated Features for future releases
+> Note: this roadmap is NOT set in stone and is subject to change throughout development.
+
+***
+
+## Future Releases with Anticipated Features 
 
 ### v3.8.0+
 * Better mapping tools
@@ -31,6 +35,10 @@
 * Graphical placement of construction projects in mission creation wizard.
 * Command control and mission planning at settlement.
 
+***
+
+## The Current Release with Features in-work
+
 ### v3.1.0 
 * Skip v3.08 and incorporate all of its proposed features into v3.1.0, plus transitioning and rebuilding the UI with JavaFX.
 * New UI elements :
@@ -58,7 +66,11 @@
 * Sponsorship : each settlement must be sponsored by at least one space agency.
 * Country of Origin : each settler name (first and last name) are based upon his/her nationality.
 
+***
+
+## Past Releases with Highlighted Features
+
 ### v3.07
 * Activity spots in inhabitable buildings/vehicles, tunnel connections between underground buildings, improved simulation performance.
 
-> Note: this roadmap is NOT set in stone and is subject to change throughout development.
+
