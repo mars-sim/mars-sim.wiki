@@ -1,44 +1,64 @@
 # Road Map
 
+`Revised : 14 Jul 2018`
+
 ## Anticipated Features for future releases
 
-***
-2017-02-18 
+### v3.8.0+
+* Better mapping tools
+* dynamic help information
+* settler life cycle (pregnancy, birth, childhood, aging, death)
 
-v3.1.0 
-* Skip v3.08 and incoporate it into v3.1.0, plus rebuilding the UI with JavaFX.
+### v3.7.0
+* Pregnancy/birth/childhood and aging-related issues.
 
+### v3.6.0
+* Settlement template designer tool (external to app?).
 
-***
-2015-10-12 
+### v3.5.0
+* People returning to Earth.
 
-v3.08 
-* Leadership Hierarchy : (a) create an organizational structure or chain of command for each settlement; (b) assign each person a role type, in addition to the job of a person; (c) add promotion and ratings.
+### v3.4.0
+* Represent (Communication_channels) (radio, email, etc).
+
+### v3.3.0 
+* Relationships among settlements and with Earth entities.
+
+### v3.2.0
+* Improve interpersonal relationship details (romantic/marriage/family relationships).
+
+### v3.1.1 
+* Graphical placement of construction projects in mission creation wizard.
+* Command control and mission planning at settlement.
+
+### v3.1.0 
+* Skip v3.08 and incorporate all of its proposed features into v3.1.0, plus transitioning and rebuilding the UI with JavaFX.
+* New UI elements :
+  - Main Menu : choose to start a new sim, load from a saved sim, screen resolutions, etc.
+  - Notification boxes : stackable popups for 4 types of historical events (malfunctions, medical, hazards, & transport)
+  - Help Browser : versatile html5-compliant browser for displaying inline help.
+  - 2 theme skins
+  - buttons for sound pane, speed pane, & Earth/Mars calendar
+  - chat box
+  - quotation popup
+  - dot matrix news ticker
+
+### v3.08 (NOT released)
+* Leadership Hierarchy : 
+  - create an organizational structure or chain of command for each settlement
+  - assign each person a role type, in addition to the job of a person
+  - define promotion and job ratings
 * Bots : assists human beings in performing certain routine tasks.
-* Greenhouse operations : (a) vary the amount of sunlight required by each crop; (b) revamped crop growth model with unique growth phases for each crop category
-* Weather Panel : keep track of outside weather data, dust storm formation, etc..
+* Greenhouse operations : revamped crop growth model with unique growth phases for each crop category.
+* Weather elements : revamp weather modeling, add optical depth, wind speed, dust storm formation, etc..
 * Radiation Exposure : maximum radiation exposure for each person, radiation sicknesses.
 * Meteorite Impact : meteorite tracking/detection, accidents and mitigation.
-* New UI : two theme skins, new quotation popup, new Construction/Transport Wizard, new Main Menu.
 * Job Reassignment : record change of job assignment.
-* Task History : record what a settler does on each sol.
+* Task History : record the task and mission a settler does on each sol.
 * Sponsorship : each settlement must be sponsored by at least one space agency.
-* Country of Origin : each settler name (first and last name) are based on his/her nationality.
-* Notification : new stackable notification popups for malfunctions and medical events.
-* Help Browser : versatile html5 compliant browser for displaying inline help.
+* Country of Origin : each settler name (first and last name) are based upon his/her nationality.
 
-***
-2015-01-18
+### v3.07
+* Activity spots in inhabitable buildings/vehicles, tunnel connections between underground buildings, improved simulation performance.
 
-* v3.07 - Activity spots in inhabitable buildings/vehicles, tunnel connections between underground buildings, improved simulation performance.
-* v3.08 - Graphical placement of construction projects in mission creation wizard.
-* v3.09 - Command positions at settlement, beginning JavaFX transition (if feasible).
-* v3.10 - Improve interpersonal relationship details (romantic/marriage/family relationships).
-* v3.11 - Relationships among settlements and with Earth entities.
-* v3.12 - Represent (Communication_channels) (radio, email, etc).
-* v3.13 - People returning to Earth.
-* v3.14 - Settlement template designer tool (external to app?).
-* v3.15 - Pregnancy/birth/childhood and aging-related issues.
-* v3.xx - Improving UI, [Better_mapping_tools], dynamic help information, UI alerts, settler life cycle (pregnancy, birth, childhood, aging, death)
-
-Note: this roadmap is not set in stone and is subject to change throughout development.
+Note: this roadmap is NOT set in stone and is subject to change throughout development.
