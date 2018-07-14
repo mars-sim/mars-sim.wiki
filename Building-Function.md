@@ -47,7 +47,7 @@ These functions are defined in [FunctionType](https://github.com/mars-sim/mars-s
 
 e.g. 
 ><cooking capacity="2">
->   <activity>`
+>   <activity>
 >     <activity-spot xloc="3.13" yloc="-1.02" />
 >     <activity-spot xloc="2.8" yloc="-1.35" />
 >   </activity>
@@ -55,7 +55,7 @@ e.g.
 
 In case of the `RESOURCE_PROCESSING` function that is responsible for gaseous exchange, it comprises the following 4 subsystems or process being functionally modeled : 
 
-| RESOURCE_PROCESSING|
+| RESOURCE_PROCESSING |
 | --- | 
 | Sabatier RWGS Reactor | 
 | Oxygen Generation System | 
@@ -66,14 +66,15 @@ In mars-sim, each resource process has well defined input and output resources.
 
 In case of the `Oxygen Generation System`, the input resource is H2O while the output resources are H2 and O2, as in a chemical formula.
 
-`<resource-processing power-down-level=".5">
-`  <process name="Oxygen Generation System" power-required="3.0" default="on">				`
+`<resource-processing power-down-level=".5">`
+`  <process name="Oxygen Generation System" power-required="3.0" default="on">`			`
 	`<input resource="water" rate="72" ambient="false" />`
 	`<output resource="hydrogen" rate="8" ambient="false" />`
 	`<output resource="oxygen" rate="64" ambient="false" />`
 `  </process>`
 `</resource-processing>`
 
-Look for the <resource-processing> attribute tag being used in some of the buildings in [buildings.xml](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/resources/conf/buildings.xml) such as a `Lander Hab`
+Note that other parameters such as the exchange rate [in kg/sol], the power usage [in kW] requirement, etc. for a resource process are being modeled.
 
-Note that there are also other parameters such as the exchange rate [in kg/sol], the power usage [in kW] requirement, etc. for a resource process being modeled.
+Look for the <resource-processing> attribute tag being used in some of the buildings in [buildings.xml](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/resources/conf/buildings.xml) such as `Lander Hab`
+
