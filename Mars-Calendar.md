@@ -19,7 +19,14 @@ The Martian calendar used in mars-sim is a variant form of the [Utopian Calendar
 
 A day on Mars is called `sol`. One Martian year is referred to as an `orbit`. It is 668.5921 Martian sols long. 
 
-In mars-sim, about half of the orbits are 668 Sols long, and the other half are `leap-orbits` with 669 Sols. 
+In mars-sim, an standard orbit has 668 sols. If it is a leap orbit, it has 669 sols. 
+
+A leap orbit must satisfy the following 3 conditions at the same time :
+
+(1). divisible by 10, 
+(2). NOT divisible by 100,
+(3). divisible by 500.
+
 
 ### Martian Month 
 
