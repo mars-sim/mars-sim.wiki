@@ -1,5 +1,5 @@
 # Mars Calendar
-`Revised : 8 Jul 2018`
+`Revised : 15 Jul 2018`
 
 ## Timekeeping on Mars
 
@@ -23,7 +23,13 @@ In mars-sim, about half of the orbits are 668 Sols long, and the other half are 
 
 ### Martian Month 
 
-An orbit has 24 months with either 27 or 28 Sols:
+An orbit has 24 months with either 27 or 28 Sols. 
+
+A standard month has 28 sols. 
+
+If the month number is divisible by 6, that month has 27 sols. 
+
+If that year is leap orbit and the month number is 24, that month has 28 sols.
 
 | Month Name | # of Sols |
 | --- | --- |
