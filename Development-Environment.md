@@ -1,5 +1,5 @@
 # Development Environment
-`Revised : 20 Jun 2018`
+`Revised : 22 Jul 2018`
 
 To be able to test, compile and write codes for mars-sim, one would have to set up the initial development environment by obtaining the following software and installing them on your machine at the minimum : 
 
@@ -86,7 +86,7 @@ While the latest source codes are found in the Master Branch in GitHub, the loca
 * [[Setting Up Eclipse IDE with Git|Setting Up Eclipse IDE with Git]]
 * [[Setting Up Eclipse IDE with SVN|Setting Up Eclipse IDE with SVN]]
 
-> NOTE 1 : Eclipse Java IDE Oxygen 4.7.x is recommended 
+> NOTE 1 : Using Eclipse Java IDE Photon 4.8.x is recommended 
 
 > NOTE 2 : With Java 9 support, a library or a container can now be added to the module path as opposed to the classpath. see [Eclipse Project Oxygen.1a (4.7.1a) - New and Noteworthy](https://www.eclipse.org/eclipse/news/4.7.1a/#java-9)
 
