@@ -1,5 +1,5 @@
 # Mars Simulation Project Wiki Home
-`Revised : 6 Jul 2018`
+`Revised : 25 Jul 2018`
 
 This is the Wiki home page for the Mars Simulation Project, a free software Java project to create
 a simulation of future human settlement of Mars.
@@ -27,6 +27,7 @@ a simulation of future human settlement of Mars.
 1. [[Tasks and Missions|Tasks and Missions]]
 1. [[Weather|Weather]] - simulate weather effects and create a simplified climate modeling
 1. [[Missions|Missions]] - 12 available outdoor expeditions
+1. [[Field Reliability and Malfunctions | Field Reliability and Malfunctions]] - 39 malfunctions and how reliability is modeled
 
 
 ### C. Project Development
