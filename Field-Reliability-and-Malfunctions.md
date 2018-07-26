@@ -52,6 +52,6 @@ We have recently added reliability analysis modeling on top of the existing malf
 
 Now, mars-sim will keep track of the probability of failure for certain equipment and systems during the simulation. 
 
-This means that the failure rate, the Mean Time Between Failure (MTBF) and the reliability of parts are being tracked in real-time and updated dynamically based on latest field available data from all settlement.
+This means that the `failure rate`, the `Mean Time Between Failure` (MTBF) and the `reliability of parts` are being tracked in real-time and updated dynamically based on latest field available data from all settlement.
 
-Also, the field reliability data for parts is loosely associated with human factor type of malfunction.
+Also, the field reliability data for parts is loosely associated with `human factor` type of malfunction.
