@@ -1,10 +1,11 @@
 # Other Ideas
 
-`Revised : 24 Jul 2018`
+`Revised : 27 Jul 2018`
 
-* Settler Life Cycle - settler age tracking, life cycle (birth -> reproduction -> death)
+* Versioning - incorporate [Semantic Versioning Specification](https://semver.org/)
+* Settler Life Cycle - settler age tracking, life cycle (birth -> reproduction -> death).
 * Map Tool Improvements - Improving map and globe display.
-* Sound and Music - sounds and the events that trigger them.
+* Sound and Music - events that trigger more sound clips and improve background music.
 * Settlement Map Tool - A 2D overhead map of a settlement.
 * Scenarios - select scenarios or create custom made scenarios with goals.
 * Notification system - popup/fade in+out messages about critical events.
