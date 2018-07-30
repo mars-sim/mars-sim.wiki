@@ -8,7 +8,7 @@ Also we introduced `Food Production Processes` for handling a variety of food re
 
 If a settlement has a surplus of a food resource, another settlement that has a demand for it but does NOT have enough will trade with this settlement. 
 
-Some food resources can be utilized for making `Item Resource`. For instance, `cane fiber` is a fiber processed from the crop `sugarcane`. We also have `fiber cloth` which is a cloth made from `soy fiber` and `cane fiber`.
+Some food resources can be utilized for making other Amount Resources needed in a settlement. For instance, `cane fiber` is a fiber processed from the crop `sugarcane`. We also have `fiber cloth` which is a cloth made from `soy fiber` and `cane fiber`.
 
 We could definitely expand how others food resources could be utilized in manufacturing and construction and some might become the bases for plastics production, shredded plant material for strengthening bricks, bamboo or wood for construction, etc.
 
