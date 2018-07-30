@@ -13,33 +13,33 @@ a simulation of future human settlement of Mars.
 
 
 ### B. Core Concepts
+
+1. [[Building Function|Building Function]] - how the functions of a building is defined
+1. [[Construction Tree|Construction Tree]] - how to construct new buildings
+1. [[Field Reliability and Malfunctions | Field Reliability and Malfunctions]] - 39 malfunctions & how to model reliability
+1. [[Food Production|Food Production]] - how to model food resources
+1. [[Greenhouse Operation|Greenhouse Operation]] - how to model crop growth
 1. [[Mars Calendar|Mars Calendar]]
-1. [[Building Function|Building Function]]
-1. [[Construction Tree|Construction Tree]]
-1. [[Food Production|Food Production]]
-1. [[Greenhouse Operation|Greenhouse Operation]]
 1. [[Meteorite Impact|Meteorite Impact]]
-1. [[Radiation Exposure|Radiation Exposure]] 
+1. [[Missions|Missions]] - 12 available outdoor expeditions
+1. [[Radiation Exposure|Radiation Exposure]]  - the type of radiations and a settler's exposure
 1. [[Salvaging|Salvaging]]
 1. [[Settlement Objective|Settlement Objective]] - the overall purpose and function of a settlement
 1. [[Supply Depot|Supply Depot]]
 1. [[Sponsorship|Sponsorship]] - choose one of 7 available space agencies that sponsors a settlement
 1. [[Tasks and Missions|Tasks and Missions]]
 1. [[Weather|Weather]] - simulate weather effects and create a simplified climate modeling
-1. [[Missions|Missions]] - 12 available outdoor expeditions
-1. [[Field Reliability and Malfunctions | Field Reliability and Malfunctions]] - 39 malfunctions and how reliability is modeled
+
 
 
 ### C. Project Development
 
+1. [[Coding Recommendations|Coding Recommendations]]
 1. [[Development Roadmap|Road Map]]
 1. [[Development Environment|Development Environment]]
-1. [[Coding Recommendations|Coding Recommendations]]
-1. [[Translation|Translation]]
-1. [[UML Diagrams|UML Diagrams]]
 1. [[Miscellaneous|Miscellaneous]]
-1. Developer Meeting Logs (not moved, missing??)
-
+1. [[UML Diagrams|UML Diagrams]]
+1. [[Translation|Translation]]
 
 ### D. New Proposals (to be implemented in future)
 
