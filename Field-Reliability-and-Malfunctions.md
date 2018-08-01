@@ -48,7 +48,7 @@ In mars-sim, there's a total of 39 types of malfunctions that can happen :
 | Fuel Cell Stack Failure |
 | Meteorite Impact Damage |
 
-Beginning r4134, we added a form of reliability analysis modeling on top of the existing malfunction management. 
+Beginning r4133, we introduced a reliability modeling on top of the existing malfunction management. 
 
 As a result, the `failure rate`, the `Mean Time Between Failure` (MTBF) and the `reliability of parts` are being tracked in real-time and updated dynamically based on latest field available data from all settlement.
 
