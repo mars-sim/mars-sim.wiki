@@ -1,10 +1,10 @@
 # Reliability and Malfunctions
 
-`Revised : 25 Jul 2018`
+`Revised : 31 Jul 2018`
 
 The perils of living on Mars are very real. 
 
-In mars-sim, there's a total of 39 types of malfunctions that can strike. 
+In mars-sim, there's a total of 39 types of malfunctions that can happen : 
 
 | Malfunctions |
 | --- |
@@ -48,10 +48,10 @@ In mars-sim, there's a total of 39 types of malfunctions that can strike.
 | Fuel Cell Stack Failure |
 | Meteorite Impact Damage |
 
-We have recently added reliability analysis modeling on top of the existing malfunction manage. 
+Beginning r4134, we added a form of reliability analysis modeling on top of the existing malfunction management. 
 
-Now, mars-sim will keep track of the probability of failure for certain equipment and systems during the simulation. 
+As a result, the `failure rate`, the `Mean Time Between Failure` (MTBF) and the `reliability of parts` are being tracked in real-time and updated dynamically based on latest field available data from all settlement.
 
-This means that the `failure rate`, the `Mean Time Between Failure` (MTBF) and the `reliability of parts` are being tracked in real-time and updated dynamically based on latest field available data from all settlement.
+Thus, the probability of failure of equipment and systems will be changed according to how often it fails during the simulation. 
 
-Also, the field reliability data for parts is loosely associated with `human factor` type of malfunction.
+In addition, the field reliability for a part is more closely associated with `part fatigue` type of malfunction than the  `human factor` type.
