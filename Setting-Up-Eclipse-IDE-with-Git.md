@@ -85,15 +85,15 @@ To change the build path's library to JavaSE-9 or above in each submodule (such 
 
 ## (E). Building mars-sim for distribution
 
-a. From Eclipse's Menu, Choose `Run | Run Configurations` to open a new window panel.
+1. From Eclipse's Menu, Choose `Run | Run Configurations` to open a new window panel.
 
-b. In the `Main` tab, below `Base directory` , type `${workspace_loc:/mars-sim}` in the empty textfield.
+2. In the `Main` tab, below `Base directory` , type `${workspace_loc:/mars-sim}` in the empty textfield.
 
-c. On the right of `Goals`, type `clean package install` in the empty textfield.
+3. On the right of `Goals`, type `clean package install` in the empty textfield.
 
-d. In the `JRE` tab, below the `Runtime JRE`, choose the target version of jdk that you will use to compile.
+4. In the `JRE` tab, below the `Runtime JRE`, choose the target version of jdk that you will use to compile.
 
-e. Click `Run` when done.
+5. Click `Run` when done.
 
 
 
