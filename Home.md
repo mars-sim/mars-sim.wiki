@@ -14,22 +14,22 @@ a simulation of future human settlement of Mars.
 
 ### B. Core Concepts
 
-1. [[Building Function|Building Function]] - how the functions of a building is defined
+1. [[Building Function|Building Function]] - System functions in a building
 1. [[Construction Tree|Construction Tree]] - how to construct new buildings
-1. [[Field Reliability and Malfunctions | Field Reliability and Malfunctions]] - 39 malfunctions & how to model reliability
-1. [[Food Production|Food Production]] - how to model food resources
-1. [[Greenhouse Operation|Greenhouse Operation]] - how to model crop growth
-1. [[Jobs]] - how to model jobs
-1. [[Mars Calendar|Mars Calendar]]
-1. [[Meteorite Impact|Meteorite Impact]]
-1. [[Missions|Missions]] - 12 available outdoor expeditions
-1. [[Radiation Exposure|Radiation Exposure]]  - the type of radiations and a settler's exposure
+1. [[Field Reliability and Malfunctions | Field Reliability and Malfunctions]] - Malfunctions reliability model
+1. [[Food Production|Food Production]] - Food resources model
+1. [[Greenhouse Operation|Greenhouse Operation]] - Crop growth model
+1. [[Jobs]] - Career model
+1. [[Mars Calendar|Mars Calendar]] - Timekeeping on Mars
+1. [[Meteorite Impact|Meteorite Impact]] - Disasters on Mars
+1. [[Missions|Missions]] - Outdoor expeditions
+1. [[Radiation Exposure|Radiation Exposure]]  - Radiations types and exposure model
 1. [[Salvaging|Salvaging]]
-1. [[Settlement Objective|Settlement Objective]] - the overall purpose and function of a settlement
+1. [[Settlement Objective|Settlement Objective]] - Overall purpose of a settlement
 1. [[Supply Depot|Supply Depot]]
-1. [[Sponsorship|Sponsorship]] - choose one of 7 available space agencies that sponsors a settlement
-1. [[Tasks|Tasks]]
-1. [[Weather|Weather]] - simulate weather effects and create a simplified climate modeling
+1. [[Sponsorship|Sponsorship]] - Space agencies that sponsors a settlement
+1. [[Tasks|Tasks]] - What to do on Mars
+1. [[Weather|Weather]] - Simulate weather effects
 
 
 
