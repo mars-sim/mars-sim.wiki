@@ -3,19 +3,25 @@
 
 With the exception of the `Alpha Crew`, the job of a settler is assigned in at the run-time at the beginning of a new simulation.
 
-A job is like a specialty. It determines the type of tasks that a settler would and would NOT perform. 
+A job is like a profession or a specialty. It determines the type of tasks that a settler would and would NOT perform. 
 
 Even though each settler is initially assigned a job, it can be changed manually by users.
 
 Also, the settlement prioritizes what jobs are needed.
 
 Therefore, it's based on the following 2 criteria :  
-(1). The Capability of a settler
+(1). The capability of a settler
 (2). The need of the settlement
 
-When the settlement has a need for a task to be performed. The job that encompasses this task will be highlighted.
+The capability score is based on the natural attributes as well as the skill and its level of a person. 
 
-When mars-sim calculates the `Best Job Prospect` of a job. It means looking for the best person in the settlement who has the highest capability score for this job.
+e.g. In case of the `Areologist` job, a person's capability score is the weighted sum of his `Areology Skill` level, `Academic Aptitude` and `Experience Aptitude` points.
+
+mars-sim will calculate which candidate has the `Best Job Prospect` of a job, thus looking for the best person in the settlement who has the highest capability score for this job.
+
+At the same time, when the settlement has a urgent need for a particular task to be performed. The need score will be very high and a person also having a high capability for the job related to this task.
+
+e.g. In case of the `Areologist` job, the need score is based on the current usage and level of the (active) `Areology Research` across all the labs (including the rover's makeshift labs) and the number of on-going `Areology Missions`.
 
 > Note that the `JobManager` class is responsible for computing the `Job Prospect` score on each settler. 
 
