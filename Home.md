@@ -28,7 +28,7 @@ a simulation of future human settlement of Mars.
 1. [[Settlement Objective|Settlement Objective]] - the overall purpose and function of a settlement
 1. [[Supply Depot|Supply Depot]]
 1. [[Sponsorship|Sponsorship]] - choose one of 7 available space agencies that sponsors a settlement
-1. [[Tasks and Missions|Tasks and Missions]]
+1. [[Tasks|Tasks]]
 1. [[Weather|Weather]] - simulate weather effects and create a simplified climate modeling
 
 
