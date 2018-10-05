@@ -13,7 +13,11 @@ Therefore, it's based on the following 2 criteria :
 (1). The Capability of a settler
 (2). The need of the settlement
 
-> Note that the `JobManager` class is responsible for computing the `Job Prospect` for each settler. 
+When the settlement has a need for a task to be performed. The job that encompasses this task will be highlighted.
+
+When mars-sim calculates the `Best Job Prospect` of a job. It means looking for the best person in the settlement who has the highest capability score for this job.
+
+> Note that the `JobManager` class is responsible for computing the `Job Prospect` score on each settler. 
 
 There is a total of 17 types of Jobs as follows : 
 
