@@ -39,12 +39,12 @@ There is a total of 17 types of Jobs as follows :
 | Doctor |
 | Driver |
 | Engineer |
-| Manager* |
 | Mathematician |
 | Meteorologist |
 | Physicist |
+| Politician* |
 | Reporter |
 | Technician |
 | Trader|
 
-> Note : The Manager Job can be taken by the Mayor of the settlement only.
+> Note : The Politician Job can be taken by the Mayor of the settlement only.
