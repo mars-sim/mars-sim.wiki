@@ -1,6 +1,6 @@
 # Road Map
 
-`Revised : 14 Jul 2018`
+`Revised : 6 Oct 2018`
 
 > Note: this roadmap is NOT set in stone and is subject to change throughout development.
 
@@ -40,18 +40,20 @@
 ##
 ## `Current Release` (still in-work)
 
-`as of 2018-07-14`
+`as of 2018-10-06`
 
 ### v3.1.0 
-* skips v3.08 and incorporate all of its proposed features into v3.1.0
-* transition to/rebuild the UI with JavaFX.
+* Working on v3.1.0-b2.
+* v3.1.0-b1 released in 2018-07-30 
+* Skips v3.08 and incorporates all of its proposed features into v3.1.0
+* Transitions to/rebuilds the UI with JavaFX.
 * New UI elements :
   - Main Menu : chooses to start a new sim, load from a saved sim, screen resolutions, etc.
   - Notification boxes : stackable popups for 4 types of historical events (malfunctions, medical, hazards, & transport)
   - Help Browser : versatile html5-compliant browser for displaying inline help.
   - 2 theme skins
   - buttons for sound pane, speed pane, & Earth/Mars calendar
-  - chat box
+  - chat box and console screen
   - quotation popup
   - dot matrix news ticker
 
