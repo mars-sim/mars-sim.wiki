@@ -1,8 +1,27 @@
 # Weather
 
-1. Beginning in 3.07, we incorporate various weather elements such as (1) outside temperature, (2) outdoor air pressure, (3) wind directions, (4) wind speeds, (5) solar irradiance, (6) optical index, (7) air density, (8). solar declination angle, (9). zenith angle etc. They are based on theoretical formulae as well as actual data from the two Viking missions and data from more recent Mars missions. It was said that the seasonal variations is primarily due to solar influence as well as freezing and thawing of a significant fraction of the atmosphere at the polar caps. We do NOT have a complete weather model for mars-sim.
+`Revised : 9 Oct 2018`
 
-2. In future, we may use that weather information to allow modeling of dirigibles (lighter than air craft), aerobreaking maneuvers, reduced life support requirements in lower lying terrain, wind directions and speeds for wind turbines, dust storms to cover solar panels and block communications, weather satellites in orbit, and generally more tasks for the meteorologically inclined settlers.
+Studies on weather metrics have been on-going since the 1960s. 
+
+It was said that the seasonal variations on Mars is primarily due to solar influences as well as freezing and thawing of a significant fraction of the atmosphere at the polar caps. 
+
+Many theoretical framework have been proposed for constructing a weather model on Mars that may corroborate with actual surface data from the two Viking missions and from more recent Mars missions. 
+
+Even though, we do NOT have a complete weather model for mars-sim, beginning in 3.07, we incorporate various weather elements such as 
+
+1. Outside Temperature
+1. Outdoor Air Pressure
+1. Air Density
+1. Wind Direction
+1. Wind Speed
+1. Solar Irradiance
+1. Optical Depth
+1. Solar Declination Angle
+1. Zenith Angle
+
+
+In future, we may make use of weather information to allow modeling of dirigibles (lighter than air craft), aerobreaking maneuvers, reduced life support requirements in lower lying terrain, wind directions and speeds for wind turbines, dust storms that cover solar panels and block communications, putting up weather balloons, and how the data may be useful for the meteorologically-inclined settlers to carry out analysis.
 
 References:
 
