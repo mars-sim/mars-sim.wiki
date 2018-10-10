@@ -7,7 +7,7 @@ Relationship impacts the interactions between individual affects tasks, missions
 
 In mars-sim, the relationship is modeled as a permutation (i.e. `one-way`) score between any two individuals. They are NOT reciprocal.
 
-Thus the opinion of A on B is NOT the same as the opinion of B on A.
+Thus the opinion of A on B is NOT the same as the opinion of B on A. `{A, B}` is not equal to `{B, A}`
 
 This opinion is in the form of an opinion score upon contact between any two individuals. 
 
