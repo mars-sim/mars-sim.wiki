@@ -1,5 +1,5 @@
 # Coding Recommendations
-`Revised : 31 May 2018`
+`Revised : 12 Oct 2018`
 
 The project uses the following guidelines : 
 
@@ -26,11 +26,20 @@ Alternatively, the UDDetector plugin can find unused code for you.
 Note that English is in messages.properties in mars-sim-core's resources folder
 
 
-### Tabs set to 4 spaces & consistent indentation.
+### Indentation
+
+Tabs set to 4 spaces. Be consistent with indentation.
 
 
-### Consistent naming conventions (no Hungarian notation).
+### Consistent Naming Conventions 
+
+Use CamelCase instead of Hungarian notation.
+
+see https://www.javatpoint.com/java-naming-conventions 
+
+If setting up an enum class for the class `ABC`, name it as `ABCType`. 
 
 
-### Keep access to fields and methods as restricted as you can.
+### Controlling Access
 
+Keep access to fields and methods as restricted as you can.
