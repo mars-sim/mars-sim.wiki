@@ -18,13 +18,6 @@ While the `Job` defines the kind of tasks a person will perform, the `Role` of a
 | Chief of Science |
 | Chief of Safety and Health |
 | Chief of Supply and Resources |
-| Chief of Engineering |
-| Chief of Mission Planning |
-| Chief of Logistics and Operations |
-| Chief of Agriculture |
-| Chief of Science |
-| Chief of Safety and Health |
-| Chief of Supply and Resources |
 | Engineering Specialist |
 | Mission Specialist |
 | Logistic Specialist |
