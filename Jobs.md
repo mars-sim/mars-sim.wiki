@@ -1,5 +1,5 @@
 # Jobs
-`Revised : 4 Oct 2018`
+`Revised : 18 Oct 2018`
 
 With the exception of the `Alpha Crew`, the job of a settler is assigned in at the run-time at the beginning of a new simulation.
 
@@ -12,8 +12,8 @@ There is a total of 17 types of Jobs as follows :
 
 | Type of Jobs |
 | --- |
-| Aerologist |
 | Architect |
+| Areologist |
 | Astronomer |
 | Biologist |
 | Botanist |
@@ -30,7 +30,7 @@ There is a total of 17 types of Jobs as follows :
 | Technician |
 | Trader|
 
-> Note : The Politician Job can be taken by the Mayor of the settlement only.
+> Note : The `Politician` Job is for only the Mayor/President of a large settlement only.
 
 The settlement prioritizes what jobs are needed from time to time.
 
