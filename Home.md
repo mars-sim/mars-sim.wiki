@@ -23,6 +23,7 @@ a simulation of future human settlement of Mars.
 1. [[Mars Calendar|Mars Calendar]] - Timekeeping on Mars
 1. [[Meteorite Impact|Meteorite Impact]] - Disasters on Mars
 1. [[Missions|Missions]] - Outdoor expeditions
+1. [[Personality|Personality]]
 1. [[Radiation Exposure|Radiation Exposure]]  - Radiations types and exposure model
 1. [[Relationship|Relationship]]
 1. [[Role|Role]]
@@ -30,8 +31,8 @@ a simulation of future human settlement of Mars.
 1. [[Settlement Objective|Settlement Objective]] - Overall purpose of a settlement
 1. [[Settlement Templates|Settlement Templates]] - Type of settlements 
 1. [[Skills|Skills]]
-1. [[Supply Depot|Supply Depot]]
 1. [[Sponsorship|Sponsorship]] - Space agencies that sponsors a settlement
+1. [[Supply Depot|Supply Depot]]
 1. [[Tasks|Tasks]] - What to do on Mars
 1. [[Weather|Weather]] - Simulate weather effects
 
