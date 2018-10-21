@@ -1,19 +1,19 @@
 # Personality
 `Revised : 20 Oct 2018`
 
-mars-sim uses two separate personality indices, the Myers-Briggs Type Indicator (MBTI) and the Big Five personalities (aka OCEAN).
+mars-sim uses two separate personality indices, the `Myers-Briggs Type Indicator` (MBTI) and the `Big Five` personalities (aka OCEAN).
 
 Jung's typology theories postulated a sequence of four cognitive functions (thinking, feeling, sensation, and intuition), each having one of two polar orientations (extraversion or introversion), giving a total of eight dominant functions. 
 
 (A). Four main functions of consciousness:
-     - 2 perceiving functions: Intuition (N) vs. Sensation (S) 
-     - 2 judging functions: Feeling (F) vs. Thinking (T) 
+     - 2 perceiving functions: `Intuition (N)` vs. `Sensation (S)` 
+     - 2 judging functions: `Feeling (F)` vs. `Thinking (T)` 
 
-(B). Two main attitude types: Extraversion (E) vs. Introversion (I)
+(B). Two main attitude types: `Extraversion (E)` vs. `Introversion (I)`
 	
 The MBTI is based on these eight hypothetical functions, although with some differences in expression from Jung's model.
 
-(C). The last two types are Judging (J) vs. Perceiving (P)
+(C). The last two types are `Judging (J)` vs. `Perceiving (P)`
  
 While the Jungian model offers empirical evidence for the first 3 dichotomies, it is unclear whether the Briggs had evidence for the J-P preference.
 
