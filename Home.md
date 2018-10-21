@@ -16,10 +16,10 @@ a simulation of future human settlement of Mars.
 
 1. [[Building Function|Building Function]] - System functions in a building
 1. [[Construction Tree|Construction Tree]] - how to construct new buildings
-1. [[Field Reliability and Malfunctions | Field Reliability and Malfunctions]] - Malfunctions reliability model
 1. [[Food Production|Food Production]] - Food resources model
 1. [[Greenhouse Operation|Greenhouse Operation]] - Crop growth model
 1. [[Jobs]] - Career model
+1. [[Malfunctions and Field Reliability | Malfunctions and Field Reliability]] - Malfunctions and reliability model
 1. [[Mars Calendar|Mars Calendar]] - Timekeeping on Mars
 1. [[Meteorite Impact|Meteorite Impact]] - Disasters on Mars
 1. [[Missions|Missions]] - Outdoor expeditions
