@@ -1,5 +1,5 @@
 # Mars Simulation Project Wiki Home
-`Revised : 12 Oct 2018`
+`Revised : 20 Oct 2018`
 
 This is the Wiki home page for the Mars Simulation Project, a free software Java project to create
 a simulation of future human settlement of Mars.
@@ -29,6 +29,7 @@ a simulation of future human settlement of Mars.
 1. [[Salvaging|Salvaging]]
 1. [[Settlement Objective|Settlement Objective]] - Overall purpose of a settlement
 1. [[Settlement Templates|Settlement Templates]] - Type of settlements 
+1. [[Skills|Skills]]
 1. [[Supply Depot|Supply Depot]]
 1. [[Sponsorship|Sponsorship]] - Space agencies that sponsors a settlement
 1. [[Tasks|Tasks]] - What to do on Mars
