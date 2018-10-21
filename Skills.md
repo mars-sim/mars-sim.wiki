@@ -20,7 +20,7 @@ Every settler has skills at their disposal. These can prove useful in various ta
 1. `Physics` - the study of matter and its motion through space and time, along with related concepts such as energy and force.
 1. `Trading` - the transfer of the ownership of goods from one person or entity to another by getting something in exchange from the buyer.
 
-Each person can acquire a number of skills and these skills are not necessarily correspondent to one's career.
+Each person can acquire a number of skills and these skills are not necessarily related to one's career/job.
 
 e.g. A person whose is a Botanist may have a level 1 Botany skill at the start of the sim.
 
