@@ -14,6 +14,7 @@ a simulation of future human settlement of Mars.
 
 ### B. Core Concepts
 
+1. [[Attributes|Attributes]] - The natural attributes of a person and the robotic attributes of a robot
 1. [[Building Function|Building Function]] - System functions in a building
 1. [[Construction Tree|Construction Tree]] - how to construct new buildings
 1. [[Food Production|Food Production]] - Food resources model
