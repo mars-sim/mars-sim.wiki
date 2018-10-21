@@ -1,6 +1,6 @@
-# Reliability and Malfunctions
+# Malfunctions and Field Reliability
 
-`Revised : 31 Jul 2018`
+`Revised : 20 Oct 2018`
 
 The perils of living on Mars are very real. 
 
@@ -54,4 +54,4 @@ As a result, the `failure rate`, the `Mean Time Between Failure` (MTBF) and the 
 
 Thus, the probability of failure of equipment and systems will be changed according to how often it fails during the simulation. 
 
-In addition, the field reliability for a part is more closely associated with `part fatigue` type of malfunction than the  `human factor` type.
+In addition, the field reliability for a part is more closely associated with `part fatigue` type of malfunctions than the  `human factor` type.
