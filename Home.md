@@ -24,6 +24,7 @@ a simulation of future human settlement of Mars.
 1. [[Mars Calendar|Mars Calendar]] - Timekeeping on Mars
 1. [[Meteorite Impact|Meteorite Impact]] - Disasters on Mars
 1. [[Missions|Missions]] - Outdoor expeditions
+1. [[Observatory|Observatory]]
 1. [[Personality|Personality]]
 1. [[Radiation Exposure|Radiation Exposure]]  - Radiations types and exposure model
 1. [[Relationship|Relationship]]
@@ -58,7 +59,6 @@ a simulation of future human settlement of Mars.
 1. [[Interactive Help|Interactive Help]] - one step beyond the Inline Help
 1. [[Map Improvements|Map Improvements]]
 1. [[New Vehicles|New Vehicles]]
-1. [[Observatory|Observatory]]
 1. [[Refitting Buildings|Refitting Buildings]]
 1. [[Roads|Roads]]
 1. [[Settler Lifecycle|Settler Lifecycle]]
