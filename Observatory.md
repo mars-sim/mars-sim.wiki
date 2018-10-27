@@ -2,10 +2,15 @@
 `Revised : 26 Oct 2018`
 
 As of v2.87, we added the followings : 
-(1) an astronomical observatory building function
-(2) added `Astronomer` job
-(3) added `Astronomy Science` as a scientific study
-(4) added an AI task called `ObserveAstronomicalObjects` 
+
+(1). `AstronomicalObservation` building function
+
+(2). `Astronomer` job
+
+(3). `Astronomy Science` as a scientific study
+
+(4). an AI task called `ObserveAstronomicalObjects` 
+
 
 The observatory has a research building function that allows a researcher to perform astronomy research. He may propose and write papers 
 
