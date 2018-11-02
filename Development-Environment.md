@@ -52,6 +52,14 @@ Go to `Desktop Settings` tab and choose the one you want. However, it doesn't al
 
 In that case, you can always go to `Environment Variables` panel to manually alter the `Path` variable in such a way that you decide which whichever Java version will be run. Note that the order of precedence is paramount.   
 
+### D. Workaround for JDK11 and OpenJFX
+
+For making it possible to run the simulation from an IDE under JDK11 and OpenJFX, you need to add the following options to the JVM command line:
+
+`--module-path <path-to-jfx>\javafx-sdk-11\lib\ --add-modules=ALL-MODULE-PATH --add-opens javafx.base/com.sun.javafx.runtime=ALL-UNNAMED --add-opens javafx.controls/com.sun.javafx.scene.control.behavior=ALL-UNNAMED --add-opens javafx.controls/com.sun.javafx.scene.control=ALL-UNNAMED --add-opens javafx.base/com.sun.javafx.binding=ALL-UNNAMED --add-opens javafx.base/com.sun.javafx.event=ALL-UNNAMED --add-opens javafx.graphics/com.sun.javafx.stage=ALL-UNNAMED`
+
+The `--module-path` should point to the installation directory of OpenJFX. The `--add-modules=ALL-MODULE-PATH` is a very broad option, this can be reduced to specific module dependencies later. With `--add-opens module/package=ALL-UNNAMED`, packages within modules can be made accessible for unnamed modules, in this case, the compiled classes of mars-sim. The current set of exceptions to the JDK11 access control system should get reduced with updated versions of the libraries that are currently not supporting java modules. 
+
 ## (2). Package Management Tool
 
 [Maven](http://maven.apache.org/) has been adopted as mars-sim's default build tool a few years ago because it's handy for running junit tests, handling dependencies, creating .class files and generating the jars.
