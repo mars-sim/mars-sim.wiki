@@ -1,10 +1,11 @@
 # New Vehicles
+`Revised : 04 Nov 2018`
 
 Here is a list of proposed vehicles one could add to the simulation:
 
 * Automated Cargo Hauler - An unmanned robotic vehicle that travels between settlements on cleared paths or roads, following navigation beacons. It carries cargo that is barter traded between the two settlements. These vehicles will occasionally break down and need to be to towed back to base for repairs.
 
-* ROV - An unmanned remote operated vehicle (ROV) similar to the NASA MER or MSL rovers. It is remotely driven from a settlement to explore nearby sites of interest, performing scientific analysis and prospecting for mineral concentrations in place of a fully crewed exploration rover mission. An ROV moves slowly and is powered by an RTG. It requires a person at it's home settlement actively controlling it and must wait between operating sessions. ROV's occasionally break down and must be towed back to the settlement for repairs.
+* Remote Operated Vehicle (ROV) - A ROV similar to the NASA MER or MSL rovers. It is remotely driven from a settlement to explore nearby sites of interest, performing scientific analysis and prospecting for mineral concentrations in place of a fully crewed exploration rover mission. An ROV moves slowly and is powered by an Radioisotope Thermoelectric Generator (RTG). It requires a person at it's home settlement actively controlling it and must wait between operating sessions. ROV's occasionally break down and must be towed back to the settlement for repairs.
 
 * Earth Return Vehicle (ERV) - ERV's allow crews of four Martian settlers to leave Mars and return to Earth. An ERV is located at an ERV base building, which has resource processes and storage to provide the ERV with methane fuel, oxygen and water (which can also be used by the settlement). After an ERV blasts off, the ERV base building is no longer useful and can be salvaged for parts. We will have to decide what reasons a crew of settlers will choose to return to Earth. Perhaps this will be based on length of stay on Mars, over crowding at the settlement, or due to medical problems that can't be treated at the settlement.
 
