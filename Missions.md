@@ -1,5 +1,5 @@
 # Missions
-`Revised : 6 Jul 2018`
+`Revised : 6 Nov 2018`
 
 Missions are outdoor expeditions undertaken by settlers. 
 
@@ -26,3 +26,4 @@ The 12 types of Missions are as follows :
 | Trade |
 | Travel To Settlement |
 
+See the on-going project #12 in https://github.com/mars-sim/mars-sim/projects with regard to modeling the `Mission Planning` aspect of the simulation.
