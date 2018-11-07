@@ -47,4 +47,4 @@ Also, during the Approval stage, a senior leader such as a commander, sub-comman
 3. Requester's Mission Qualification Score
 4. A small random number (between +10 and -10)
 
-The Mission Plan may be marked up to 10 times by various upper management folks. If the total score passes a certain threshold, the Mission would be approved.
+The Mission Plan must be reviewed and scored 5 times separately (hopefully by up to 5 different senior leaders). If the total score passes a certain threshold, the Mission is approved.
