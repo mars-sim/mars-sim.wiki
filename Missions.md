@@ -27,3 +27,24 @@ The 12 types of Missions are as follows :
 | Travel To Settlement |
 
 See the on-going project #12 in https://github.com/mars-sim/mars-sim/projects with regard to modeling the `Mission Planning` aspect of the simulation.
+
+A typical mission comprises a few stages as follows : 
+
+| Stages |
+| --- |
+| Organizing |
+| Approving the Mission Plan |
+| Embarking |
+| Travelling to Next Nav Point |
+| (Various Stages depending on the Mission) |
+| Disembarking |
+ 
+At the beginning, if the starting member cannot find mission capable personnel or adequate resources, he/she may fail to successfully organize the excursion. 
+
+Also, during the Approval stage, a senior leader such as a commander, sub-commander, or a chief will review the mission plan and provide a composite score that is made up of the following areas : 
+1. Requester's cumulative job rating
+2. Requester's relationship score with the reviewer
+3. Requester's Mission Qualification Score
+4. A small random number (between +10 and -5)
+
+The Mission Plan may be marked up to 10 times by various upper management folks. If the total score passes a certain threshold, the Mission would be approved.
