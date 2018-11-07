@@ -45,6 +45,6 @@ Also, during the Approval stage, a senior leader such as a commander, sub-comman
 1. Requester's cumulative job rating
 2. Requester's relationship score with the reviewer
 3. Requester's Mission Qualification Score
-4. A small random number (between +10 and -5)
+4. A small random number (between +10 and -10)
 
 The Mission Plan may be marked up to 10 times by various upper management folks. If the total score passes a certain threshold, the Mission would be approved.
