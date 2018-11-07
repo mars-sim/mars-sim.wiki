@@ -1,12 +1,17 @@
+# Radiation Exposure
+`Revised : 07 Nov 2018`
+
 In mars-sim, there are three types of radiation events:
 
-1. Baseline radiation
+1. Baseline Radiation
 2. Galactic Cosmic Rays (GCR) 
 3. Solar Energetic Particles (SEP)
 
-In a GCR event, EVA operations are minimized but are usually not prevented.
+The Baseline Radiation is the standard dose of background radiation received during an EVA operation.
 
-In a SEP event, EVA operations are prevented in order to reduce radiation exposure. 
+In a GCR event, EVA operations are minimized but are not necessarily prevented.
+
+In a SEP event, EVA operations are usually prevented (unless the repairs are critical for the survival of the settlement) in order to reduce the exposure of the high dose of radiation exposure. 
 
 We calculate the probability of exposure based on NASA recent studies on Curiosity's Radiation Assessment Detector (RAD).
 
@@ -20,7 +25,7 @@ For assessment, we define the Exposure Interval as:
 2. Annual
 3. Career
 
-The exposure level is in the unit of milli-Sieverts.
+The exposure level is in the unit of milli-Sieverts [milli-Sv].
 
 ## REFERENCES
 
