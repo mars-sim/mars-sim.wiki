@@ -123,6 +123,30 @@ As of [r4055](https://github.com/mars-sim/mars-sim/commit/2f194b9f24ef4e9f7d5a2e
 >  - Use classpath of module : mars-sim-main
 >  - JRE : C:\Program Files\Java\jdk-10.0.1\jre (or YOUR PATH to a specific version of JDK)
 
+> Note C : For building with JDK 11, add the following to pom.xml to fix the problem with Groovy 2.5.3 requiring JAXB:
+
+
+    <dependency
+        <groupId>javax.xml.bind</groupId>
+        <artifactId>jaxb-api</artifactId>
+        <version>2.2.11</version>
+    </dependency>
+    <dependency>
+         <groupId>com.sun.xml.bind</groupId>
+        <artifactId>jaxb-core</artifactId>
+        <version>2.2.11</version>
+        </dependency>
+    <dependency>
+        <groupId>com.sun.xml.bind</groupId>
+        <artifactId>jaxb-impl</artifactId>
+        <version>2.2.11</version>
+    </dependency>
+    <dependency>
+        <groupId>javax.activation</groupId>
+        <artifactId>activation</artifactId>
+        <version>1.1.1</version>
+    </dependency>
+
 
 ### D. [Netbean IDE](https://netbeans.org/)
 One must first experiment in setting up how to launch mars-sim from within Netbean.
