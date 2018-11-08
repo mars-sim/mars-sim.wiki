@@ -95,7 +95,6 @@ One may also compute the MATURING phase to be from 73% to 100%.
 Thus, at 100%, the crop is good for harvest. 
 
 ### Edible Biomass
-(EDIT 1 : 30 Mar 2017)
 
 Let's use Taro as the example to illustrate how we derive the edible-biomass,
 
@@ -122,8 +121,7 @@ To obtain the daily harvest mass [g/sqm/day], we divide it by 200 days
 
 Thus, we arrive at the edible-biomass of 4.7 g/m2/d for Taro
 
-## Future Modeling 
-(EDIT 1 : 31 Mar 2017)
+## Future Modeling
 
 The Multivariate Polynomial Regression (MPR) Model is a crop model that consists of a set of nonlinear polynomial equations, six for each crop.
 
