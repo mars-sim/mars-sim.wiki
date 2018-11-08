@@ -5,7 +5,7 @@
 
 In mars-sim, [Farming](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/structure/building/function/farming/Farming.java) is the class responsible for defining the greenhouse operation (which is one of the [Building Function](https://github.com/mars-sim/mars-sim/wiki/Building-Function)s) of an `Inflatable Greenhouse`, `Inground Greenhouse` or `Large Greenhouse`.
 
-On the other hand, [CropType](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/structure/building/function/farming/CropType.java) is the class that model all the crucial steps for the growing cycle of a crop.
+On the other hand, [CropType](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/structure/building/function/farming/CropType.java) is the class that model all the crucial steps running through the full growing cycle of a crop.
 
 In terms of modeling how a food crop grows, we develop an in-house Crop Model as follows : 
 
