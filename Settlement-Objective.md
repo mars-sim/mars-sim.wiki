@@ -1,3 +1,6 @@
+## Settlement Objective
+`Revised : 08 Nov 2018`
+
 Each settlement should be able to declare some well-defined goal(s).
 
 These stated goals will affect how a settlement will develop and expand and may even affect some of the design of a settlement such as building placement patterns and construction priority.
@@ -11,7 +14,7 @@ There are six types of objectives available :
 * Trade Town
 * Tourism
 
-Changing a settlement objective will affect how the GoodsManager calculate the VP of various resources, thereby affecting the priority of manufacturing, food production and crop farming in that settlement.
+Changing a settlement objective will affect how `GoodsManager` calculates the VP of various resources, thereby affecting the priority of manufacturing, food production and crop farming in that settlement.
 
 In version after 3.1.0, we may add : 
 
