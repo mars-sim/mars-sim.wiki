@@ -27,6 +27,7 @@ We also define the following 6 characteristics in [crops.xml](https://github.com
 ### Growth Phases
 
 We classify the food crops into a total of 14 crop categories as follows : 
+
 | Crop Categories |
 | --- |
 | bulbs |
@@ -45,6 +46,7 @@ We classify the food crops into a total of 14 crop categories as follows :
 | tubers |
 
 Some crop categories have unique growth phases, rather than the 'standard' phases as follows :  
+
 | Standard Phases |
 | --- |
 | incubation |
@@ -73,17 +75,17 @@ In case of Tubers, instead of using the standard growth phases, we have the foll
 
 The code snippet below is from [CropConfig](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/structure/building/function/farming/CropConfig.java) class, where we define the phases that a `Tubers` crop (such as "Sweet Potato" and "Yam") has to go through by percentages of growth. 
 
-> if (cat == CropCategoryType.TUBERS) {
-> 	phases.put(0, new Phase(PhaseType.INCUBATION, INCUBATION_PERIOD, 0));
-> 	phases.put(1, new Phase(PhaseType.PLANTING, 0.5D, 0));
-> 	phases.put(2, new Phase(PhaseType.SPROUTING, 1D, 14D));
-> 	phases.put(3, new Phase(PhaseType.LEAF_DEVELOPMENT, 1D, 5D));
-> 	phases.put(4, new Phase(PhaseType.TUBER_INITIATION, 1D, 14D));
-> 	phases.put(5, new Phase(PhaseType.TUBER_FILLING, 1D, 40D));
-> 	phases.put(6, new Phase(PhaseType.MATURING, 1D, 27D));
-> 	phases.put(7, new Phase(PhaseType.HARVESTING, 0.75, 0));
-> 	phases.put(8, new Phase(PhaseType.FINISHED, 0.1, 0));
-> }
+> 		} else if (cat == CropCategoryType.TUBERS) {
+> 			
+> 			phases.put(0, new Phase(PhaseType.INCUBATION, INCUBATION_PERIOD, 0D));
+> 			phases.put(1, new Phase(PhaseType.PLANTING, 0.5D, 1D));
+> 			phases.put(2, new Phase(PhaseType.SPROUTING, 1D, 10D));
+> 			phases.put(3, new Phase(PhaseType.LEAF_DEVELOPMENT, 1D, 10D));
+> 			phases.put(4, new Phase(PhaseType.TUBER_INITIATION, 1D, 15D));
+> 			phases.put(5, new Phase(PhaseType.TUBER_FILLING, 1D, 39D));
+> 			phases.put(6, new Phase(PhaseType.MATURATION, 1D, 24D));
+> 			phases.put(7, new Phase(PhaseType.HARVESTING, 0.5, 1D));
+> 			phases.put(8, new Phase(PhaseType.FINISHED, 0.5, 0));
 
 As you can see, the SPROUTING phase is from 0 to 14 % (i.e. 14D above), LEAF_DEVELOPMENT phase is from 15% to 20% (i.e. 5D above). 
 
