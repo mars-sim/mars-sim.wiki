@@ -32,33 +32,33 @@ We classify the food crops into a total of 14 crop categories as follows :
 | --- |
 | bulbs |
 | corms |
-| flowers |
+| flowers* |
 | fruits |
-| fungi |
+| fungi* |
 | grains |
 | grasses |
 | leaves |
-| legumes|
+| legumes |
 | roots |
-| seeds |
-| spices |
+| seeds* |
+| spices* |
 | stems |
 | tubers |
 
-Some crop categories have unique growth phases, rather than the 'standard' phases as follows :  
+The crop categories with (*) above does NOT have 'unique' growth phases and have the 'standard' phases only :  
 
 | Standard Phases |
 | --- |
-| incubation |
-| planting |
-| germination |
-| growing |
-| harvesting |
-| finished |
+| Incubation |
+| Planting |
+| Germination |
+| Growing |
+| Harvesting |
+| Finished |
 
-Beginning v3.1.0, we began to implement alternative `Phenological Growth Phases` (see https://en.wikipedia.org/wiki/Phenology) for each crop category. 
+Beginning v3.1.0, we began to implement alternative `Phenological Growth Phases` for each crop category. 
 
-> `Phenology` is the study of periodic plant and animal life cycle events and how these are influenced by seasonal and interannual variations in climate, as well as habitat factors (such as elevation).
+> [Phenology](https://en.wikipedia.org/wiki/Phenology) is the study of periodic plant and animal life cycle events and how these are influenced by seasonal and interannual variations in climate, as well as habitat factors (such as elevation).
 
 These artificially distinctive phases mimic the fidelity of the life-cycle of a food crop in mars-sim.
 
