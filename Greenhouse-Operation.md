@@ -1,17 +1,20 @@
 ## Greenhouse Operation
+`Revised 07 Nov 2018`
 
 ### Crop Model
 
-In mars-sim, we implement the following crop model : 
+In mars-sim, [Farming](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/structure/building/function/farming/Farming.java) is the class responsible for defining the greenhouse operation (which is one of the [Building Function](https://github.com/mars-sim/mars-sim/wiki/Building-Function)s) of an `Inflatable Greenhouse`, `Inground Greenhouse` or `Large Greenhouse`.
 
-First, all food crop
+In terms of modeling how a food crop grows, we develop an in-house Crop Model as follows : 
+
+All food crop
 * a. require inputs (crop seed, nutrients, water, co2).
 * b. produce outputs (more crop seeds, o2, food, other materials).
 * c. need favorable environmental factors (temperature, amount of light, fertilizers and soil condition).
 * d. need work time from a settler or a bot (modified by stress, skill, etc.) 
 * e. need a specialized building to offer protection and control.
 
-Then, define the following six characteristics in `crops.xml` for each individual crop
+We also define the following 6 characteristics in [crops.xml](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/resources/conf/crops.xml) for each individual crop : 
 * (1) `growing-time` : # of sols
 * (2) `crop-category` : crop type
 * (3) `edible-biomass` : in tonnes per hectare or gram per square meter per day
@@ -20,29 +23,38 @@ Then, define the following six characteristics in `crops.xml` for each individua
 * (6) `daily-PAR` : in mole per square meter per day
 
 ### Growth Phases
-(EDIT 1 : 31 Mar 2017)
 
-There are 14 crop categories :
-* bulbs
-* corms
-* flowers
-* fruits
-* fungi
-* grains
-* grasses
-* leaves
-* legumes
-* roots
-* seeds
-* spices
-* stems
-* tubers
+We classify the food crops into a total of 14 crop categories as follows : 
+| Crop Categories |
+| --- |
+| bulbs |
+| corms |
+| flowers |
+| fruits |
+| fungi |
+| grains |
+| grasses |
+| leaves |
+| legumes|
+| roots |
+| seeds |
+| spices |
+| stems |
+| tubers |
 
-The 'standard' phases of growth are (1) incubation, (2) planting, (3) germination, (4) growing, (5)harvesting, (6) finished. 
+Some crop categories have unique growth phases, rather than the 'standard' phases as follows :  
+| Standard Phases |
+| --- |
+| incubation |
+| planting |
+| germination |
+| growing |
+| harvesting |
+| finished |
 
-Beginning v3.1.0, we began to implement alternative phenological growth phases (see https://en.wikipedia.org/wiki/Phenology) for each crop category. 
+Beginning v3.1.0, we began to implement alternative `Phenological Growth Phases` (see https://en.wikipedia.org/wiki/Phenology) for each crop category. 
 
-> Phenology is the study of periodic plant and animal life cycle events and how these are influenced by seasonal and interannual variations in climate, as well as habitat factors (such as elevation).
+> `Phenology` is the study of periodic plant and animal life cycle events and how these are influenced by seasonal and interannual variations in climate, as well as habitat factors (such as elevation).
 
 These artificially distinctive phases mimic the fidelity of the life-cycle of a food crop in mars-sim.
 
@@ -57,25 +69,25 @@ In case of Tubers, instead of using the standard growth phases, we have the foll
 * HARVESTING
 * FINISHED
 
-> 				} else if (cat == CropCategoryType.TUBERS) {
-> 					phases.put(0, new Phase(PhaseType.INCUBATION, INCUBATION_PERIOD, 0));
-> 					phases.put(1, new Phase(PhaseType.PLANTING, 0.5D, 0));
-> 					phases.put(2, new Phase(PhaseType.SPROUTING, 1D, 14D));
-> 					phases.put(3, new Phase(PhaseType.LEAF_DEVELOPMENT, 1D, 5D));
-> 					phases.put(4, new Phase(PhaseType.TUBER_INITIATION, 1D, 14D));
-> 					phases.put(5, new Phase(PhaseType.TUBER_FILLING, 1D, 40D));
-> 					phases.put(6, new Phase(PhaseType.MATURING, 1D, 27D));
-> 					phases.put(7, new Phase(PhaseType.HARVESTING, 0.75, 0));
-> 					phases.put(8, new Phase(PhaseType.FINISHED, 0.1, 0));
-> 				}
+The code snippet below is from [CropConfig](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/structure/building/function/farming/CropConfig.java) class, where we define the phases that a `Tubers` crop (such as "Sweet Potato" and "Yam") has to go through by percentages of growth. 
 
-The above code snippet is from CropConfig class, where we define the phases that a Tubers crop (such as "Sweet Potato" and "Yam") has to go through by  percentages of growth. 
+> if (cat == CropCategoryType.TUBERS) {
+> 	phases.put(0, new Phase(PhaseType.INCUBATION, INCUBATION_PERIOD, 0));
+> 	phases.put(1, new Phase(PhaseType.PLANTING, 0.5D, 0));
+> 	phases.put(2, new Phase(PhaseType.SPROUTING, 1D, 14D));
+> 	phases.put(3, new Phase(PhaseType.LEAF_DEVELOPMENT, 1D, 5D));
+> 	phases.put(4, new Phase(PhaseType.TUBER_INITIATION, 1D, 14D));
+> 	phases.put(5, new Phase(PhaseType.TUBER_FILLING, 1D, 40D));
+> 	phases.put(6, new Phase(PhaseType.MATURING, 1D, 27D));
+> 	phases.put(7, new Phase(PhaseType.HARVESTING, 0.75, 0));
+> 	phases.put(8, new Phase(PhaseType.FINISHED, 0.1, 0));
+> }
 
 As you can see, the SPROUTING phase is from 0 to 14 % (i.e. 14D above), LEAF_DEVELOPMENT phase is from 15% to 20% (i.e. 5D above). 
 
 One may also compute the MATURING phase to be from 73% to 100%. 
 
-At 100%, the crop is good for harvest. 
+Thus, at 100%, the crop is good for harvest. 
 
 ### Edible Biomass
 (EDIT 1 : 30 Mar 2017)
@@ -108,18 +120,19 @@ Thus, we arrive at the edible-biomass of 4.7 g/m2/d for Taro
 ## Future Modeling 
 (EDIT 1 : 31 Mar 2017)
 
-MPR Model is a crop model that consists of a set of nonlinear polynomial equations, six for each crop, developed using multivariate polynomial regression (MPR).
+The Multivariate Polynomial Regression (MPR) Model is a crop model that consists of a set of nonlinear polynomial equations, six for each crop.
 
 The dependent variables for three of the six MPR equations are the relative growth rates of 
 (a) total dry mass prior to formation of yield bearing organs, 
-(b) total dry mass after the formation of yield bearing organs, and 
+(b) total dry mass after the formation of yield bearing organs,
 (c) yield dry mass.
+
+See [pdf](http://www.usmarc.usda.gov/sp2UserFiles/ad_hoc/12755100FullTextPublicationspdf/Publications/fleisher/modelingcontrol2001.pdf)
 
 The independent variables used in each equation include the average PPF, T, and CO2 values (averaged from planting date up to the current time increment t), and the total or yield dry mass at t-1.
 
 The model-based predictive controller adjusts light intensity, atmospheric/elevated atmospheric carbon dioxide concentration, photosynthetic photon flux (PPF), average daily air temperature (T).
 
-see details at  http://www.usmarc.usda.gov/sp2UserFiles/ad_hoc/12755100FullTextPublicationspdf/Publications/fleisher/modelingcontrol2001.pdf
 
 ## Reference :
 1. Crop Production for Advanced Life Support Systems, P.18 Table 6, 8-11-2006
