@@ -1,5 +1,5 @@
 # Mars Simulation Project Wiki Home
-`Revised : 20 Oct 2018`
+`Revised : 9 Nov 2018`
 
 This is the Wiki home page for the Mars Simulation Project, a free software Java project to create
 a simulation of future human settlement of Mars.
@@ -19,6 +19,7 @@ a simulation of future human settlement of Mars.
 1. [[Construction Tree|Construction Tree]] - how to construct new buildings
 1. [[Food Production|Food Production]] - Food resources model
 1. [[Greenhouse Operation|Greenhouse Operation]] - Crop growth model
+1. [[Historical Events|Historical Events]] - recording and tracking past events
 1. [[Jobs]] - Career model
 1. [[Malfunctions and Field Reliability | Malfunctions and Field Reliability]] - Malfunctions and reliability model
 1. [[Mars Calendar|Mars Calendar]] - Timekeeping on Mars
