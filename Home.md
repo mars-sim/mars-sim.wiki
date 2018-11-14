@@ -18,6 +18,7 @@ a simulation of future human settlement of Mars.
 1. [[Building Function|Building Function]] - System functions in a building
 1. [[Construction Tree|Construction Tree]] - how to construct new buildings
 1. [[Economics|Economics]] - how Goods and Value Points are defined
+1. [[Equipment|Equipment]]
 1. [[Food Production|Food Production]] - Food resources model
 1. [[Greenhouse Operation|Greenhouse Operation]] - Crop growth model
 1. [[Historical Events|Historical Events]] - recording and tracking past events
