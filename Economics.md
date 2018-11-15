@@ -18,9 +18,7 @@ On the other hand, Value points is a way of measuring what the inhabitants of a 
 
 It's an important part of the AI as it helps determine what they manufacture, construct, salvage, trade, what missions and even some tasks they perform.  
 
-Value points basically help determine a settlement inhabitant's priorities.
-
-Value points are an abstract concept, representing the value of something collectively to a settlement's inhabitants.  Value points for `goods` are represented mathematically `(demand / (supply + 1))`.  
+Value points basically help determine a settlement inhabitant's priorities, representing the value of something collectively to a settlement's inhabitants.  VP is represented mathematically by `(demand / supply)` within a certain period of time.  
 
 Demand for food, for example, might be the estimated amount (kg) of food needed by the settlement population for one Sol.  
 The supply is how much (kg) food they have currently.  
