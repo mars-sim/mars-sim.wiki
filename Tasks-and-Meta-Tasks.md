@@ -6,7 +6,7 @@ Each settler is given a list of Tasks within the scope of his Role Type and his 
 
 Users may take a look at the Preference tab in the Person Window of each settler to discover his/her task preferences.
 
-While a settler normally undertakes one task at a time, some tasks requires a person to go to a specific area of a building/settlement and include executing sub-tasks (such as `Walking`).
+While a settler normally undertakes one task at a time, some tasks requires a person to walk to a specific area of a building/settlement and thus executing sub-tasks (such as `WalkOutside`, `ExitAirlock`, `WalkRoverInterior`, etc).
 
 Initially most settlers will spend much of their time performing Tasks that have to do survival by living off the land. They may be busy in maintenance, ensuring life support resources are well balanced, growing crops in greenhouses, and manufacturing needed parts and equipment in workshops. 
 
