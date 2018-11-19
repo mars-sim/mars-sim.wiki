@@ -1,10 +1,11 @@
 # Tasks
+`Revised 19 Nov 2018`
 
 There is a total of 40+ Tasks in mars-sim. 
 
-A settler may undertake one task at a time. However, some tasks have subtasks such as 'Walking'. 
+While a settler normally undertakes one task at a time, some tasks requires a person to go to a specific area of a building/settlement and include executing sub-tasks (such as `Walking`).
 
-Tasks are divided into three categories based upon the hour of `Work Shift` that he/she has.
+Tasks are divided into 3 categories based upon the hour of `Work Shift` that he/she has.
 
 | Categories of Tasks |
 | --- |
@@ -13,6 +14,12 @@ Tasks are divided into three categories based upon the hour of `Work Shift` that
 | Any Hour Tasks |
 
 For instance, during the duty hour of one's `Work Shift`, one will perform only `Work Hour Tasks` and `Any Hour Tasks`. During the off duty, one will perform only `Non-work Hour Tasks` and `Any Hour Tasks`.
+
+For a small settlement, each sol is divided into Work Shift `A` and `B`.
+
+For more developed settlement, each sol is divided into Work Shift `X`, `Y` and `Z`.
+
+If a person signs up for a mission, he will be put into the `On-Call` work Shift.
 
 Each settler is given a list of Tasks within the scope of his Role Type and his Job Type. 
 
