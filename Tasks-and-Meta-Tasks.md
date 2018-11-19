@@ -3,15 +3,21 @@
 
 There is a total of 40+ Tasks in mars-sim. 
 
+Each Meta Task class is mapped to a Task class. 
+
+Meta Task is a class that set up preconditions and filters for calculating the probability or likelihood of selecting the corresponding Task.
+
 While a settler normally undertakes one task at a time, some tasks requires a person to go to a specific area of a building/settlement and include executing sub-tasks (such as `Walking`).
 
-Tasks are divided into 3 categories based upon the hour of `Work Shift` that he/she has.
+Meta Tasks or Tasks are divided into 3 categories based upon the hour of `Work Shift` that he/she has.
 
 | Categories of Tasks |
 | --- |
 | Work Hour Tasks |
 | Non-work Hour Tasks |
 | Any Hour Tasks |
+
+> Note: that they are non-overlapping.
 
 For instance, during the duty hour of one's `Work Shift`, one will perform only `Work Hour Tasks` and `Any Hour Tasks`. During the off duty, one will perform only `Non-work Hour Tasks` and `Any Hour Tasks`.
 
