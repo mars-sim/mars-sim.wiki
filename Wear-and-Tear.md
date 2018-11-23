@@ -4,7 +4,7 @@
 
 This development idea involves refining the concept of `Wear and Tear` on equipment, vehicles, and buildings, etc. 
 
-First of all, wear from use over time plays into how likely an equipment may malfunction. 
+First of all, wear from use over time plays into how likely an equipment may [malfunction](https://github.com/mars-sim/mars-sim/wiki/Malfunctions-and-Field-Reliability). 
 
 As of 3.1.0-b2, the simulation currently tracks the amount of active use time for equipment, vehicles, and buildings between maintenance.
  
