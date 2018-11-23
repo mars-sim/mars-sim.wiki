@@ -1,5 +1,5 @@
 # Mars Simulation Project Wiki Home
-`Revised : 14 Nov 2018`
+`Revised : 23 Nov 2018`
 
 This is the Wiki home page for the Mars Simulation Project, a free software Java project to create
 a simulation of future human settlement of Mars.
@@ -39,8 +39,8 @@ a simulation of future human settlement of Mars.
 1. [[Sponsorship|Sponsorship]] - Space agencies that sponsors a settlement
 1. [[Supply Depot|Supply Depot]]
 1. [[Tasks|Tasks]] - What to do on Mars
+1. [[Wear and Tear|Wear and Tear]] - Maintenance model
 1. [[Weather|Weather]] - Simulate weather effects
-
 
 
 ### C. Project Development
@@ -51,6 +51,7 @@ a simulation of future human settlement of Mars.
 1. [[Miscellaneous|Miscellaneous]]
 1. [[UML Diagrams|UML Diagrams]]
 1. [[Translation|Translation]]
+
 
 ### D. New Proposals (to be implemented in future)
 
@@ -66,7 +67,6 @@ a simulation of future human settlement of Mars.
 1. [[Roads|Roads]]
 1. [[Settler Lifecycle|Settler Lifecycle]]
 1. [[Sound and Music|Sound and Music]]
-1. [[Wear and Tear|Wear and Tear]]
 1. [[Other Ideas|Other Ideas]]
 
 
