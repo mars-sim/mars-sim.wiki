@@ -1,4 +1,4 @@
-# Tasks and Meta Tasks
+# Tasks
 `Revised 19 Nov 2018`
 
 ## Performing Tasks
