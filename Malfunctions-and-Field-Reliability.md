@@ -1,6 +1,6 @@
 # Malfunctions and Field Reliability
 
-`Revised : 20 Oct 2018`
+`Revised : 23 Nov 2018`
 
 The perils of living on Mars are very real. 
 
@@ -52,6 +52,18 @@ Beginning r4133, we introduced a reliability modeling on top of the existing mal
 
 As a result, the `failure rate`, the `Mean Time Between Failure` (MTBF) and the `reliability of parts` are being tracked in real-time and updated dynamically based on latest field available data from all settlement.
 
-Thus, the probability of failure of equipment and systems will be changed according to how often it fails during the simulation. 
+Thus, the probability of failure of each equipment and part will be changed according to how often each of them fails during the simulation. 
 
-In addition, the field reliability for a part is more closely associated with `part fatigue` type of malfunctions than the  `human factor` type.
+The `MalfunctionManager` is responsible for updating the field reliability data.
+
+| Type of Malfunctions |
+| --- |
+| Part Fatigue |
+| Human Factor |
+| Software Quality Control |
+
+In addition, the field reliability for a part is most closely associated with `Part Fatigue` type of malfunctions than the  `Human Factor` type or the `Software Quality Control` type.
+
+The `Human Factor` type of malfunctions involve the nervousness factor (which is a part of one's personality) of a settler.
+
+On the other hand, the `Software Quality Control` type of malfunctions involves with a robot when an incident happens.
