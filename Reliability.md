@@ -2,14 +2,14 @@
 
 `Revised : 25 Nov 2018`
 
-Beginning r4133, we implemented new reliability modeling on top of the existing malfunction management. 
+Beginning r4133, we implemented new reliability modeling to coexist with the existing maintenance management as well as how malfunctions are handled in the simulation. 
 
 There are 3 metrics introduced : 
 - `Mean Time Between Failure (MTBF)`
 - `Failure Rate`
 - `Reliability`
 
-For a given malfunction, there is one composite metric primarily :
+For a given [malfunction](https://github.com/mars-sim/mars-sim/wiki/Malfunctions), there is one composite metric primarily :
 - `Probability of Failure`
 
 By definition, `MTBF` for a given part/component is the inverse of the `Failure Rate`. `MTBF` gives the average time between failures of that component. 
