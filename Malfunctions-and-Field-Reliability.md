@@ -48,11 +48,21 @@ In mars-sim, there's a total of 39 types of malfunctions that can happen :
 | Fuel Cell Stack Failure |
 | Meteorite Impact Damage |
 
-Beginning r4133, we introduced a reliability modeling on top of the existing malfunction management. 
+Beginning r4133, we implemented new reliability modeling on top of the existing malfunction management. 
 
-As a result, the `failure rate`, the `Mean Time Between Failure` (MTBF) and the `reliability of parts` are being tracked in real-time and updated dynamically based on latest field available data from all settlement.
+There are 3 metrics introduced : 
+- `Mean Time Between Failure (MTBF)`
+- `Failure Rate`
+- `Reliability`
 
-Thus, the probability of failure of each equipment and part will be changed according to how often each of them fails during the simulation. 
+For a given malfunction, there is one composite metric primarily :
+- `Probability of Failure`
+
+By definition, `MTBF` for a given part/component is the inverse of the `Failure Rate`. `MTBF` gives the average time between failures of that component. 
+
+At the beginning, each part may have a `Reliability` as high as 99.999% and a standard 3% `Failure Rate`. 
+
+All these metrics are being tracked in real-time, meaning that these 3 new metrics for the parts involved are computed and updated dynamically whenever an incident/malfunction occurs. And the probability of failure of that malfunction will be changed. 
 
 The `MalfunctionManager` is responsible for updating the field reliability data.
 
