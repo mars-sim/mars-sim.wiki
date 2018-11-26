@@ -1,6 +1,6 @@
 # Malfunctions and Field Reliability
 
-`Revised : 23 Nov 2018`
+`Revised : 25 Nov 2018`
 
 The perils of living on Mars are very real. 
 
@@ -62,9 +62,10 @@ By definition, `MTBF` for a given part/component is the inverse of the `Failure 
 
 At the beginning, each part may have a `Reliability` as high as 99.999% and a standard 3% `Failure Rate`. 
 
-All these metrics are being tracked in real-time, meaning that these 3 new metrics for the parts involved are computed and updated dynamically whenever an incident/malfunction occurs. And the probability of failure of that malfunction will be changed. 
+Al these metrics are being tracked in real-time, meaning that these 3 new metrics for the parts involved are computed and updated dynamically whenever an incident/malfunction occurs. Also, the probability of failure of that malfunction will be updated as well. Regardless, new reliability data is re-computed daily
 
-The `MalfunctionManager` is responsible for updating the field reliability data.
+The `MalfunctionFactory` class is responsible for storing the reliability, failure rate and MTBF of each Part while 
+the `MalfunctionManager` class is the one doing the update whenver a malfunction occurs. 
 
 | Type of Malfunctions |
 | --- |
