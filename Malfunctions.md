@@ -1,0 +1,51 @@
+# Malfunctions
+
+`Revised : 25 Nov 2018`
+
+The perils of living on Mars are very real. 
+
+In mars-sim, there's a total of 39 types of malfunctions that can happen : 
+
+| Malfunctions |
+| --- |
+| Air Leak |
+| Vehicle Fire |
+| Class A Fire |
+| Class B Fire |
+| Class C Fire |
+| Class D Fire |
+| Class K Fire |
+| Damaged Wheel |
+| Fuel Leak |
+| Generator Problems |
+| Rover Battery Failure |
+| EVA Battery Failure |
+| Communication System Failure |
+| Navigation System Failure |
+| Control Panel Malfunction |
+| Water Leak |
+| Heating Unit Failure |
+| Water Contamination |
+| Food Contamination |
+| Chemical Spill |
+| Suit Tear |
+| EVA Radio Failure |
+| Electrical Short |
+| Motor Failure |
+| Fuel Pump Failure |
+| Water Pump Failure |
+| Carbon Dioxide Pump Failure |
+| Kitchen Oven Failure |
+| Ventilation Fan Failure |
+| Kitchen Stove Failure |
+| Kitchen Autoclave Failure |
+| Kitchen Refrigerator Failure |
+| Kitchen Microwave Failure |
+| Solar Parabolic Mirror Failure |
+| LED Lighting Kit Failure |
+| Mushroom Containment Kit Failure |
+| Laser Sintering 3D Printer Failure |
+| Fuel Cell Stack Failure |
+| Meteorite Impact Damage |
+
+See [Reliability](https://github.com/mars-sim/mars-sim/wiki/Reliability) wiki on how malfunction affects parts reliability.
