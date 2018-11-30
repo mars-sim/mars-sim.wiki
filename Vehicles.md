@@ -1,5 +1,7 @@
-# Vehicles
+## Vehicles
 `Revised : 29 Nov 2018`
+
+### Vehicle Type
 
 As of v3.1.0, we have the following vehicles available for missions:
 
@@ -22,10 +24,10 @@ As of v3.1.0, we have the following vehicles available for missions:
 
 > Note 2 : for LUVs, they will be named `LUV 001`, `LUV 002`, `LUV 003`, etc.
 
-## Tools (Attachment for LUV)
+### Tools (Attachment for LUV)
 
-| Tools |
-| --- |
+| Tools | Description |
+| --- | --- |
 | Pneumatic Drill | A pneumatic hand for lifting |
 | Bulldozer blade |  A bulldozer blade (possible use for new structures) | 
 | Backhoe |  An excavating equipment with a digging bucket on the end of a two-part articulated arm |  
