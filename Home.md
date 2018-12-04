@@ -1,5 +1,5 @@
 # Mars Simulation Project Wiki Home
-`Revised : 29 Nov 2018`
+`Revised : 03 Dec 2018`
 
 This is the Wiki home page for the Mars Simulation Project, a free software Java project to create
 a simulation of future human settlement of Mars.
@@ -17,7 +17,8 @@ a simulation of future human settlement of Mars.
 1. [[Building Function|Building Function]] - System functions in a building
 1. [[Construction Tree|Construction Tree]] - how to construct new buildings
 1. [[Economics|Economics]] - how Goods and Value Points are defined
-1. [[Equipment|Equipment]]
+1. [[Equipment|Equipment]] - define equipment and containers
+1. [[EVA Suit|EVA Suit]] - the suit that enables human beings to perform extravehicular activities (EVA)
 1. [[Food Production|Food Production]] - Food resources model
 1. [[Greenhouse Operation|Greenhouse Operation]] - Crop growth model
 1. [[Historical Events|Historical Events]] - recording and tracking past events
