@@ -7,18 +7,17 @@ An `EVA suit` consists of the following 12 Parts (or Item Resources):
 
 | Parts |
 | --- |
-| Bag |
-| eva helmet |
-| helmet visor |
 | counter pressure suit |
 | coveralls |
-| suit heating unit |
-| eva gloves |
-| eva boots |
 | eva pads |
 | eva backpack |
 | eva antenna |
 | eva battery |
+| eva boots |
+| eva gloves |
+| eva helmet |
 | eva radio |
+| suit heating unit |
+| helmet visor |
 
 Players may choose to speed up the production of these EVA related parts as seen fit during the simulation.
