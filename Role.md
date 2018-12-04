@@ -1,5 +1,5 @@
 # Role
-`Revised : 12 Oct 2018`
+`Revised : 04 Dec 2018`
 
 Each settler is assigned with a [`Role`](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/person/RoleType.java) to play in mars-sim. 
 
@@ -26,12 +26,20 @@ While the `Job` defines the kind of tasks a person will perform, the `Role` of a
 | Science Specialist |
 | Resource Specialist |
 
-The role of a person is determined by both the Job he is holding as well as the type of skills and the level of thoses skills he possesses.
+The role of a person is determined by (1) one's job and (2) one's skill level.
 
-For a 4-person settlement, we use the 3-Division specialty scheme. One person will be assigned as the `Commander`, while the other 3 members will be assigned as `Safety Specialist`, a `Engineering Specialist` and a `Resource Specialist`.
+In every settlement, there is a `Commander` who is the head of operations. 
 
-For a settlement with 48 people, the 7-Division scheme will be utilized.  In addition to the 3 initial specialist roles, 4 more are added, namely, `Mission Specialist`, `Logistic Specialist`, `Science Specialist` and `Agriculture Specialist`. 
+If a settlement has 12 or more people, it will elect a `Sub-Commander` role as well as a list of chiefs.  
 
-For 24+ people, a settlement will elect a `Sub-Commander` role as well as a list of chiefs.  
+For a settlement with 12 or more people, the **3-Division** specialty scheme is adopted. There will be 3 chiefs elected. 
 
-You will find the [ChainOfCommand](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/structure/ChainOfCommand.java) class having to do with (re-)assigning these roles.
+The rest of the members will be assigned as `Safety Specialist`, `Engineering Specialist` and `Resource Specialist`.
+
+For a settlement with 48 people, a mayor will be elected for administrative work. Also, a **7-Division** scheme will be utilized. There will be 7 chiefs elected.
+
+The rest of the members will be `Safety Specialist`, `Engineering Specialist` `Resource Specialist`, `Mission Specialist`, `Logistic Specialist`, `Science Specialist` and `Agriculture Specialist`. 
+
+You will find the [ChainOfCommand](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/structure/ChainOfCommand.java) class having to do with tracking and (re-)assigning these roles.
+
+We have yet made use of the `President` role yet.
