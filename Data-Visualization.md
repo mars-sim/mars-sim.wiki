@@ -1,11 +1,18 @@
 # Data Visualization
 
-It's important to present data to users in a useful way.
+`Revised : 23 Dec 2018`
 
-It means we should create an interface that allows users to visualize data better.
+How should mars-sim present data generated during the simulation to players in more meaningful manner other than tables ?
 
-Simplicity is another crucial element. We could incorporate data tiles based on Hansolo's tilesfx at https://github.com/HanSolo/tilesfx/wiki.
+We are looking for UI/UX designers to create a more intuitive interface that allows users to visualize data better.
 
-https://convergencela.com/ is a great inspiration for all of us in designing a visually stunning interface for mars-sim.
+Simplicity is also one crucial element. 
+
+We could incorporate data tiles based on Hansolo's tilesfx at https://github.com/HanSolo/tilesfx/wiki.
+
+We also found https://convergencela.com/ a great inspiration for us in designing a visually stunning interface for mars-sim.
+
+At the minimum, we should look into replacing java2d default renderering engine with [Marlin renderer]  
+(https://github.com/bourgesl/marlin-renderer/wiki/How-to-use) for more optimized for performance for rendering settlement maps and Mars surface/topo maps.
 
 
