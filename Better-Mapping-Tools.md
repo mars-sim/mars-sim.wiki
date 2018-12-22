@@ -1,6 +1,6 @@
 # Better Mapping Tools
 
-Revised : 23 Dec 2018
+`Revised : 23 Dec 2018`
 
 We are looking into unifying the Mars Navigator Tool and the Settlement Map tool into one single map that is scalable and zoomable using JavaFX's scene graph. 
 
