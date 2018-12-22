@@ -1,5 +1,5 @@
 # Mars Simulation Project Wiki Home
-`Revised : 03 Dec 2018`
+`Revised : 23 Dec 2018`
 
 This is the Wiki home page for the Mars Simulation Project, a free software Java project to create
 a simulation of future human settlement of Mars.
@@ -57,7 +57,7 @@ a simulation of future human settlement of Mars.
 
 ### D. New Proposals (to be implemented in future)
 
-1. [[Better Mapping Tools|Better Mapping Tools]]
+1. [[GIS Mapping|GIS Mapping]]
 1. [[Communication Channels|Communication Channels]]
 1. [[Data Visualization|Data Visualization]]
 1. [[Earth Return Mission|Earth Return Mission]] - allow for settlers to return to Earth using ERV's.
