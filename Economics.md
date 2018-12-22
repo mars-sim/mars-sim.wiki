@@ -1,8 +1,11 @@
 # Economics
-`Revised : 14 Nov 2018`
+`Revised : 22 Dec 2018`
 
-We develop in-house economics model based on the concept of `Value Point` (VP). To know what VP is, let's first take a look at what a `good` is in mars-sim. 
+mars-sim uses an economics model based on the `Value Point`(VP) developed in-house. 
 
+To know what VP does, let's first take a look at what a `good` is in mars-sim. 
+
+### Goods
 There are 4 types of `goods` 
 
 | Types |
@@ -18,6 +21,7 @@ On the other hand, Value points is a way of measuring what the inhabitants of a 
 
 It's an important part of the AI as it helps determine what they manufacture, construct, salvage, trade, what missions and even some tasks they perform.  
 
+### Supply and Demand
 Value points basically help determine a settlement inhabitant's priorities, representing the value of something collectively to a settlement's inhabitants.  VP is represented mathematically by `(demand / supply)` within a certain period of time.  
 
 Demand for food, for example, might be the estimated amount (kg) of food needed by the settlement population for one Sol.  
@@ -30,11 +34,12 @@ If food has a lot of value, there might be more demand to construct new greenhou
 
 Several times each sol, the [GoodsManager](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/structure/goods/GoodsManager.java) in each settlement calculates and updates the VP of each good.
 
+## Trading
 Since there is no standard currency established yet on Mars, what if a settlement has a high demand over an item that another settlement has high supply on that item ? Here is where the idea of trading comes in. 
 
-The [CreditManager](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/structure/goods/CreditManager.java) keeps track of how traders barter trades with neighboring settlements and the surplus/deficit based on the VPs of the resources in exchanged would be computed in each trading session.
+The [CreditManager](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/structure/goods/CreditManager.java) keeps track of how traders negotiate trades with neighboring settlements and the surplus/deficit based on the VPs of the resources in exchange computed in each trading session.
 
 The Credit tab in the settlement info windows represents how much positive or negative trade credit (VP's) the settlement has with other surrounding settlements.  
 
-Because Trade barter negotiation rarely produces a perfect buy/sell trade balance during a given trade, so one settlement
-offers IOU credits. The Credit tab shows the overall credit balance between two settlements.
+Because a trade barter negotiation rarely produces a perfect buy/sell trade balance, one settlement usually
+offers "IOU" credits. The Credit tab shows the overall credit balance between two settlements.
