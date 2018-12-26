@@ -1,5 +1,5 @@
 # Tasks
-`Revised 19 Nov 2018`
+`Revised 26 Dec 2018`
 
 ## Performing Tasks
 Each settler is given a list of Tasks within the scope of his Role Type and his Job Type. 
@@ -17,11 +17,13 @@ Gradually, settlers will begin to go out on rover missions to gather resources, 
 ## Meta Tasks
 There is a total of 40+ Meta Tasks or Tasks in mars-sim. 
 
+A Meta Task is simply a class that set up preconditions and filters when calculating the probability or likelihood of selecting its corresponding Task.
+
 Each Meta Task class usually has a corresponding Task class. 
 
-Meta Task is a class that set up preconditions and filters for calculating the probability or likelihood of selecting the corresponding Task.
+For instance, the Meta Task `SleepMeta` corresponds with the Task `Sleep`. 
 
-Meta Tasks or Tasks are divided into 3 categories based upon the hour of `Work Shift` that he/she has.
+Meta Tasks or Tasks are divided into 3 categories which corresponds to the [Work Shift](https://github.com/mars-sim/mars-sim/wiki/Work-Shift) of a person.
 
 | Categories of Tasks |
 | --- |
@@ -31,14 +33,4 @@ Meta Tasks or Tasks are divided into 3 categories based upon the hour of `Work S
 
 > Note: that they are non-overlapping.
 
-## Work Shift
-During the duty hours of one's `Work Shift`, one will perform only `Work Hour Tasks` and `Any Hour Tasks`. 
-
-During the off duty, one will perform only `Non-work Hour Tasks` and `Any Hour Tasks`.
-
-For a small settlement, each sol is divided into Work Shift `A` and `B`.
-
-For more developed settlement, each sol is divided into Work Shift `X`, `Y` and `Z`.
-
-If a person signs up for a mission, he will be put into the `On-Call` work Shift.
 
