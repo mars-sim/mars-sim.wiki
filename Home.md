@@ -1,5 +1,5 @@
 # Mars Simulation Project Wiki Home
-`Revised : 23 Dec 2018`
+`Revised : 26 Dec 2018`
 
 This is the Wiki home page for the Mars Simulation Project, a free software Java project to create
 a simulation of future human settlement of Mars.
@@ -22,27 +22,28 @@ a simulation of future human settlement of Mars.
 1. [[Food Production|Food Production]] - Food resources model
 1. [[Greenhouse Operation|Greenhouse Operation]] - Crop growth model
 1. [[Historical Events|Historical Events]] - recording and tracking past events
-1. [[Jobs]] - Career model
+1. [[Jobs]] - how to model a person's career 
 1. [[Malfunctions|Malfunctions]] - Malfunctions model
 1. [[Mars Calendar|Mars Calendar]] - Timekeeping on Mars
 1. [[Meteorite Impact|Meteorite Impact]] - Disasters on Mars
 1. [[Missions|Missions]] - Outdoor expeditions
-1. [[Observatory|Observatory]]
-1. [[Personality|Personality]]
+1. [[Observatory|Observatory]] - Do astronomical observation and research
+1. [[Personality|Personality]] - how to model the core part of an individual
 1. [[Radiation Exposure|Radiation Exposure]]  - Radiations types and exposure model
-1. [[Relationship|Relationship]]
+1. [[Relationship|Relationship]] - how two persons relate to each other
 1. [[Reliability|Reliability]] - Reliability model
-1. [[Role|Role]]
+1. [[Role|Role]] - the command structure and role hierarchy 
 1. [[Salvaging|Salvaging]]
 1. [[Settlement Objective|Settlement Objective]] - Overall purpose of a settlement
 1. [[Settlement Templates|Settlement Templates]] - Type of settlements 
-1. [[Skills|Skills]]
+1. [[Skills|Skills]] - Professional skills and its level
 1. [[Sponsorship|Sponsorship]] - Space agencies that sponsors a settlement
 1. [[Supply Depot|Supply Depot]]
 1. [[Tasks|Tasks]] - What to do on Mars
 1. [[Vehicles|Vehicles]] - Vehicles on Mars 
 1. [[Wear and Tear|Wear and Tear]] - Maintenance model
 1. [[Weather|Weather]] - Simulate weather effects
+1. [[Work Shift|Work Shift]] - Work Schedule for duty work hours and off-duty hours
 
 
 ### C. Project Development
