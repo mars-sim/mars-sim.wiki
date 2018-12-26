@@ -38,7 +38,6 @@ a simulation of future human settlement of Mars.
 1. [[Settlement Templates|Settlement Templates]] - Type of settlements 
 1. [[Skills|Skills]] - Professional skills and its level
 1. [[Sponsorship|Sponsorship]] - Space agencies that sponsors a settlement
-1. [[Supply Depot|Supply Depot]]
 1. [[Tasks|Tasks]] - What to do on Mars
 1. [[Vehicles|Vehicles]] - Vehicles on Mars 
 1. [[Wear and Tear|Wear and Tear]] - Maintenance model
@@ -70,6 +69,7 @@ a simulation of future human settlement of Mars.
 1. [[Roads|Roads]]
 1. [[Settler Lifecycle|Settler Lifecycle]]
 1. [[Sound and Music|Sound and Music]]
+1. [[Supply Depot|Supply Depot]]
 1. [[Other Ideas|Other Ideas]]
 
 
