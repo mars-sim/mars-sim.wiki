@@ -33,7 +33,8 @@ a simulation of future human settlement of Mars.
 1. [[Relationship|Relationship]] - how two persons relate to each other
 1. [[Reliability|Reliability]] - Reliability model
 1. [[Role|Role]] - the command structure and role hierarchy 
-1. [[Salvaging|Salvaging]]
+1. [[Salvaging|Salvaging]] - Break down items and reuse them
+1. [[Scientific Study|Scientific Study]] - the process of doing a scientific study
 1. [[Settlement Objective|Settlement Objective]] - Overall purpose of a settlement
 1. [[Settlement Templates|Settlement Templates]] - Type of settlements 
 1. [[Skills|Skills]] - Professional skills and its level
