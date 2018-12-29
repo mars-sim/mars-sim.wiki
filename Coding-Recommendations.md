@@ -1,5 +1,5 @@
 # Coding Recommendations
-`Revised : 12 Oct 2018`
+`Revised : 28 Dec 2018`
 
 The project uses the following guidelines : 
 
@@ -43,3 +43,7 @@ If setting up an enum class for the class `ABC`, name it as `ABCType`.
 ### Controlling Access
 
 Keep access to fields and methods as restricted as you can.
+
+### Others 
+
+For other topics. See [decent-code](https://robatwilliams.github.io/decent-code/)
