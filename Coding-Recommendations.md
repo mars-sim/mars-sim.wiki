@@ -5,37 +5,36 @@ The project uses the following guidelines :
 
 ### Format with the standard rules
 
-The easiest is to use the `autoformat` function (`Ctrl-Shift-F`) in Eclipse. 
+The easiest is to use the `autoformat` function <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F</kbd> in Eclipse. 
 
 Doing this before committing will make code much more readable due to indentations and other things.
 
 
 ### Remove unused codes
 
-Remove class and external libraries that you no longer use or have need for in the future.
+Remove class and external libraries no longer being used or needed in the future.
 
 This makes it much easier for other contributors to get an overview of the whole project.
 
-You can use the Problems tab in Eclipse to find out what is unused. 
+One may use the `Problems tab` in Eclipse to find out what is unused. 
 
 Alternatively, the UDDetector plugin can find unused code for you.
 
 
-### When using text in UI, try to use localization 
+### Localization 
 
-Note that English is in messages.properties in mars-sim-core's resources folder
+When using text in UI, apply language localization as much as possible.
 
+> Note that English is in `messages.properties` in mars-sim-core's /resources folder
 
 ### Indentation
 
-Tabs set to 4 spaces. Be consistent with indentation.
+Tabs set to *4 white spaces*. Be consistent with indentation.
 
 
 ### Consistent Naming Conventions 
 
-Use CamelCase instead of Hungarian notation.
-
-see https://www.javatpoint.com/java-naming-conventions 
+Use [CamelCase](https://www.javatpoint.com/java-naming-conventions ) instead of Hungarian notation.
 
 If setting up an enum class for the class `ABC`, name it as `ABCType`. 
 
@@ -43,6 +42,7 @@ If setting up an enum class for the class `ABC`, name it as `ABCType`.
 ### Controlling Access
 
 Keep access to fields and methods as restricted as you can.
+
 
 ### Others 
 
