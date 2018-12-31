@@ -1,5 +1,5 @@
 # Mars Calendar
-`Revised : 23 Dec 2018`
+`Revised : 31 Dec 2018`
 
 ## Timekeeping on Mars
 
@@ -105,3 +105,5 @@ It's either in 3-digit millisol format without the decimals, e.g. from `000` to 
 Therefore, after putting the date and the time together with a colon separator in between, you will see `0017-Adir-03:523.234`.
 
 As you may have guessed, the Martian timestamp is in the format of `orbit-month-sol:millisols`.
+
+In future, we will incorporate a time zone system similar to this [one](http://www.aresastro.com/2016/03/ares-time-zone-system/) proposed by Ares Astronautics.
