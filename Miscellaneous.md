@@ -1,43 +1,48 @@
 ## Miscellaneous
+`Revised : 04 Jan 2019`
 
-A). Logging in MSP
-- Use logger instead of system.out.println statement
-- Use FINE,FINER,FINEST level for logging in sensitive places, for instance in a loop. To improve performance: 
+This page aims to share technical knowledge among potential members of the mars-sim developer team. 
+
+### A. Logging in MSP
+- Use logger instead of `system.out.println` statement. In particular, use LogConsolidated class.
+
+> LogConsolidated.log(Level.CONFIG, 0, sourceName, "The clockListenerExecutor has died. Restarting...");
+
+Note: as of `3.1.0-b2`, we begin adopting the use of [Google Flogger](https://github.com/google/flogger) within LogConsolidated for optimizing logger statement that are repetitive in nature.
+
+- Use FINE, FINER, FINEST level for logging in sensitive places, for instance in a loop. To improve performance: 
 
 Do something like :
 
->     if (logger.isLoggable(Level.FINEST) {
->     //log at finest level
->     logger.finest("test");
->     }
+>      if (logger.isLoggable(Level.FINEST) {
+>          //log at finest level
+>          LogConsolidated.log(Level.FINEST, 0, sourceName, "A test.");
+>      }
 
 In catch blocks, always join the exception trace in the log, it makes the life easier when debugging, so use :
 >     try {
->     some code
+>         some code
 >     } catch(Exception e) {
->     logger.log(Level.SEVERE, "some message", e);
+>         LogConsolidated.log(Level.SEVERE, 0, sourceName, "a msg.", e);
 >     }
 
-B). Persist data easily
-If you need to save data in a database, you might need to use technologies such as JDBC, Hibernate... Hence, the complexities of those tools are sometime not worth for the needs of persistence.
+### B. Data Persistence
+As of v3.1.0-b1, we are using Java Serialization to persist data. The `Inventory` class is responsible for tracking and storing all the units and resources of a settlement. 
 
-I found a framework to persist Java beans and manage persistent data easily:
+In future, we may switch to saving data in a database format with technologies such as JDBC, Hibernate... However, the complexities of integrating those tools are sometime not worth for the needs of persistence in our case at this point.
 
-DB40 : http://www.db4o.com
+See open source frameworks such as [DB4o](https://github.com/lytico/db4o) that persists Java beans and manage persistent data easily:
 
-Developer area: http://developer.db4o.com
+>     ObjectContainer db=Db4o.openFile("database.db");
+>        try {
+>            Data test1 = new Data("Sebastien",26);
+>     
+>            //persist test1 object
+>            db.set(test1);
+>     
+>            }
+>        finally {
+>            db.close();
+>        }
 
-    ObjectContainer db=Db4o.openFile("database.db");
-       try {
-           Data test1 = new Data("Sebastien",26);
-    
-           //persist test1 object
-           db.set(test1);
-    
-           }
-       finally {
-           db.close();
-       }
-
-
-This page aims to share technical knowledge among potential members of the mars-sim developer team. Do not be shy and feel free to post any tips, tricks, cool tools, useful frameworks here....
+Feel free to post any tips, tricks, cool tools, useful frameworks here.
