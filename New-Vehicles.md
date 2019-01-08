@@ -38,4 +38,6 @@ Another approach to vehicles could be a modular one where there are multiple par
 * Excavator - Used for excavating (possible use for new structures).
 * Forklift - Similar to the Pneumatic hand.
 
-Feel free to add more ideas to this page or add to its discussion.
+## References : 
+1. See the development of NASA Apollo Program Lunar Rover Vehicle at https://www.youtube.com/watch?v=o789-lR0HM4
+
