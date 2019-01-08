@@ -1,23 +1,23 @@
 # Construction Tree
 `Revised 07 Jan 2019` 
 
-There are two ways of adding buildings in mars-sim, namely, via *Resupply Tool* and *Mission Tool*.
+There are two ways of adding a building in mars-sim, namely, via *Resupply Tool* or *Mission Tool*.
 
-In Mission Tool, player may start a new *Construction Mission* and choose a type of **Foundation** to build. 
+The easiest way is to use the Resupply Tool to choose the types of the building to be shipped to an existing settlement or a brand new settlement on Mars.  
+
+The more challenging way is to use the Mission Tool to start a new *Construction Mission* and choose a type of **Foundation** to build. 
+
+No doubt, the player will need to make sure the settlement has enough resources to spare or else the construction mission will halt half-way and unable to finish what it has started.
+
+The first step is to lay a foundation. There is a total of 9 types of foundations and 2 types of sites available. 
 
 Once the foundation is done, player will need to construct a **Frame** on top of it. 
 
 Once the frame is done, player may construct a **Building** on top of the frame.
 
-There is a total of 9 types of foundations and 2 types of sites available. 
+The type of foundation a player lays dictates what frame can be built. Based on that frame, a particular type of building can be erected. 
 
-The type of foundation dictates what frame can be built. 
-
-On top of that frame, a particular type of building can be erected.
-
-> Note : each foundation, frame and building requires specific type of resources, parts and equipment to construct.
-
-See the construction tree as follows : 
+The construction tree below shows the tree hierarchy of the type of foundation, the frame and the building that can be constructed. Note it also shows the required amount of resources, parts and equipment in brackets.
 
 ### 1. Surface foundation 3m x 2m
 *  __Surface foundation 3x2__ `[LUV, bulldozer blade, soil compactor]`
