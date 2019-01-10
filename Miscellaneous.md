@@ -45,4 +45,8 @@ See open source frameworks such as [DB4o](https://github.com/lytico/db4o) that p
 >            db.close();
 >        }
 
+### C. Automatic Code Review
+
+In future, we may experiment with integrating one or more [Code Review tools](https://github.com/oswetto/LoboEvolution/wiki/Why-use-Automatic-Code-Review-Tools%3F) out there. 
+
 Feel free to post any tips, tricks, cool tools, useful frameworks here.
