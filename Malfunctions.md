@@ -1,10 +1,12 @@
 # Malfunctions
 
-`Revised : 25 Nov 2018`
+`Revised : 10 Jan 2019`
 
 The perils of living on Mars are very real. 
 
-In mars-sim, there's a total of 39 types of malfunctions that can happen : 
+Over time, an equipment and a part may fail due to wear and tear, according to [Murphy's Law](https://en.wikipedia.org/wiki/Murphy%27s_law).
+
+In mars-sim, we model a total of 39 types of malfunctions that may occur : 
 
 | Malfunctions |
 | --- |
@@ -48,4 +50,6 @@ In mars-sim, there's a total of 39 types of malfunctions that can happen :
 | Fuel Cell Stack Failure |
 | Meteorite Impact Damage |
 
-See [Reliability](https://github.com/mars-sim/mars-sim/wiki/Reliability) wiki on how malfunction affects parts reliability.
+For sure, there is an intrinsic relationship between Malfunction and [Reliability](https://github.com/mars-sim/mars-sim/wiki/Reliability). The more reliable the part, the less likely it will become malfunction. 
+
+Suffice to say that a person's [Personality Trait](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/person/PersonalityTraitType.java), namely `Neuroticism`, also plays a role in contributing to the malfunction of Equipment or Part that he/she is utilizing.
