@@ -1,6 +1,6 @@
 # Malfunctions
 
-`Revised : 10 Jan 2019`
+`Revised : 11 Jan 2019`
 
 The perils of living on Mars are very real. 
 
@@ -53,3 +53,17 @@ In mars-sim, we model a total of 39 types of malfunctions that may occur :
 For sure, there is an intrinsic relationship between Malfunction and [Reliability](https://github.com/mars-sim/mars-sim/wiki/Reliability). The more reliable the part, the less likely it will become malfunction. 
 
 Suffice to say that a person's [Personality Trait](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/person/PersonalityTraitType.java), namely `Neuroticism`, also plays a role in contributing to the malfunction of Equipment or Part that he/she is utilizing.
+
+There are 3 types of malfunctions that we consider : 
+
+| Type of Malfunctions |
+| --- |
+| Part Fatigue |
+| Human Factor |
+| Software Quality Control |
+
+The concept of [Field Reliability} for a part is most closely associated with `Part Fatigue` type of malfunctions.
+
+The `Software Quality Control` type has to do with the failure of a bot (possessing a certain skill level) when the incident happens.
+
+The `Human Factor` type of malfunctions involve the nervousness factor of a settler as explained above.
