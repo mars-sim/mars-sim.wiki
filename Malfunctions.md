@@ -62,7 +62,7 @@ There are 3 types of malfunctions that we consider :
 | Human Factor |
 | Software Quality Control |
 
-The concept of [Field Reliability} for a part is most closely associated with `Part Fatigue` type of malfunctions.
+The `Part Fatigue` type of malfunctions is covered by the concept [Field Reliability]((https://github.com/mars-sim/mars-sim/wiki/Reliability).
 
 The `Software Quality Control` type has to do with the failure of a bot (possessing a certain skill level) when the incident happens.
 
