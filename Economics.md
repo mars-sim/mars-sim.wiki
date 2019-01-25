@@ -1,25 +1,29 @@
 # Economics
-`Revised : 22 Dec 2018`
+`Revised : 25 Jan 2019`
 
-mars-sim uses an economics model based on the `Value Point`(VP) developed in-house. 
+The Martian settlements are blessed with productive resources--labor and managerial talent, tools and machinery, land and mineral deposits--which are used to produce goods and services. Settlers are striving to make use of all resources as efficiently as possible. How and what they choose to produce and offer is the very core of economics.
+
+First, the exchange of goods and services in mars-sim is based on the `Value Point`(VP) system developed in-house. 
 
 To know what VP does, let's first take a look at what a `good` is in mars-sim. 
 
 ### Goods
-There are 4 types of `goods` 
+As of r4840, there are 5 Categories of `goods` and a total of 369 items.
 
-| Types |
-| --- |
-| Amount Resource |
-| Item Resource |
-| Equipment |
-| Vehicle |
+| Categories of Goods | Quantity |
+| --- | --- |
+| Amount Resource | 215 |
+| Item Resource (Part) | 142 |
+| Equipment | 3 |
+| Container | 5 |
+| Vehicle | 4 |
+| *Total* | 369 |
 
 A `good` is a item that is available for trading between settlements and each `good` has a VP associated with it and VP changes over time, depending on the supply and demand of this `good`.
 
-On the other hand, Value points is a way of measuring what the inhabitants of a settlement wants and values - what their demand is vs their supply.  
+VP is an index for measuring what the inhabitants of a settlement wants and values - what their demand is vs. their supply. It incorporates forecasts for future needs.  
 
-It's an important part of the AI as it helps determine what they manufacture, construct, salvage, trade, what missions and even some tasks they perform.  
+It's an important part of the AI to help determine what they manufacture, construct, salvage, trade, what missions and tasks they will perform. 
 
 ### Supply and Demand
 Value points basically help determine a settlement inhabitant's priorities, representing the value of something collectively to a settlement's inhabitants.  VP is represented mathematically by `(demand / supply)` within a certain period of time.  
