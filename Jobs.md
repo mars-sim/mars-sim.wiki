@@ -1,5 +1,5 @@
 # Jobs
-`Revised : 18 Oct 2018`
+`Revised : 29 Jan 2019`
 
 With the exception of the `Alpha Crew`, the job of a settler is assigned in at the run-time at the beginning of a new simulation.
 
@@ -46,9 +46,8 @@ e.g. In case of the `Areologist` job, a person's capability score is the weighte
 
 mars-sim will calculate which candidate has the `Best Job Prospect` of a job, thus looking for the best person in the settlement who has the highest capability score for this job.
 
+The settlement need score of a job can fluctuate over time. There are times When the settlement has a urgent need for a particular task to be performed. The need score will go up, prompting those who have the skills to perform that task.
 
-At the same time, when the settlement has a urgent need for a particular task to be performed. The need score will be very high and a person also having a high capability for the job related to this task.
-
-e.g. In case of the `Areologist` job, the need score is based on the current usage and level of the (active) `Areology Research` across all the labs (including the rover's makeshift labs) and the number of on-going `Areology Missions`.
+e.g. In case of the `Areologist` job, the need score is based on the # of lab and its tech level, as well as any active `Areology Research` in the labs (including the rover's makeshift labs) and the number of on-going `Areology Missions`.
 
 
