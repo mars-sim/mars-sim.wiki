@@ -1,5 +1,5 @@
 # Good to Know
-`Revised : 04 Jan 2019`
+`Revised : 04 Feb 2019`
 
 See the links below that we put together for Mars enthusiasts if you like the concept of mars-sim and/or the idea of human settling on Mars.
 
@@ -39,6 +39,7 @@ See the links below that we put together for Mars enthusiasts if you like the co
 ## Video/Audio Clips 
 * The Case for Mars [song](http://symphonyofscience.com/downloads.html)
 * NASA's Mars [video](http://mars.nasa.gov/multimedia/videoarchive/)
+* [Animated cartoon](https://youtu.be/uqKGREZs6-w) of building a Mars base by Kurzgesagt
 
 ## Journals/Paper :
 * *[An Independent Assessment of the Technical Feasibility of the Mars One Mission Plan - Updated Analysis](http://www.sciencedirect.com/science/article/pii/S0094576515004294)* by Sydney Do, Andrew Owens, et al.
