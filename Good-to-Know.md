@@ -3,6 +3,10 @@
 
 See the links below that we put together for Mars enthusiasts if you like the concept of mars-sim and/or the idea of human settling on Mars.
 
+## Poster : 
+* ![Mars Base](https://cdn.shopify.com/s/files/1/3003/0152/products/Mars-Poster-Crop_2048x2048.jpg?v=1548092845)
+> Note: purchase it [here](https://standard.tv/collections/in-a-nutshell/products/in-a-nutshell-mars-poster)
+
 ## Wiki :
 * [Mars](http://en.wikipedia.org/wiki/Mars) in Wikipedia
 
