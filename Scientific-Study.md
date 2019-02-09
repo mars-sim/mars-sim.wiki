@@ -24,8 +24,8 @@ When a subject is being picked, it begins with the *Study Proposal* phase.
 | Study Proposal |
 | Primary Research Work |
 | Collaboration Research Work |
-| Study Primary Paper work |
-| Study Collaboration Paper work |
+| Primary Writing Paper|
+| Collaboration Writing Paper|
 | Peer Review |
 
 Each phase may span a dozen of days. 
@@ -50,3 +50,5 @@ As of 3.1.0-p2, we have added an overall science score (in addition to the socia
 In future, we may improve the modeling of scientific development on Mars such as connecting the outcome of scientific studies to the infrastructure improvement of a settlement, etc.
 
 A settlement with high science score will improve the settlement's prestige in terms of attracting talent pool.
+
+See this [thread](https://github.com/mars-sim/mars-sim/issues/144) for on-going discussions on future refinement and new features to come.
