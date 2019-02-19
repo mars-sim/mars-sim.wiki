@@ -1,5 +1,5 @@
 # Mars Calendar
-`Revised : 31 Dec 2018`
+`Revised : 19 Feb 2019`
 
 ## Timekeeping on Mars
 
@@ -24,7 +24,9 @@ In mars-sim, an standard orbit has 668 sols. If it is a leap orbit, it has 669 s
 A leap orbit must satisfy the following 3 conditions at the same time :
 
 (1). divisible by 10, 
+
 (2). NOT divisible by 100,
+
 (3). divisible by 500.
 
 
@@ -102,8 +104,8 @@ mars-sim, however, adopts only the *millisol* as the unit of keeping track of ti
 
 It's either in 3-digit millisol format without the decimals, e.g. from `000` to `999`. Or it may be shown in 3-digit millisol format with 3 decimal points. e.g. from `000.000` to `999.999`.
 
-Therefore, after putting the date and the time together with a colon separator in between, you will see `0017-Adir-03:523.234`.
+Therefore, after putting the date and the time together with a colon separator in between, you will see `07-Adir-03:523.234`.
 
 As you may have guessed, the Martian timestamp is in the format of `orbit-month-sol:millisols`.
 
-In future, we will incorporate a time zone system similar to this [one](http://www.aresastro.com/2016/03/ares-time-zone-system/) proposed by Ares Astronautics.
+In future, we will incorporate a *time zone system* similar to this [one](http://www.aresastro.com/2016/03/ares-time-zone-system/) proposed by Ares Astronautics.
