@@ -1,4 +1,4 @@
-# XML Configuration Files
+# Configuring XML Files
 `Revised : 7 Jul 2019`
 
 Most of the Mars Simulation Project's configuration files are 
