@@ -1,10 +1,10 @@
 # Malfunctions
 
-`Revised : 04 Jul 2019`
+`Revised : 01 Aug 2019`
 
 The perils of living on Mars are very real. 
 
-Over time, an equipment and a part may fail due to wear and tear, according to [Murphy's Law](https://en.wikipedia.org/wiki/Murphy%27s_law).
+According to [Murphy's Law](https://en.wikipedia.org/wiki/Murphy%27s_law), an equipment and a part may fail due to wear and tear over time. 
 
 In mars-sim, we model a total of 39 types of malfunctions that may occur : 
 
@@ -67,3 +67,5 @@ The `Part Fatigue` type of malfunctions is covered by the concept of [Field Reli
 The `Software Quality Control` type has to do with the failure of a bot (possessing a certain skill level) when the incident happens.
 
 The `Human Factor` type of malfunctions involve the nervousness factor of a settler as explained above.
+
+See [ticket 194](https://github.com/mars-sim/mars-sim/issues/194) for in-depth discussion on what to improve in future.
