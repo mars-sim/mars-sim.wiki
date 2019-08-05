@@ -33,11 +33,11 @@ In a settlement with 4 or more people, a `Commander` will be appointed as the he
 
 If a settlement has 9 or more people, it will elect a `Sub-Commander` role. 
 
-If a settlement has 17 or more people, it will elect a list of chiefs (based upon the size of the population).
+If a settlement has 17 or more people, it will elect `Division chief`(s)--the exact number of which is based upon the # of specialist positions and the size of the population.
 
 The rest of the members will become `Safety Specialist`, `Engineering Specialist` `Resource Specialist`, `Mission Specialist`, `Logistic Specialist`, `Science Specialist` or `Agriculture Specialist`. 
 
-Note that, as of r4847, the **3-Division** specialty scheme is no longer being used and the **7-Division** specialty scheme is being adopted. This means that there are 7 types of specialists available at the start of a settlement. 
+Note that, as of r4847, the **3-Division** specialty scheme is no longer being used and the **7-Division** specialty scheme is being adopted. The number and the type of specialists and its corresponding division chief will be proportional to the number of population. 
 
 | 7 Division Chiefs |
 | --- |
