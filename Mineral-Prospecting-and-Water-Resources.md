@@ -21,47 +21,60 @@ Currently, the player may create an `Exploration` Mission (also automatically ge
 
 Once the potential sites have been explored and the concentration percentage of the minerals have been determined, the player will need to create a `Mining` Mission to excavate the mineral ores.
 
+|  Mineral Ore | Description |
+| --- | --- |
+| Chalcopyrite | A copper iron sulfide (CuFeS2) mineral that crystallizes in the tetragonal system |
+| Goethite | An iron bearing oxyhydroxide mineral containing ferric iron. Found in soil and other low-temperature environments | 
+| Hematite | The mineral form of iron(III) oxide (Fe2O3). Seen in abundance at Terra Meridiani near the equator at 0° longitude and the Aram Chaos site near the Valles Marineris, and Aureum Chaos | 
+| Kamacite | An alloy of iron and nickel and has a metallic luster, is gray and has no clear cleavage although its crystal structure is isometric-hexoctahedral | 
+| Magnesite | A magnesium carbonate mineral MgCO3. Mixed crystals of iron(II) carbonate and magnesite (mixed crystals known as ankerite) possess a layered structure. These magnesites often are cryptocrystalline and contain silica in the form of opal or chert. Manganese, cobalt and nickel may also occur in small amounts | 
+| Magnetite | A rock mineral and one of the main iron ores, with the chemical formula Fe3O4. It is one of the oxides of iron, and is ferrimagnetic; it is attracted to a magnet and can be magnetized to become a permanent magnet itself | 
+| Malachite | A copper carbonate hydroxide mineral Cu2CO3(OH)2. This opaque, green banded mineral crystallizes in the monoclinic crystal system, and most often forms botryoidal, fibrous, or stalagmitic masses, in fractures and spaces, deep underground, where the water table and hydrothermal fluids provide the means for chemical precipitation | 
+| Olivine | A magnesium iron silicate (Mg2+, Fe2+)2SiO4. A type of nesosilicate or orthosilicate. Olivine incorporates only minor amounts of elements other than oxygen, silicon, magnesium and iron. Manganese and nickel commonly are the additional elements present in highest concentrations | 
+| Taenite | A major constituent of iron meteorites. An alloy of iron and nickel. Its name is derived from the Greek meaning band or ribbon | 
+| Sylvite | potassium chloride (KCl) in natural mineral form. It forms crystals in the isometric system very similar to normal rock salt, halite (NaCl). The two are, in fact, isomorphous. Sylvite is colorless to white with shades of yellow and red due to inclusions | 
+
 ### Q2 : Is it possible to extract water from certain minerals ? 
 
-In conjunction with the 3 reference cases from a 2015 **NASA's Mars Water ISRU Study**, we have adjusted how certain mineral contents may be extracted from martian regolith.
+In conjunction with the 3 reference cases from a 2015 **NASA's Mars Water ISRU Study**, we have adjusted how certain mineral contents may be extracted from Martian regolith.
 
 | NASA Reference Case | Deposit Type |
 | --- | --- |
-| Case A | Granular Ice |
-| Case B | Poly-hydrated |
-| Case C | Clay |
-| Case D | Regolith |
+| Case A | Granular Ice - in open pit or sub-surface|
+| Case B | Poly-hydrated Sulfate |
+| Case C | Clay - Phyllo-silicate minerals|
+| Case D | Typical Regolith |
+
+We speculate that `grey water` may be extracted from these mineral deposits (percentage varies in each case).
 
 > Note : Case A is primarily water, containing minimal amount of minerals.
 
-| Percent | Ore Deposits in Case B | 
+| Percent of water | Ore Deposits in Case B | 
 | --- | --- |
-| 40% | gypsum |
-| 3% | allophane |
-| 3% | akaganeite | 
-| 3% | smectite |
+| 40% | Gypsum |
+| 3% | Allophane |
+| 3% | Akaganeite | 
+| 3% | Smectite |
 
 
-| Percent | Ore Deposits in Case C | 
+| Percent of water | Ore Deposits in Case C | 
 | --- | --- |
-| 40% | smectite | 
-| 3% | allophane | 
-| 3% | akaganeite |
-| 3% | bassanite |  
+| 40% | Smectite | 
+| 3% | Allophane | 
+| 3% | Akaganeite |
+| 3% | Bassanite |  
 
-| Percent | Ore Deposits in Case D | 
+| Percent of water | Ore Deposits in Case D | 
 | --- | --- |
-| 23.5% | basaltic | 
-| 3% | allophane |  
-| 3% | akaganeite | 
-| 3% | bassanite |
-| 3% | smectite |
+| 23.5% | Basaltic | 
+| 3% | Allophane |  
+| 3% | Akaganeite | 
+| 3% | Bassanite |
+| 3% | Smectite |
 
-Also, we allow `grey water` to be extracted from these mineral deposits (percentage varies in each case).
+No doubt, digging up granular ice would be the best way of acquiring water.
 
-No doubt, digging granular ice would be the best way of acquiring water.
-
-However, the polyhydrated sulfate minerals or phyllosilicate are also considered important water resources and the prime candidate minerals for the extraction of water. 
+However, the poly-hydrated sulfate minerals or phyllo-silicate are also considered water resources and the prime candidate minerals for the extraction of water. 
 
 For now, we have modeled the following 6 water-bound regolith-derived minerals:
 
