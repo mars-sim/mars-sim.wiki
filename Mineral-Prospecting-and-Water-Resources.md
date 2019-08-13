@@ -23,7 +23,39 @@ Once the potential sites have been explored and the concentration percentage of 
 
 ### Q2 : Is it possible to extract water from certain minerals ? 
 
-In conjunction with the 3 reference cases from a 2015 **NASA's Mars Water ISRU Study**, we have adjusted how certain mineral contents may be extracted from martian regolith. 
+In conjunction with the 3 reference cases from a 2015 **NASA's Mars Water ISRU Study**, we have adjusted how certain mineral contents may be extracted from martian regolith.
+
+| NASA Reference Case | Deposit Type |
+| --- | --- |
+| Case A | Granular Ice |
+| Case B | Poly-hydrated |
+| Case C | Clay |
+| Case D | Regolith |
+
+> Note : Case A is primarily water, containing minimal amount of minerals.
+
+| Percent | Ore Deposits in Case B | 
+| --- | --- |
+| 40% | gypsum |
+| 3% | allophane |
+| 3% | akaganeite | 
+| 3% | smectite |
+
+
+| Percent | Ore Deposits in Case C | 
+| --- | --- |
+| 40% | smectite | 
+| 3% | allophane | 
+| 3% | akaganeite |
+| 3% | bassanite |  
+
+| Percent | Ore Deposits in Case D | 
+| --- | --- |
+| 23.5% | basaltic | 
+| 3% | allophane |  
+| 3% | akaganeite | 
+| 3% | bassanite |
+| 3% | smectite |
 
 Also, we allow `grey water` to be extracted from these mineral deposits (percentage varies in each case).
 
@@ -31,7 +63,7 @@ No doubt, digging granular ice would be the best way of acquiring water.
 
 However, the polyhydrated sulfate minerals or phyllosilicate are also considered important water resources and the prime candidate minerals for the extraction of water. 
 
-For now, we have modeled the following 7 water-bound regolith-derived minerals:
+For now, we have modeled the following 6 water-bound regolith-derived minerals:
 
 | Ore Deposits |
 | --- |
