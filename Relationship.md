@@ -45,3 +45,4 @@ However, as we all know, human relationship, after all, is **multi-dimensional**
 
 In future, the *emotional state* of a person will be modeled and will impact relationship. This will add new complexity as to how the settlers relate to one another. 
 
+Participate in this [thread](https://github.com/mars-sim/mars-sim/issues/126) for further discussion.
