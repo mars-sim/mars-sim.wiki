@@ -1,15 +1,17 @@
 # Relationship
-`Revised : 9 Oct 2018`
+`Revised : 21 Aug 2019`
 
-In real world, relationship impacts the interactions between individual and among a group of people. It affects work performance of an individual. Interpersonal relationship can be subjective and difficult to quantify. 
+In real world, relationship impacts how we interaction among a group of people. It affects the work performance of an individual. 
 
-In mars-sim, the relationship is modeled as a permutation (i.e. `one-way`) score of a person toward another individual. 
+No doubt, interpersonal relationship can be subjective and difficult to quantify. 
 
-Thus the opinion of A on B is NOT the same as the opinion of B on A. `{A, B}` is not equal to `{B, A}`. They are NOT reciprocal.
+In mars-sim, the relationship is modeled as a permutation score (i.e. `one-way`) of a person toward someone else. 
 
-This opinion is in the form of an opinion score upon contact between any two individuals. 
+Relationship impacts the way *Tasks* and *Missions* are carried out in a subtle manner.
 
-When this score falls below 5, it's at level 0; When this score rises above 95, it's at level 8.
+Thus the *opinion* of A on B is NOT the same as the opinion of B on A. `{A, B}` is NOT equal to `{B, A}`. They are NOT reciprocal.
+
+This *opinion* score is computed upon the first contact between any two individuals and is modified subsequently on each interaction when performing certain tasks within a certain proximity.  
 
 | Level | Description |
 | --- | --- |
@@ -25,21 +27,21 @@ When this score falls below 5, it's at level 0; When this score rises above 95, 
 
 At the beginning of a relationship, the score is set to 50 which is in the middle of the scale.
 
-In each frame of the simulation, this opinion may get updated by way of interaction.
+When this score falls below 5, it becomes level 0; When this score rises above 95, it's at level 8.
 
-Relationship impacts the way tasks and missions are done in a subtle manner.
+And this opinion get updated through direct or indirect interaction.
 
-For instance, a person is collaborating a task together with another individual, if things go smoothly and no accident is encountered, the opinion goes higher.
+For instance, person A is collaborating on a task together with person B, if things go smoothly and no accident is encountered, the person A's opinion of person B (and vice versa) improves.
 
-If a malfunction is triggered by an individual, then those in his proximity will become stressful and depending on the stress, the opinion score on this individual will be adjusted to go lower.
+However, if an malfunction happened in a Lander Hab while person A is performing routine maintenance, this would lower the opinion of person B (in the same building) toward person A.  
 
-The neurotic personality of an individual can indirectly affects other's opinion on him because he tends to be clumsy and is more prone to accidents.  
+The neurotic personality of an individual can indirectly affects other's opinion on him as he/she tends to be clumsy and is more prone to accidents.  
 
 If A has a very low opinion of B, then A will tend to stay away from B as much as possible when performing certain tasks.
 
-This includes joining a scientific study, teaching a skill to someone, or recruiting someone to join a mission trip, or even selecting which dining facility or a gym a person will visit. 
+Thus the opinion affects interaction between two individuals. It increases/decreases the probability of joining a scientific study, teaching a skill to someone, or recruiting someone to join a mission trip, or even selecting which dining facility or a gym to visit, etc.. 
 
-As we all know, human relationship, after all, is multi-dimensional. It is never meant to be linear score between 0 and 100.
+However, as we all know, human relationship, after all, is **multi-dimensional**. It should NOT be measured linearly whit just a score between 0 and 100.
 
-In future, the emotional state of a person will be modeled and this will add new complexity as to how the settlers will relate. 
+In future, the *emotional state* of a person will be modeled and will impact relationship. This will add new complexity as to how the settlers relate to one another. 
 
