@@ -1,7 +1,8 @@
 # Skills
-`Revised : 8 Nov 2018`
+`Revised : 22 Aug 2019`
+Every settler has a variety of skills at his disposal and may acquire the following 18 skills at the beginning of or during the simulation : 
 
-Every settler has a variety of skills at his disposal and may acquire the following 19 skills at the beginning of or during the simulation : 
+### Skill Types
 
 | Skills |
 | --- |
@@ -12,7 +13,6 @@ Every settler has a variety of skills at his disposal and may acquire the follow
 | Chemistry |
 | Construction |
 | Cooking |
-| Driving |
 | EVA Operations |
 | Management |
 | Materials Science |
@@ -21,11 +21,11 @@ Every settler has a variety of skills at his disposal and may acquire the follow
 | Medicine |
 | Meteorology |
 | Physics |
-| Preparing Dessert |
+| Driving |
 | Reporting |
 | Trading |
 
-Skills can prove useful in various tasks while stationed, and can improve with exercise. Skill proficiency is measured in levels, where Level 1 is the most basic.
+Skills can prove useful in various tasks while stationed, and can improve with exercise. Skill proficiency is measured by the *Experience Points* accumulated and in levels, where Level 0 is the beginning level. 
 
 1. `Areology` - the Martian equivalent of geology, areology is the study of the surface, crust, and interior of Mars.
 1. `Astronomy` - like on Earth, astronomy is the study of celestial objects, the physics, chemistry, mathematics, and evolution of such objects.
@@ -34,7 +34,6 @@ Skills can prove useful in various tasks while stationed, and can improve with e
 1. `Chemistry` - the study of the composition, properties and behavior of matter.
 1. `Construction` - a process that consists of the building or assembling of infrastructure.
 1. `Cooking` - the art or practice of preparing food for consumption with the use of heat.
-1. `Driving` - the controlled operation and movement of a vehicle, such as a car, carriage, truck or bus.
 1. `EVA Operations` - EVA stands for ExtraVehicular Activity and covers all kinds of operations performed outside a habitat or vehicle.
 1. `Management` - the administrative talent for managing the settlement
 1. `Materials Science` - is an interdisciplinary field applying the properties of matter to various areas of science and engineering.
@@ -43,20 +42,30 @@ Skills can prove useful in various tasks while stationed, and can improve with e
 1. `Medicine` - the field of applied science related to the art of healing by diagnosis, treatment, and prevention of disease.
 1. `Meteorology` - the interdisciplinary scientific study of the atmosphere.
 1. `Physics` - the study of matter and its motion through space and time, along with related concepts such as energy and force.
-1. `Preparing Dessert` - the preparation of desserts
+1. `Piloting` - the controlled operation and movement of a vehicle, such as a car, carriage, truck or bus.
 1. `Reporting` - writing reports, capturing the moments and putting together documentary/docudrama. 
 1. `Trading` - the transfer of the ownership of goods from one person or entity to another by getting something in exchange from the buyer.
 
-Although most of them are related to a specific [Job](https://github.com/mars-sim/mars-sim/wiki/Jobs), a person is not limited to have one and only skill that corresponds to his job.
+### Multiple Skills 
 
-e.g. A person may be a `Biologist` but he may have the `Biology` skill level 2, `Mechanics` skill level 1 and `Botany` skill level 3.
+Although each one of these skills corresponds to a specific [Job](https://github.com/mars-sim/mars-sim/wiki/Jobs), a person is not limited to have one and only skill. On the other hand, a person can be proficient in multiple areas and have multiple skills. 
 
-The level of a skill affect the outcome of the task he is performing in terms of speed and efficiency.
+e.g. A person may be a `Biologist` and he may have a level 2 `Biology` skill, level 1 `Mechanics` skill, and level 3 `Botany` skill.
 
-A person's skill may advance to the next level by performing pertinent tasks and accruing experience points. 
+### Experience Points
 
-If she happens to be in a building that has a malfunction multiple times and she helps out with the repair and is not being scared away, she will earn points in Mechanics skill.
+The experience points affect the outcome of the task a person perform in terms of *speed* and *efficiency*.
 
-Skills can also be taught. A mechanic can teach someone `Mechanics` skill if he is high in teaching [attribute](https://github.com/mars-sim/mars-sim/wiki/Attributes) and is interested in using it to benefit others.
+A person's skill may advance to the next level by repeatedly performing pertinent tasks to gain experiences so that his experience points may reach the next level threshold. 
 
-In Sol 30, she may have Botany skill level 3 and Mechanics skill level 2 and she can help out with some mechanical work part time.
+The formula for calculating the needed experience points for each level is 25 * 2^ level.
+
+### Developing a Skill 
+
+Most of the time, a person will not be chosen to perform a certain task that he lacks the skill set to do so. 
+
+However, in some fringe cases, say if a person happens to be in a building that has a malfunction and he/she is NOT being scared away but helps out with the repair work, he/she will earn points in `Mechanics` skill.
+
+Skills can also be taught. A mechanic can teach someone `Mechanics` skill if he has a good [teaching attribute](https://github.com/mars-sim/mars-sim/wiki/Attributes) and is interested in using it to benefit others.
+
+e.g. In Sol 30, she may have Botany skill level 3 and Mechanics skill level 2 and she can help out with some mechanical work part time.
