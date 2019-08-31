@@ -1,10 +1,10 @@
 # Simulation and Modeling
 
-`Revised : 6 Jul 2018`
+`Revised : 31 Aug 2019`
 
 ### Modeling Methodology
 
-It is no secret that better conceptualization of systems leads to better design and implementation of its software. How we conceptualize what to model is just as important as writing the code itself.
+When designing a software system, it is no secret that understanding the dynamic of a system in paramount. It leads to better conceptualization of system parts and subsequently better implementation of its software. How we conceptualize what to model is just as important as writing the code itself.
 
 In terms of modeling technologies and applications, *Discrete Event Simulation* (DES) is a widely used computational of methodology. In short, it divides a continuous process into discrete parts to simplify the modeling. See [this](http://www.anylogic.com/discrete-event-simulation) for more info.
 
