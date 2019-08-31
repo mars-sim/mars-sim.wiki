@@ -2,15 +2,18 @@
 
 `Revised : 6 Jul 2018`
 
-It is no secret that better conceptualization of systems leads to better software. How we conceptualize what systems to model is just as important as the code we write.
+### Modeling Methodology
 
-We have developed a heuristic approach using both discrete event modeling and Agent-based Modeling and Simulation (ABMS) in modeling the everyday decision of a settler in mars-sim. 
+It is no secret that better conceptualization of systems leads to better design and implementation of its software. How we conceptualize what to model is just as important as writing the code itself.
 
-Discrete event simulation is widely used throughout mars-sim for dividing a continuous process into discrete parts to simplify the modeling. 
+In terms of modeling technologies and applications, *Discrete Event Simulation* (DES) is a widely used computational of methodology. In short, it divides a continuous process into discrete parts to simplify the modeling. 
 
-On the other hand, Agent Modeling and Simulation is a fairly new paradigm of computational modeling that we attempt to implement in a limited sense. See http://www.scholarpedia.org/article/Agent_based_modeling for more info. 
+On the other hand, *Agent-Based Modeling and Simulation (ABMS)* is a relatively newer paradigm that we attempt to implement in a limited sense. See [this](http://www.scholarpedia.org/article/Agent_based_modeling) for more info. 
 
-### Question : how does a settler decide what to do?
+mars-sim is an educational effort in finding a mixed approach of DES and ABMS with heuristic techniques to address the level of simulation in establishing a prospective Martian settlement in near future that are feasible to be implemented in a typical PC desktop computer found in today's home. 
+
+
+### Object-Oriented
 
 Under the object-oriented approach, each settler is an object that has internal states. 
 
@@ -22,22 +25,24 @@ For the simplicity of our discussion, say if the speed of the simulation is set 
 
 On each frame, a clock pulse is sent and this is called one `tick`. 
 
-## Probability Score
+
+## Task and Mission Probability
 
 So, `10 ticks/s` means that there are 10 updates in each second. On each frame, each settler will compute a probability score for each possible task (and mission) that he/she is capable of performing. 
 
 While these scores are affected by a person's internal state, the environmental factors, and the needs of the settlement collective, they represent the relative likelihood that this person will perform a particular task or mission. 
 
-With some exceptions, the task or the mission with the highest score would mean having the highest probability of being chosen by via a pseudo-random number generator (PRNG) method in Java.
+With some exceptions, the task or the mission with the highest score would mean having the highest probability of being chosen by via a **pseudo-random number generator (PRNG)** implemented in Java.
 
 For example, we divide the task of tending the greenhouse into 4 distinct phases: tending the crop, inspecting the crop, cleaning, and checking on the equipment. See http://www.anylogic.com/discrete-event-simulation for more info.
 
 For now, our implementation of ABMS is somewhat limited and does NOT include a wide range of interactions between agents. 
 
+
 ## Relationship Dynamic
 
-For one, we have implemented a Relationship model using graph theory. If we have 4 agents, namely A, B, C and D. We would have a score for each combinatorial pair: AB, AC, AD, BC, BD, and CD.
+For one, we have implemented a relationship model using *graph theory*. For now, we account for the relationship only between two agents, namely `A` and `B`. Therefore, we would have a score for each *permutation pair*. e.g. `A`'s opinion toward `B` and `B`'s opinion toward `A`. In short, `{AB}` and `{BA}`.
 
-If a settler has a good relationship with another settler, they are more likely to be work together as a team within a building in a scientific research/experiment or heading out on a regolith/mining mission together. 
+If a settler has a good relationship with another settler, they are more likely to be work together as a team in a building, engage in a scientific research/experiment, or heading out on a Regolith or Mining mission together. 
 
-On the other hand, a bad relationship score will keep them from happily seeing each other in the same building and would rather distance from each other.
+On the other hand, a bad relationship score will keep them from happily seeing or working with each other in the same building. 
