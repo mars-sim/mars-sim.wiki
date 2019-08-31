@@ -6,11 +6,13 @@
 
 It is no secret that better conceptualization of systems leads to better design and implementation of its software. How we conceptualize what to model is just as important as writing the code itself.
 
-In terms of modeling technologies and applications, *Discrete Event Simulation* (DES) is a widely used computational of methodology. In short, it divides a continuous process into discrete parts to simplify the modeling. 
+In terms of modeling technologies and applications, *Discrete Event Simulation* (DES) is a widely used computational of methodology. In short, it divides a continuous process into discrete parts to simplify the modeling. See [this](http://www.anylogic.com/discrete-event-simulation) for more info.
 
 On the other hand, *Agent-Based Modeling and Simulation (ABMS)* is a relatively newer paradigm that we attempt to implement in a limited sense. See [this](http://www.scholarpedia.org/article/Agent_based_modeling) for more info. 
 
 mars-sim is an educational effort in finding a mixed approach of DES and ABMS with heuristic techniques to address the level of simulation in establishing a prospective Martian settlement in near future that are feasible to be implemented in a typical PC desktop computer found in today's home. 
+
+For now, our implementation of ABMS is somewhat limited and does NOT include a wide range of interactions between agents. 
 
 
 ### Object-Oriented
@@ -34,9 +36,7 @@ While these scores are affected by a person's internal state, the environmental 
 
 With some exceptions, the task or the mission with the highest score would mean having the highest probability of being chosen by via a **pseudo-random number generator (PRNG)** implemented in Java.
 
-For example, we divide the task of tending the greenhouse into 4 distinct phases: tending the crop, inspecting the crop, cleaning, and checking on the equipment. See http://www.anylogic.com/discrete-event-simulation for more info.
-
-For now, our implementation of ABMS is somewhat limited and does NOT include a wide range of interactions between agents. 
+For example, we divide the task of tending the greenhouse into 4 distinct phases: tending the crop, inspecting the crop, cleaning, and checking on the equipment. 
 
 
 ### Relationship Dynamic
