@@ -1,62 +1,63 @@
 ## Road Map
 
-`Revised : 05 Jan 2019`
+`Revised : 31 Aug 2019`
 
-> Note: this roadmap is NOT set in stone and is subject to change throughout development.
+> Note: this road map is NOT set in stone and is subject to change throughout the development.
 
-### A. Future Releases
+### A. Current Release (still in-work)
+
+#### v3.1.0 
+* v3.1.0-b2 in-work
+* v3.1.0-b1 released in 2018-07-30 
+* Skips v3.08 and incorporates all of its proposed features into v3.1.0
+* Transitions to/rebuilds the UI with JavaFX.
+* New UI elements :
+  - Main Menu : Spinning Mars Globe. Options to start a new sim, load from a saved sim, adjust screen resolutions, etc.
+  - Notification Boxes : stackable popups for 4 types of historical events (malfunctions, medical, hazards, & transport)
+  - Help Browser : versatile html5-compliant browser for displaying inline help.
+  - 2 Theme Skins
+  - Buttons for sound pane, speed pane, & Earth/Mars calendar
+  - Chat Box and Headless Console 
+  - Quotation Popup
+  - Dot Matrix News Ticker
+
+### B. Future Releases
+
+#### v3.2.0
+* Improves interpersonal relationship details (romantic/marriage/family relationships).
+* Graphical placement of construction projects in mission creation wizard.
+* Command control and mission planning at settlement.
+
+#### v3.3.0 
+* Relationships among settlements and with Earth entities.
+
+#### v3.4.0
+* Models communication channels such as radio, email, etc.
+
+#### v3.5.0
+* People returning to Earth.
+
+#### v3.6.0
+* Settlement template designer tool (external to the app?)
+
+#### v3.7.0
+* full settler life cycle (pregnancy, birth, childhood, aging, death)
 
 #### v3.8.0+
 * Better mapping tools
 * dynamic help information
 
-#### v3.7.0
-* full settler life cycle (pregnancy, birth, childhood, aging, death)
 
-#### v3.6.0
-* Settlement template designer tool- external to app?
+### C. Past Releases
 
-#### v3.5.0
-* People returning to Earth.
-
-#### v3.4.0
-* Models communication channels such as radio, email, etc.
-
-#### v3.3.0 
-* Relationships among settlements and with Earth entities.
-
-#### v3.2.0
-* Improves interpersonal relationship details (romantic/marriage/family relationships).
-
-#### v3.1.1 
-* Graphical placement of construction projects in mission creation wizard.
-* Command control and mission planning at settlement.
-
-### B. Current Release (still in-work)
-
-#### v3.1.0 
-* Working on v3.1.0-b2.
-* v3.1.0-b1 released in 2018-07-30 
-* Skips v3.08 and incorporates all of its proposed features into v3.1.0
-* Transitions to/rebuilds the UI with JavaFX.
-* New UI elements :
-  - Main Menu : chooses to start a new sim, load from a saved sim, screen resolutions, etc.
-  - Notification boxes : stackable popups for 4 types of historical events (malfunctions, medical, hazards, & transport)
-  - Help Browser : versatile html5-compliant browser for displaying inline help.
-  - 2 theme skins
-  - buttons for sound pane, speed pane, & Earth/Mars calendar
-  - chat box and console screen
-  - quotation popup
-  - dot matrix news ticker
-
-#### v3.08 (NOT released)
+#### v3.08 (incorporated into v3.1.0)
 * Leadership Hierarchy : 
   - creates an organizational structure or chain of command for each settlement
   - assigns each person a role type, in addition to the job of a person
   - defines promotion and job ratings
 * Bots : assists human beings in performing certain routine tasks.
-* Greenhouse operations : revamps crop growth model with unique growth phases for each crop category.
-* Weather elements : revamps weather modeling, add optical depth, wind speed, dust storm formation, etc..
+* Greenhouse Ops : revamps crop growth model with unique growth phases for each crop category.
+* Weather : revamps weather modeling, add optical depth, wind speed, dust storm formation, etc..
 * Radiation Exposure : maximum radiation exposure for each person, radiation sicknesses.
 * Meteorite Impact : meteorite tracking/detection, accidents and mitigation.
 * Job Reassignment : records change of job assignment.
