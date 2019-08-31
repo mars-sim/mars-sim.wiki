@@ -26,7 +26,7 @@ For the simplicity of our discussion, say if the speed of the simulation is set 
 On each frame, a clock pulse is sent and this is called one `tick`. 
 
 
-## Task and Mission Probability
+### Task and Mission Probability
 
 So, `10 ticks/s` means that there are 10 updates in each second. On each frame, each settler will compute a probability score for each possible task (and mission) that he/she is capable of performing. 
 
@@ -39,7 +39,7 @@ For example, we divide the task of tending the greenhouse into 4 distinct phases
 For now, our implementation of ABMS is somewhat limited and does NOT include a wide range of interactions between agents. 
 
 
-## Relationship Dynamic
+### Relationship Dynamic
 
 For one, we have implemented a relationship model using *graph theory*. For now, we account for the relationship only between two agents, namely `A` and `B`. Therefore, we would have a score for each *permutation pair*. e.g. `A`'s opinion toward `B` and `B`'s opinion toward `A`. In short, `{AB}` and `{BA}`.
 
