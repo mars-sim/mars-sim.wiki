@@ -9,7 +9,7 @@ a simulation of future human settlement of Mars.
 1. [[FAQ (Frequently Asked Questions)|Frequently Asked Questions]]
 1. [[Simulation and Modeling|Simulation and Modeling]]
 1. [[Good to Know|Good to Know]]
-1. [[Roadmap|Road Map]]
+1. [[Roadmap|Roadmap]]
 
 ### B. Core Concepts
 
