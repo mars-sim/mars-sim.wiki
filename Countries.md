@@ -13,7 +13,7 @@ It includes 6 Countries, 1 bloc, 1 grassroot non-profit organization and 1 priva
 | --- | --- |
 | China | China National Space Administration (CNSA) |
 | Canada | Canadian Space Agency (CSA) |
-| European Union (EU)* | European Space Agency (ESA) |
+| Europe* | European Space Agency (ESA) |
 | Indian | Indian Space Research Organisation (ISRO) |
 | Japan | Japan Aerospace Exploration Agency (JAXA) |
 | USA | National Aeronautics and Space Administration (NASA) |
@@ -23,7 +23,7 @@ It includes 6 Countries, 1 bloc, 1 grassroot non-profit organization and 1 priva
 
 *ESA consist of the following 22 countries who are funding the effort : 
 
-| EU Country | 
+| European Country | 
 | --- |
 | Austria | 
 | Belgium | 
