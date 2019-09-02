@@ -22,6 +22,7 @@ It includes 6 Countries, 1 bloc, 1 grassroot non-profit organization and 1 priva
 | USA | pace Exploration Technologies Corporation (SpaceX) |
 
 *ESA consist of the following 22 countries who are funding the effort : 
+
 | EU Country | 
 | --- |
 | Austria | 
