@@ -1,9 +1,10 @@
 # Configuring XML Files
-`Revised : 7 Jul 2019`
+`Revised : 2 Sep 2019`
 
 Most of the Mars Simulation Project's configuration files are 
-primarily written in XML format. This guide will get you 
-started with editing these files.
+primarily written in XML format. Some are in JSON. 
+
+This guide will get you started with editing the XML files.
 
 Most attributes and properties are designed to 
 tolerate a range of values. However, they are not all 
@@ -13,49 +14,24 @@ Do file a [ticket](#issue) and discuss with us
 whatever you have in mind to change.
 
 
-## Utility Tool
+### Location
 
-In order to manipulate these xml files inside the jar file, 
-we recommend installing the [7-Zip File Manager](https://www.7-zip.org/)
-that allows users to manipulate files located insides a jar file 
-on the fly without having to manually compressing, uncompressing,
- copying and deleting files.
+Since [r4971](https://github.com/mars-sim/mars-sim/commit/81635d7ae179365ed5914d0e161bc3509d0c50a4), 
+we have relocated the XML files from inside the mars-sim jar file to user home folder.
 
+Players may now manipulate these XML files by going to user's home `/xml` folder.
 
-## Location
-
-They are located in the `/conf` 
-sub-directory inside the mars-sim jar file such as 
-`r4948_gui_java11.jar`. 
-
-Alternatively, if you have the mars-sim package with separate
-maven submodule jar files inside, you may also locate these
-xml files inside the `/resources/conf` sub-directory of the 
-`mars-sim-core` maven submodule.
  
- 
-## Editing
-  
-After installing the 7-Zip File Manager, one may perform 
-the following steps to open a xml file embedded inside 
-a jar file for editing : 
-
-- Hover the mouse cursor over the mars-sim jarfile
-- Right click on the jarfile to bring up a menu
-- Choose the option `7-Zip` and `Open archive`
-- In the 7-zip File Manager, go to the directory `\conf`
-- Right click on a xml file of your interest
-- Choose `Edit` to open up that xml file
- 
- 
-## Backup
+### Backup
 
 It is recommended that you make a backup of the original xml 
 configuration file before editing it as the edited XML files 
 often contain errors that can cause mars-sim fail to start.
 
+Whenever users download a new binary build of mars-sim and run it, mars-sim will attempts to compare the content of the `version.txt` file in `xml` folder to determine if it matches the core engine's build version. If they don't match, mars-sim will attempt to backup the existing XML files on user home into a new directory inside the `backup` folder. e.g. `/backup/${build_version}`, where ${build_version} could be, say, `5004`
 
-## List of xml files
+
+### List of XML files
 
 | Filename | Purpose |
 | --- | --- |
@@ -77,10 +53,3 @@ often contain errors that can cause mars-sim fail to start.
 | settlements.xml | Store settlement templates and define properties related to settlements |           
 | simulation.xml | Define simulation properties |
 | vehicles.xml | Define properties related to vehicles and rovers |
-
-## Further Information
-
-You can find out more information about mars-sim in its [github](
-https://github.com/mars-sim/mars-sim) page.
-
-
