@@ -1,5 +1,5 @@
 # Configuring XML Files
-`Revised : 2 Sep 2019`
+`Revised : 3 Sep 2019`
 
 Most of the Mars Simulation Project's configuration files are 
 primarily written in XML format. Some are in JSON. 
@@ -37,6 +37,7 @@ Whenever users download a new binary build of mars-sim and run it, mars-sim will
 | --- | --- |
 | buildings.xml | Define new buildings with functions |                  
 | construction.xml | Define type of  foundations, frames and buildings |
+| crew.xml | Store the alpha crew roster |
 | crops.xml | Define food crops grown in greenhouses |
 | foodProduction.xml | Define food technology related processes |
 | landmarks.xml | Define landmarks on the surface of Mars |  
@@ -47,7 +48,7 @@ Whenever users download a new binary build of mars-sim and run it, mars-sim will
 | minerals.xml | Define mineral types |
 | part_packages.xml | Define part packages for initial settlements or resupplies from Earth |
 | parts.xml | Define parts  |
-| people.xml | Store the alpha crew roster and define properties related to people |
+| people.xml | Define properties related to settlers |
 | resources.xml | Define resources |
 | resupplies.xml | Define initial settlement resupply packages from Earth |
 | settlements.xml | Store settlement templates and define properties related to settlements |           
