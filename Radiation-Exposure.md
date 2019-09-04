@@ -1,29 +1,37 @@
 # Radiation Exposure
-`Revised : 07 Nov 2018`
+`Revised : 3 Sep 2019`
 
 In mars-sim, there are three types of radiation events:
 
-1. Baseline Radiation
-2. Galactic Cosmic Rays (GCR) 
-3. Solar Energetic Particles (SEP)
+| Type of Radiation |
+| --- |
+| Baseline Radiation |
+| Galactic Cosmic Rays (GCR) | 
+| Solar Energetic Particles (SEP) |
 
-The Baseline Radiation is the standard dose of background radiation received during an EVA operation.
+The Baseline Radiation is the standard dose of background radiation received during an EVA operation on the surface of Mars.
 
-In a GCR event, EVA operations are minimized but are not necessarily prevented.
+In a GCR event, EVA operations will be kept minimal but are not necessarily stopped.
 
-In a SEP event, EVA operations are usually prevented (unless the repairs are critical for the survival of the settlement) in order to reduce the exposure of the high dose of radiation exposure. 
+In a SEP event, EVA operations will cease (unless the repairs are critical for the survival of the settlement) in order to reduce the exposure of the high dose of radiation exposure. 
 
 We calculate the probability of exposure based on NASA recent studies on Curiosity's Radiation Assessment Detector (RAD).
 
-There are 3 regions of exposures on a human body :
-1. Blood Forming Organ (BFO)
-2. Ocular Lens
-3. Skin
+There are 3 regions of exposures on a human body that we are interested in examining : 
 
-For assessment, we define the Exposure Interval as:
-1. 30-Day
-2. Annual
-3. Career
+| Region of Exposures | 
+| --- |
+| Blood Forming Organ (BFO) | 
+| Ocular Lens | 
+| Skin | 
+
+For assessment, we keep track of the exposure over the following 3 time interval :
+
+| Exposure Interval |
+| --- |
+| 30-Day |
+| Annual |
+| Career |
 
 The exposure level is in the unit of milli-Sieverts [milli-Sv].
 
