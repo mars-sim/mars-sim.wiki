@@ -1,3 +1,6 @@
+# Sponsorship 
+`Revised : 5 Sep 2019`
+
 Beginning in 3.1.0, each settlement must be backed by a sponsoring space agency of your choice in the Simulation Configuration Editor.
 
 List of the available space agencies :
@@ -10,10 +13,15 @@ List of the available space agencies :
 1. National Aeronautics and Space Administration (NASA)
 1. Roscosmos (RKA)
 1. Mars Society (MS) 
- 
-Note : The Mars Society are listed among other government sponsored space agency as we honor its grassroot work of promoting the humanity's settlement of Mars. 
+1. Space Exploration Technologies (SpaceX)
 
-Each settlement will have settlers adopting the common first/last names of the specific country of origin suggested by its sponsoring space agency (with the exception of ESA having a total of 22 participating nations).
+The Mars Society are listed among other sponsors in mars-sim as it is being honored for its grassroot work of promoting the humanity's settlement of Mars. 
 
-Also, one may edit each individual four members of the Alpha Crew to adopt a specific country of origin as well as its space agency.
+Meanwhile, ESA is a multi-national space agency which comprises 22 participating nations.
+
+With the exception of ESA and the Mars Society, which is an international organization, each sponsor is tied to a specific country of origin. 
+
+Each settlement will have settlers adopting the common first/last names of the its country as suggested by its sponsoring space agency. 
+
+Players may edit the `crew.xml` file and add or replace members of the Alpha Crew and select one of the listed country of origin as well the sponsoring space agency.
 
