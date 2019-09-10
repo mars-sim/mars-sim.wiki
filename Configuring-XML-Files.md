@@ -1,5 +1,5 @@
 # Configuring XML Files
-`Revised : 3 Sep 2019`
+`Revised : 10 Sep 2019`
 
 Most of the Mars Simulation Project's configuration files are 
 primarily written in XML format. Some are in JSON. 
@@ -19,8 +19,7 @@ whatever you have in mind to change.
 Since [r4971](https://github.com/mars-sim/mars-sim/commit/81635d7ae179365ed5914d0e161bc3509d0c50a4), 
 we have relocated the XML files from inside the mars-sim jar file to user home folder.
 
-Players may now manipulate these XML files by going to user's home `/xml` folder.
-
+Players may manipulate these XML files in /.mar-sim/xml folder.
  
 ### Backup
 
@@ -28,7 +27,9 @@ It is recommended that you make a backup of the original xml
 configuration file before editing it as the edited XML files 
 often contain errors that can cause mars-sim fail to start.
 
-Whenever users download a new binary build of mars-sim and run it, mars-sim will attempts to compare the content of the `version.txt` file in `xml` folder to determine if it matches the core engine's build version. If they don't match, mars-sim will attempt to backup the existing XML files on user home into a new directory inside the `backup` folder. e.g. `/backup/${build_version}`, where ${build_version} could be, say, `5004`
+Whenever a new version of mars-sim and is being run in user machine, it will attempts to compare the content of the `version.txt` file in the `/.mars-sim/xml` folder to determine if it matches the core engine's build version. 
+
+If they don't match, mars-sim will attempt to backup the existing XML files on user home into a new directory inside the `backup` folder. e.g. `/backup/${build_version}`, where ${build_version} could be, say, `5004`
 
 
 ### List of XML files
