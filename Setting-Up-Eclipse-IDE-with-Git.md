@@ -1,11 +1,11 @@
 # Setting Up Eclipse IDE with Git
-`Revised : 22 Jul 2018`
+`Revised : 14 Sep 2019`
 
 This section explains how to configure and check out the Mars Simulation Project in the Eclipse IDE using Git.
 
 ## (A). Install the following tools and/or plugins:
 
-1. Eclipse IDE for Java Developers version (4.5.x to 4.8.x)
+1. Eclipse IDE for Java Developers version (4.8.x to 4.12)
 
 For your reference, see [a listing of SDK version of Eclipse IDE](http://download.eclipse.org/eclipse/downloads/). Download the eclipse [installer](https://www.eclipse.org/downloads/) and upon running the installer, choose `Eclipse IDE for Java Developers` edition to proceed with the installation.
 
@@ -65,31 +65,35 @@ Eclipse IDE has a fully menu-driven interface for committing changes into your g
 
 Alternatively, you may install Git separately on your machine and follow the similar steps for checking out the mars-sim repo as in the [Setting Up Command Line Environment using Git page](https://github.com/mars-sim/mars-sim/wiki/Setting-Up-Command-Line-Environment-using-Git). 
 
-## (D). Setting up Java Build Path 
+## (D). Install Kotlin Plugin 
 
-On each maven submodule, make sure that the `JRE System Library` is set to at least `JavaSE-9` or above, if not, mars-sim will not compile.
+[Kotlin Plugin for Eclipse](https://marketplace.eclipse.org/content/kotlin-plugin-eclipse) is available in Eclipse Marketplace. See step-by-step [instructions](https://kotlinlang.org/docs/tutorials/getting-started-eclipse.html) for installing it.
 
-To change the build path's library to JavaSE-9 or above in each submodule (such as mars-sim-core) in the `Package Explorer`, 
+## (E). Setting up Java Build Path 
+
+On each maven submodule, make sure that the `JRE System Library` is set to at least `JavaSE-11` or above, if not, mars-sim will not compile.
+
+To change the build path's library to JavaSE-11 or above in each submodule (such as mars-sim-core) in the `Package Explorer`, 
 
 1. Click the arrowhead in front of the name of the submodule to expand its content.
 
-2. Click on `JRE System Library [JavaSE-1.8]` to highlight it.
+2. Click on `JRE System Library [JavaSE-11]` to highlight it.
 
 3. Right-click to pop up a panel, choose `Properties`.
 
 4. In `Properties` | `Java Build Path` | `Libraries` tab | `Modulepath`,
    click on the arrowhead to expand in order to see which version of `JRE System Library [JavaSE-__]` is in use.
    
-5. If it's `JRE System Library [JavaSE-1.8]` or `JRE System Library [JavaSE-9.0]`, click on `Edit...` button on the right side panel. It will open up a new window so that you may change the `Execution environment:` into your targeted JDK version, for instance, `JavaSE-10 (jdk-10.0.1)`
+5. If it's `JRE System Library [JavaSE-11]`, click on `Edit...` button on the right side panel. It will open up a new window so that you may change the `Execution environment:` into your targeted JDK version, for instance, `JavaSE-11 (jdk-11.0.3)`
 
 
-## (E). Building mars-sim for distribution
+## (F). Building mars-sim for distribution
 
 1. From Eclipse's Menu, Choose `Run | Run Configurations` to open a new window panel.
 
 2. In the `Main` tab, below `Base directory` , type `${workspace_loc:/mars-sim}` in the empty textfield.
 
-3. On the right of `Goals`, type `clean package install` in the empty textfield.
+3. On the right of `Goals`, type `clean kotlin:compile package install` in the empty textfield.
 
 4. In the `JRE` tab, below the `Runtime JRE`, choose the target version of jdk that you will use to compile.
 
