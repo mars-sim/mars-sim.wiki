@@ -1,48 +1,50 @@
 # Development Environment
-`Revised : 22 Jul 2018`
+`Revised : 14 Sep 2019`
 
 To be able to test, compile and write codes for mars-sim, one would have to set up the initial development environment by obtaining the following software and installing them on your machine at the minimum : 
 
 ## (1). JDK Requirement
 
-As of [r4268](https://github.com/mars-sim/mars-sim/commit/a46096bf0feab7f2bf8904df24520198bde47c18), our master branch has officially been switched to using jdk 9 or above (incompatible with jdk 8 from now on) as agreed upon in [issue 37](https://github.com/mars-sim/mars-sim/issues/37). Find your desired jdk package (Java 9 and above) and install it in your machine.
+Beginning r4925 (see [comments](https://github.com/mars-sim/mars-sim/issues/156#issuecomment-508957849)), our master branch has officially been switched to using Java 11.
 
-### A. Install a Compiled JDK 9/10 available from : 
+~~As of [r4268](https://github.com/mars-sim/mars-sim/commit/a46096bf0feab7f2bf8904df24520198bde47c18), our master branch has officially been switched to using jdk 9 or above (incompatible with jdk 8 from now on) as agreed upon in [issue 37](https://github.com/mars-sim/mars-sim/issues/37). Find your desired jdk package (Java 9 and above) and install it in your machine.~~
+
+### A. Install a Compiled Java 11 or OpenJDK 11 available at : 
 
 * [Oracle's Official JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* [Oracle's RI Binary (build 11+28) Java SE 11](http://jdk.java.net/java-se-ri/11)
+* [AdoptOpenJDK](https://adoptopenjdk.net/index.html?variant=openjdk11)
 * [ojdkbuild's OpenJDK and OpenJFX](https://github.com/ojdkbuild/ojdkbuild)
 * [Zulu's OpenJDK](https://www.azul.com/downloads/zulu/zulu-windows/)
 * [dmlloyd's OpenJDK](https://github.com/dmlloyd/openjdk/releases)
-* [AdoptOpenJDK](https://adoptopenjdk.net/index.html?variant=openjdk8-openj9)
 * [chriswhocodes](https://chriswhocodes.com/)
 * [SkyLandTW's OpenJFX builds](https://github.com/SkyLandTW/OpenJFX-binary-windows/releases)
-* [OpenJFX 11 Early-Access Builds](http://jdk.java.net/openjfx/)
 * [alexkasko's older builds](https://github.com/alexkasko/openjdk-unofficial-builds)
 
-> Note 1 : Before Java 11, Oracle's Official JDK has JavaFX incorporated from within. Beginning Java 11, JavaFX will be available separately. 
+> Note 1 : Before Java 11, Oracle's Official JDK is bundled with JavaFX. Beginning Java 11, JavaFX is decoupled from JDK and is available separately. 
 
-> Note 2 : OpenJFX is the open source version of the JavaFX API. Since the beginning of OpenJDK 8, OpenJFX is separate from OpenJDK. One can compile OpenJFX from its source code. 
+> Note 2 : OpenJFX is the open source version of the JavaFX API. Since the beginning of OpenJDK 8, OpenJFX has always been a separate package from OpenJDK.
 
-> Note 3 : There are some [minor differences](https://stackoverflow.com/questions/18547362/javafx-and-openjdk), namely the video codec and webstart/browser, between Oracle's JavaFX and OpenJFX. 
+> Note 3 : There are some [minor differences](https://stackoverflow.com/questions/18547362/javafx-and-openjdk) between Oracle's official JavaFX and OpenJFX, , namely the video codec and webstart/browser,
 
 > Note 4 : As of version 3.1.0-p6, OpenJDK 8 with OpenJFX has been shown to work in Ubuntu. see [issue 1](https://github.com/mars-sim/mars-sim/issues/1)
 
 > Note 5 : Some linux distributions have already "openjfx" package ready for installation. Be sure to do a search for instructions on whether a particular version of OpenJFX is available on your linux machine. e.g. [Ubuntu 15's openjfx](https://stackoverflow.com/questions/34243982/why-is-javafx-is-not-included-in-openjdk-8-on-ubuntu-wily-15-10); [Debian's openjfx](https://packages.qa.debian.org/o/openjfx.html)
 
-### B. Build your own Java 9/10 binary :  
+### B. Build your own Java 11 binary :  
 
 * [OpenJDK Wiki on Building OpenJFX binaries](https://wiki.openjdk.java.net/display/OpenJFX/Building+OpenJFX)
 * [OpenJDK Community Builds wiki](https://wiki.openjdk.java.net/display/OpenJFX/Community+Builds)
-* [obuildfactory's Instructions](https://github.com/hgomez/obuildfactory/wiki/How-to-build-and-package-OpenJDK-8-with-OpenJFX-on-Linux) on how to build and package 
 * [David M. Lloyd](https://github.com/dmlloyd/openjdk)'s automated compilations of various OpenJDK branches
-* [SkyLandTW](https://github.com/SkyLandTW/OpenJFX-binary-windows)'s detailed instructions on building OpenJFX 8u172-b11 based on Zulu's OpenJDK binary
+* [SkyLandTW](https://github.com/SkyLandTW/OpenJFX-binary-windows)'s detailed instructions on building OpenJFX based on Zulu's OpenJDK binary
 * [IcedTea's wiki](http://icedtea.classpath.org/wiki/Main_Page)
+* [obuildfactory's Instructions](https://github.com/hgomez/obuildfactory/wiki/How-to-build-and-package-OpenJDK-8-with-OpenJFX-on-Linux) on how to build and package up to openJDK 9 
 
 ### C. Manage your Java environment
 
-If you have multiple versions of JDK/JRE installed, switch to Java 9/10 when developing mars-sim.
+If you have multiple versions of JDK/JRE installed, switch to Java 11 when developing mars-sim.
 
-If your platform is linux/MacOS, you may use [jenv](http://www.jenv.be/) to simplify switching between Java 8 and Java 9/10. 
+If your platform is linux/MacOS, you may use [jenv](http://www.jenv.be/) to simplify switching between Java 8,9,10 and Java 11. 
 
 > Note that most Java apps are compiled under Java 8 and can only run on Java 8.
 
@@ -52,7 +54,7 @@ Go to `Desktop Settings` tab and choose the one you want. However, it doesn't al
 
 In that case, you can always go to `Environment Variables` panel to manually alter the `Path` variable in such a way that you decide which whichever Java version will be run. Note that the order of precedence is paramount.   
 
-### D. Workaround for JDK11 and OpenJFX
+### D. Workaround for mars-sim binaries requiring OpenJFX (EXPERIMENTAL)
 
 For making it possible to run the simulation from an IDE under JDK11 and OpenJFX, you need to add the following options to the JVM command line:
 
