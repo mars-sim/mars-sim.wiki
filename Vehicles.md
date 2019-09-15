@@ -1,26 +1,19 @@
 ## Vehicles
-`Revised : 01 Dec 2018`
+`Revised : 15 Sep 2019`
 
 ### Vehicle Type
 
 As of v3.1.0, we have the following vehicles available for missions:
 
-| Type of Vehicles |
-| --- |
-| Explorer Rover |
-| Transport Rover |
-| Cargo Rover |
-| Light Utility Vehicle |
+| Type of Vehicles | Use Case |
+| --- | --- |
+| Explorer Rover | Collect rock samples from remote sites and ice prospecting |
+| Transport Rover | Transport people from one settlement to another |
+| Cargo Rover | Transport cargo from one settlement to another. Helps out during Emergency Supply Mission and Trading Mission. |
+| Light Utility Vehicle (LUV) | A small un-pressurized  utility vehicle with attachable parts. Operated by a single crew. Constructs new site and buildings. Performs mineral and drilling operation for Mining and Exploration Mission. | 
 
-* Explorer Rover - A rover for collecting rock samples from remote sites and ice prospecting.
-
-* Transport Rover - A rover for transporting people from one settlement to another.
-
-* Cargo Rover - A rover for transporting cargo from one settlement to another. It helps out during emergency supply mission and as well as trading mission.
 
 > Note 1 : the first 3 types of vehicles above may also be called called `Rover` throughout the simulation. A `Rover` is a pressurized vehicle, suitable for long distance traveled. It may be furnished with a sick bay, a lab, etc. Each `Rover` is given a specific name (such as `Deimos Tide`, `Red Mariner`, `Shooting Star`) randomly selected from vehicles.xml.
-
-* Light Utility Vehicle (LUV)- A small, un-pressurized, one-crew utility vehicle with attachable parts. It is for construction of new site and buildings as well as performing mineral and drilling operation. 
 
 > Note 2 : for LUVs, they will be named `LUV 001`, `LUV 002`, `LUV 003`, etc.
 
