@@ -1,5 +1,5 @@
 # Scientific Study
-`Revised : 2 Sep 2019`
+`Revised : 17 Sep 2019`
 
 The surface of Mars is an ultimate science laboratory. In mars-sim, settlers may engage in scientific studies of various subjects and levels.
 
@@ -82,6 +82,36 @@ Also, for an ongoing Research, we score each phase as follows :
 | RESEARCH_PHASE | 1.5 |
 | PAPER_PHASE | 2.0 |
 | PEER_REVIEW_PHASE | 2.5 |
+
+Below is an example of the scientific endeavor scores of a settlement : 
+
+```
+ Connected with Schiaparelli Point > ​science
+
+ You : How are the scientific endeavors in this settlement ?
+
+  Rank   Score      Science    Succ     Fail     Canx     Prim    Collab   Achiev
+
+   1     9.0      Areology        0        0        0        2        4      0.0
+   2     1.5        Botany        0        0        0        1        0      0.0
+   3     1.0      Medicine        0        0        0        1        0      0.0
+   4     0.0     Astronomy        0        0        0        0        0      0.0
+   5     0.0       Biology        0        0        0        0        0      0.0
+   6     0.0     Chemistry        0        0        0        0        0      0.0
+   7     0.0   Mathematics        0        0        0        0        0      0.0
+   8     0.0   Meteorology        0        0        0        0        0      0.0
+   9     0.0       Physics        0        0        0        0        0      0.0
+ 
+  Overall : 11.5
+
+ Notes:
+ 1. Succ   : # of Successfully Completed Research
+ 2. Fail   : # of Failed Research
+ 3. Canx   : # of Cancelled Research
+ 4. Prim   : # of Ongoing Primary Research
+ 5. Collab : # of Ongoing Collaborative Research
+ 6. Achiev : the settlement's achievement score on completed studies
+```
 
 ### Future Plan
 In future, we may improve the modeling of scientific development on Mars such as connecting the outcome of scientific studies to the infrastructure improvement of a settlement, etc.
