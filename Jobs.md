@@ -62,7 +62,7 @@ The *capability score* is based on the natural attributes as well as the skill s
 
 e.g. In case of the `Areologist` job, a person's capability score is the weighted sum of his `Areology` Skill level, `Academic Aptitude` and `Experience Aptitude` points.
 
-> Note that the `JobManager` class is responsible for computing the *Job Prospect* score on each settler. 
+Note that the `JobManager` class is responsible for computing the *Job Prospect* score on each settler. 
 
 mars-sim will calculate and select the candidate who has the BEST *Job Prospect* score in every job.
 
@@ -70,7 +70,7 @@ Below is an example of the physicist's job prospect in a settlement :
 
 > Connected with Schiaparelli Point > ​job prospect physicist
 >
->  --- Physicist Job Prospect Scores --- 
+>          Physicist    Job Prospect Scores
 >       Afonso Martins   0.4
 >          Aoto Harada   0.2
 >         Giulia Greco   0.7
