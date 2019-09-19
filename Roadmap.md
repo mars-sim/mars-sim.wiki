@@ -1,25 +1,41 @@
 ## Roadmap
 
-`Revised : 31 Aug 2019`
+`Revised : 19 Sep 2019`
 
 > Note: this road map is NOT set in stone and is subject to change throughout the development.
 
-### A. Current Release (still in-work)
+### A. Current Release 
 
-#### v3.1.0 
-* v3.1.0-b2 in-work
+#### v3.1.0  (still in-work)
 * v3.1.0-b1 released in 2018-07-30 
 * Skips v3.08 and incorporates all of its proposed features into v3.1.0
-* Transitions to/rebuilds the UI with JavaFX.
-* New UI elements :
-  - Main Menu : Spinning Mars Globe. Options to start a new sim, load from a saved sim, adjust screen resolutions, etc.
-  - Notification Boxes : stackable popups for 4 types of historical events (malfunctions, medical, hazards, & transport)
-  - Help Browser : versatile html5-compliant browser for displaying inline help.
-  - 2 Theme Skins
-  - Buttons for sound pane, speed pane, & Earth/Mars calendar
-  - Chat Box and Headless Console 
-  - Quotation Popup
-  - Dot Matrix News Ticker
+
+#### v3.08 (incorporated into v3.1.0)
+* Leadership Hierarchy : 
+  - creates an organizational structure or chain of command for each settlement
+  - assigns each person a role type, in addition to the job of a person
+  - defines promotion and job ratings
+* Bots : assists human beings in performing certain routine tasks.
+* Greenhouse Ops : revamps crop growth model with unique growth phases for each crop category.
+* Weather : revamps weather modeling, add optical depth, wind speed, dust storm formation, etc..
+* Radiation Exposure : maximum radiation exposure for each person, radiation sicknesses.
+* Meteorite Impact : meteorite tracking/detection, accidents and mitigation.
+* Job Reassignment : records change of job assignment.
+* Task History : records the task and mission a settler does on each sol.
+* Sponsorship : each settlement must be sponsored by at least one space agency.
+* Country of Origin : each settler name (first and last name) are based upon his/her nationality.
+* Vehicle : model fuel cell, drivetrain characteristics, fuel consumption/mileage for each rover.
+
+> Note : transition to UI with JavaFX has been put on-hold
+> * Proposed UI elements :
+>   - Main Menu : Spinning Mars Globe. Options to start a new sim, load from a saved sim, adjust screen resolutions, etc.
+>   - Notification Boxes : stackable popups for 4 types of historical events (malfunctions, medical, hazards, & transport)
+>   - Help Browser : versatile html5-compliant browser for displaying inline help.
+>   - 2 Theme Skins
+>   - Buttons for sound pane, speed pane, & Earth/Mars calendar
+>   - Chat Box and Headless Console 
+>   - Quotation Popup
+>   - Dot Matrix News Ticker
 
 ### B. Future Releases
 
@@ -47,23 +63,6 @@
 * Better mapping tools
 * dynamic help information
 
-
-### C. Past Releases
-
-#### v3.08 (incorporated into v3.1.0)
-* Leadership Hierarchy : 
-  - creates an organizational structure or chain of command for each settlement
-  - assigns each person a role type, in addition to the job of a person
-  - defines promotion and job ratings
-* Bots : assists human beings in performing certain routine tasks.
-* Greenhouse Ops : revamps crop growth model with unique growth phases for each crop category.
-* Weather : revamps weather modeling, add optical depth, wind speed, dust storm formation, etc..
-* Radiation Exposure : maximum radiation exposure for each person, radiation sicknesses.
-* Meteorite Impact : meteorite tracking/detection, accidents and mitigation.
-* Job Reassignment : records change of job assignment.
-* Task History : records the task and mission a settler does on each sol.
-* Sponsorship : each settlement must be sponsored by at least one space agency.
-* Country of Origin : each settler name (first and last name) are based upon his/her nationality.
 
 ### C. Past Releases
 
