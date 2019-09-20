@@ -33,7 +33,7 @@ In a settlement with 4 or more people, a `Commander` will be appointed as the he
 
 If a settlement has 9 or more people, it will elect a `Sub-Commander` role. 
 
-If a settlement has 17 or more people, it will elect `Division chief`(s)--the exact number of which is based upon the # of specialist positions and the size of the population.
+If a settlement has 17 or more people, it will elect the `Division chiefs` -- the exact number of which is based upon the # of specialist positions and the size of the population.
 
 > Note that a division chief is the one best fitted within its specialist role.
 
@@ -68,9 +68,16 @@ During the simulation, if a head role or a chief role is vacated (e.g. if someon
 
 ### Role Prospect
 
-Note that [RoleUtil](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/person/ai/role/RoleUtil.java) is responsible for calculating the *Role Prospect Score* of a person on each specialist role.
+Note that [RoleUtil](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/person/ai/role/RoleUtil.java) is responsible for figuring out which role a person should get, based on the role prospect score. 
 
-See the method `findBestRole()` [here](https://github.com/mars-sim/mars-sim/blob/2cd8a4e98b73825e36ca3132e39b8c23685f745c/mars-sim-core/src/main/java/org/mars_sim/msp/core/person/ai/role/RoleUtil.java#L70-L96) in `RoleUtil`
+The high the score on a role, the better the person is equipped to do this role. 
+
+In [r5047](ccf7c7e6fac1e9834f41ae1945d723d453a9e59e), we apply a improved algorithm in method [findBestRole()](https://github.com/mars-sim/mars-sim/blob/ccf7c7e6fac1e9834f41ae1945d723d453a9e59e/mars-sim-core/src/main/java/org/mars_sim/msp/core/person/ai/role/RoleUtil.java#L65-L113) in `RoleUtil` to find the best role for a person.
+
+We also add [findBestFit()](https://github.com/mars-sim/mars-sim/blob/ccf7c7e6fac1e9834f41ae1945d723d453a9e59e/mars-sim-core/src/main/java/org/mars_sim/msp/core/person/ai/role/RoleUtil.java#L117-L156) in `RoleUtil` to 
+to find the best person for a role as it iterates over everyone in a settlement.
+
+This way, it let each specialist role be filled at least once before filling another person at the same specialist role again.
 
 ### Prior Training
 
