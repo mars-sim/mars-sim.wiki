@@ -1,5 +1,5 @@
 # Role
-`Revised : 04 Aug 2019`
+`Revised : 19 Sep 2019`
 
 ### Type of Role
 Each settler is assigned with a [`Role`](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/person/RoleType.java) to play in mars-sim. 
@@ -35,9 +35,9 @@ If a settlement has 9 or more people, it will elect a `Sub-Commander` role.
 
 If a settlement has 17 or more people, it will elect `Division chief`(s)--the exact number of which is based upon the # of specialist positions and the size of the population.
 
-The rest of the members will become `Safety Specialist`, `Engineering Specialist` `Resource Specialist`, `Mission Specialist`, `Logistic Specialist`, `Science Specialist` or `Agriculture Specialist`. 
+> Note that a division chief is the one best fitted within its specialist role.
 
-Note that, as of r4847, the **3-Division** specialty scheme is no longer being used and the **7-Division** specialty scheme is being adopted. The number and the type of specialists and its corresponding division chief will be proportional to the number of population. 
+The rest of the members will fill up to be one of the 7 specialist.
 
 | 7 Division Chiefs |
 | --- |
@@ -49,15 +49,31 @@ Note that, as of r4847, the **3-Division** specialty scheme is no longer being u
 | Chief of Safety and Health |
 | Chief of Supply and Resources |
 
+As of r4847, the **3-Division** specialty scheme is no longer being used and the **7-Division** specialty scheme is being adopted. The number and the type of specialists and its corresponding division chief will be proportional to the number of population. 
+
 For a settlement with 51 or more people, a Mayor will be elected for administrative work. 
 
-We have yet made use of the `President` role.
+> Note: The role of a `President` is in `RoleType` class but has NOT been put into use.
 
-### Election
-At the start of the sim, if the `Commander Mode` is chosen, players may create a commander profile. 
-
-If `Sandbox Mode` is chosen, a settler's role will be elected by one's [skills](https://github.com/mars-sim/mars-sim/wiki/Skills) and [job](https://github.com/mars-sim/mars-sim/wiki/Jobs).
+### Role Election
 
 The [ChainOfCommand](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/structure/ChainOfCommand.java) class is responsible for tracking and (re-)assigning roles as well as handling the election. 
 
+At the start of the sim, if the `Commander Mode` is chosen, players may create a commander profile and designate a commander manually.
+
+If `Sandbox Mode` is chosen, a settler who has the best *Role Prospect Score* of a role will be elected. 
+
 During the simulation, if a head role or a chief role is vacated (e.g. if someone passes away), it will be re-elected automatically.
+
+
+### Role Prospect
+
+Note that [RoleUtil](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/person/ai/role/RoleUtil.java) is responsible for calculating the *Role Prospect Score* of a person on each specialist role.
+
+See the method `findBestRole()` [here](https://github.com/mars-sim/mars-sim/blob/2cd8a4e98b73825e36ca3132e39b8c23685f745c/mars-sim-core/src/main/java/org/mars_sim/msp/core/person/ai/role/RoleUtil.java#L70-L96) in `RoleUtil`
+
+### Prior Training
+
+A person's [job](https://github.com/mars-sim/mars-sim/wiki/Jobs) primarily affects one's role. Behind, a person's *Prior Training* would modify this score.
+
+
