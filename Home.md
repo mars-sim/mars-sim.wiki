@@ -1,5 +1,5 @@
 # Mars Simulation Project Wiki Home
-`Revised : 1 Sep 2019`
+`Revised : 29 Sep 2019`
 
 This is the Wiki home page for the Mars Simulation Project, a free software Java project to create
 a simulation of future human settlement of Mars.
@@ -12,7 +12,7 @@ a simulation of future human settlement of Mars.
 1. [[Roadmap|Roadmap]]
 
 ### B. Core Concepts
-
+1. [[Atmosphere|Atmosphere]] - how to model interior atmospheric environment in settlements, rovers and EVA suits 
 1. [[Attributes|Attributes]] - The natural attributes of a person and the robotic attributes of a robot
 1. [[Building Function|Building Function]] - System functions in a building
 1. [[Construction|Construction]] - how to construct new buildings
