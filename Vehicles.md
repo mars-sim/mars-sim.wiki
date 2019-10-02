@@ -1,5 +1,5 @@
 ## Vehicles
-`Revised : 15 Sep 2019`
+`Revised : 2 Oct 2019`
 
 ### Vehicle Type
 
@@ -56,3 +56,25 @@ Thus, the base range of the vehicle is as follows :
 ```
 Base Range [km] = Total Energy[kWh]  / Drivetrain Efficiency [kWh/km] ;
 ```
+
+### Estimating Required Fuel
+
+Even if you know the estimated distance for your road trip, it's a tricky business in estimating how much fuel is needed for your journey.
+
+Since the *instantaneous* fuel consumption has an unit of *km/kg*. The fuel consumption really depends on how much the vehicle weight at the moment. 
+
+It makes sense that it is only an average figure and it would vary from trip to trip and it's different at the beginning of a trip and at the end of a trip.
+
+In our modeling of a vehicle fuel usage, we need to estimate how much methane gas will be required for a mission trip. 
+
+At the beginning of a trip, resources are plenty. At the end of a trip, most resources should be used up.
+
+We take the estimated fuel consumption as the average of these two extremes.
+
+Given estimated fuel consumption, we can estimate the amount of methane needed for a trip as follows : 
+
+> methane amount [kg] = distance / fuel consumption * margin
+
+Note that the margin figure helps provide extra fuel in case of trip detour.
+
+
