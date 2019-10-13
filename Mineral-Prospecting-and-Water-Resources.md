@@ -1,5 +1,5 @@
-# Mineral Prospecting
-`Revised : 13 Aug 2019`
+# Mineral Prospecting and Water Resources
+`Revised : 13 Oct 2019`
 
 ![Hellas Basin Area - an impact that accumulated various mineral deposits as this area was being cooled](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Hellas_basin_topo.jpg/360px-Hellas_basin_topo.jpg)
 
