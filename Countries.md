@@ -1,19 +1,15 @@
 # Countries
-`Revised : 1 Sep 2019`
+`Revised : 25 Oct 2019`
 
-In mars-sim, a person may have a *country of origin* from any one of the 28 countries that we are able to account for so far. 
+In mars-sim, a person may have a *country of origin* from any one of the 28 countries as it is expected that the first wave of colonization of Mars will be fueled by nation states that are able to sponsor such an undertaking.
 
-This is because the *country of origin* is tied to sponsorship of a settlement.
-
-For now, there are 9 possible sponsors that may fund a settlement. 
-
-It includes 6 Countries, 1 bloc, 1 grassroot non-profit organization and 1 private company as follows : 
+In v3.1.0, there are 9 possible sponsors that may fund a settlement : 6 countries, 1 bloc, 1 grassroot non-profit organization and 1 private company as follows : 
 
 | Country | Space Agency |
 | --- | --- |
 | China | China National Space Administration (CNSA) |
 | Canada | Canadian Space Agency (CSA) |
-| Europe* | European Space Agency (ESA) |
+| European Union* | European Space Agency (ESA) |
 | Indian | Indian Space Research Organisation (ISRO) |
 | Japan | Japan Aerospace Exploration Agency (JAXA) |
 | USA | National Aeronautics and Space Administration (NASA) |
@@ -21,7 +17,7 @@ It includes 6 Countries, 1 bloc, 1 grassroot non-profit organization and 1 priva
 | International | Mars Society (MS) |
 | USA | pace Exploration Technologies Corporation (SpaceX) |
 
-*ESA consist of the following 22 countries who are funding the effort : 
+*Note : ESA consists of the following 22 member nations who are funding the effort. 
 
 | European Country | 
 | --- |
@@ -45,6 +41,9 @@ It includes 6 Countries, 1 bloc, 1 grassroot non-profit organization and 1 priva
 | Romania |
 | Spain |
 | Sweden |		
-| Switzerland |
+| Switzerland** |
 | UK |	
 			
+**Note : Switzerland is not a EU country but is a member of ESA. 
+
+See this [article](http://blogs.esa.int/janwoerner/2019/03/03/future-of-europe-in-space/) in discussing how the institutional links between ESA and EU countries would work in building a coherent European space policy.
