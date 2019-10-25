@@ -5,11 +5,12 @@
 Beginning r4133, we have implemented new reliability modeling to supplement with how the maintenance and malfunctions are being handled in the simulation. 
 
 3 Basic Components of Reliability : 
-| Metric | 
-| --- |
-| Mean Time Between Failure (MTBF) [in (Earth) hours]|
-| Failure Rate [%]| 
-| Reliability [%]|
+
+| Metrics | Unit |
+| --- | --- |
+| Mean Time Between Failure (MTBF) | (Earth) hours |
+| Failure Rate | % | 
+| Reliability | % |
 
 By definition, *MTBF*, an industry standard that gives the average time between failures for a component or a *Part*. 
 
