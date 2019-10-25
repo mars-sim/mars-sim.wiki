@@ -1,5 +1,5 @@
 ## Miscellaneous
-`Revised : 04 Jan 2019`
+`Revised : 25 Oct 2019`
 
 This page aims to share technical knowledge among potential members of the mars-sim developer team. 
 
@@ -29,7 +29,7 @@ In catch blocks, always join the exception trace in the log, it makes the life e
 ### B. Data Persistence
 As of v3.1.0-b1, we are using Java Serialization to persist data. The `Inventory` class is responsible for tracking and storing all the units and resources of a settlement. 
 
-In future, we may switch to saving data in a database format with technologies such as JDBC, Hibernate... However, the complexities of integrating those tools are sometime not worth for the needs of persistence in our case at this point.
+In future, we may switch to saving data in a relational database such as JDBC, Hibernate, [Apache Derby](https://db.apache.org/derby/)... However, the complexities of integrating those tools are sometimes not as worthy for the needs of persistence in our case at this point.
 
 See open source frameworks such as [DB4o](https://github.com/lytico/db4o) that persists Java beans and manage persistent data easily:
 
