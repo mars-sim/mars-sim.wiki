@@ -1,5 +1,5 @@
 # Economics
-`Revised : 1 Sep 2019`
+`Revised : 29 Oct 2019`
 
 Martian settlements are blessed with productive resources--labor and managerial talent, tools and machinery, land and mineral deposits--which are used to produce goods and services. 
 
@@ -10,16 +10,16 @@ First, the exchange of goods and services in mars-sim is based on the `Value Poi
 To know what VP does, let's first take a look at what a `Good` is in mars-sim. 
 
 ### Goods
-As of build 4840, there are 5 Categories of `Good(s)` and a total of 369 type of resources or items.
+As of build 5124, there is a total of 379 goods and are classified into 5 categories as follows : 
 
 | Categories of Goods | Quantity |
 | --- | --- |
-| Amount Resource | 215 |
-| Item Resource (Part) | 142 |
+| Amount Resource | 218 |
+| Item Resource (Part) | 149 |
 | Equipment | 3 |
 | Container | 5 |
 | Vehicle | 4 |
-| **TOTAL** | 369 |
+| **TOTAL** | 379 |
 
 A `Good` is an item that is available for trading between settlements and each `Good` has a VP associated with it and VP changes over time, depending on the supply and demand of this `Good`.
 
