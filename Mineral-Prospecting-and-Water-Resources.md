@@ -34,11 +34,11 @@ Once the potential sites have been explored and the concentration percentage of 
 | Taenite | A major constituent of iron meteorites. An alloy of iron and nickel. Its name is derived from the Greek meaning band or ribbon | 
 | Sylvite | potassium chloride (KCl) in natural mineral form. It forms crystals in the isometric system very similar to normal rock salt, halite (NaCl). The two are, in fact, isomorphous. Sylvite is colorless to white with shades of yellow and red due to inclusions | 
 
-The name, locale and frequency of these minerals are found in [minerals.xml](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/resources/xml/minerals.xml)
+The name, locale and frequency of these minerals may be found in [minerals.xml](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/resources/xml/minerals.xml).
 
-The [MineralMapConfig](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/mars/MineralMapConfig.java) parses the minerals.xml into the core engine when a new simulation is created. Then it will create a list of coordinates where the concentration of these minerals can be found.
+The [MineralMapConfig](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/mars/MineralMapConfig.java) class is responsible for parsing the minerals.xml into the core engine as soon as a new simulation is created. 
 
-https://github.com/mars-sim/mars-sim/blob/4e99e1911eff5e44fd877e328a0c7d3bf8ce1544/mars-sim-core/src/main/java/org/mars_sim/msp/core/mars/MineralConcentration.java#L7-L23
+Then it will create a list of coordinates where certain mineral groups or [mineral concentrations](https://github.com/mars-sim/mars-sim/blob/4e99e1911eff5e44fd877e328a0c7d3bf8ce1544/mars-sim-core/src/main/java/org/mars_sim/msp/core/mars/MineralConcentration.java#L7-L23) can be found on the surface map by creating the [RandomMineralMap](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/mars/RandomMineralMap.java) class.
 
 ### Q2 : Is it possible to extract water from certain minerals ? 
 
