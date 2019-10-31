@@ -19,9 +19,9 @@ Currently, the player may create an `Exploration` Mission (also automatically ge
 
 > Note: see [Missions](https://github.com/mars-sim/mars-sim/wiki/Missions) wiki for details on various types of missions.
 
-Once the potential sites have been explored and the concentration percentage of the minerals have been determined, the player will need to create a `Mining` Mission to excavate the mineral ores.
+Once the potential sites have been explored and the concentration percentage of the minerals have been determined, the player will need to create a `Mining` Mission to excavate the following minerals : 
 
-|  Mineral Ore | Description |
+|  Minerals | Description |
 | --- | --- |
 | Chalcopyrite | A copper iron sulfide (CuFeS2) mineral that crystallizes in the tetragonal system |
 | Goethite | An iron bearing oxyhydroxide mineral containing ferric iron. Found in soil and other low-temperature environments | 
@@ -33,6 +33,12 @@ Once the potential sites have been explored and the concentration percentage of 
 | Olivine | A magnesium iron silicate (Mg2+, Fe2+)2SiO4. A type of nesosilicate or orthosilicate. Olivine incorporates only minor amounts of elements other than oxygen, silicon, magnesium and iron. Manganese and nickel commonly are the additional elements present in highest concentrations | 
 | Taenite | A major constituent of iron meteorites. An alloy of iron and nickel. Its name is derived from the Greek meaning band or ribbon | 
 | Sylvite | potassium chloride (KCl) in natural mineral form. It forms crystals in the isometric system very similar to normal rock salt, halite (NaCl). The two are, in fact, isomorphous. Sylvite is colorless to white with shades of yellow and red due to inclusions | 
+
+The name, locale and frequency of these minerals are found in [minerals.xml](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/resources/xml/minerals.xml)
+
+The [MineralMapConfig](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/mars/MineralMapConfig.java) parses the minerals.xml into the core engine when a new simulation is created. Then it will create a list of coordinates where the concentration of these minerals can be found.
+
+https://github.com/mars-sim/mars-sim/blob/4e99e1911eff5e44fd877e328a0c7d3bf8ce1544/mars-sim-core/src/main/java/org/mars_sim/msp/core/mars/MineralConcentration.java#L7-L23
 
 ### Q2 : Is it possible to extract water from certain minerals ? 
 
