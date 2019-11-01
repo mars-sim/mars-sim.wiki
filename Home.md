@@ -57,6 +57,7 @@ a simulation of future human settlement of Mars.
 1. [[Miscellaneous|Miscellaneous]]
 1. [[UML Diagrams|UML Diagrams]]
 1. [[Translation|Translation]]
+1. [[Integrating SVG graphics into mars sim ui|Integrating SVG graphics into mars-sim-ui]]
 
 
 ### D. New Proposals (to be implemented in future)
