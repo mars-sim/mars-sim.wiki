@@ -9,7 +9,7 @@ For example, for defining a graphic for the "lander hab", the file needs a line:
 
 `building.lander\ hab = lander_hab.svg`
 
-> Note: the whitespace in between the building name is preceded with an escape character '\' 
+> Note: the whitespace within a building name must be preceded (or escaped) with a back slash character, i.e. "\\".
 
 There are the following phase keywords for picking a svg graphic object :
 
