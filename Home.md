@@ -1,5 +1,5 @@
 # Mars Simulation Project Wiki Home
-`Revised : 29 Sep 2019`
+`Revised : 02 Nov 2019`
 
 This is the Wiki home page for the Mars Simulation Project, a free software Java project to create
 a simulation of future human settlement of Mars.
@@ -57,7 +57,7 @@ a simulation of future human settlement of Mars.
 1. [[Miscellaneous|Miscellaneous]]
 1. [[UML Diagrams|UML Diagrams]]
 1. [[Translation|Translation]]
-1. [[Integrating SVG graphics into mars sim ui|Integrating SVG graphics into mars-sim-ui]]
+1. [[SVG Graphics|SVG Graphics]]
 
 
 ### D. New Proposals (to be implemented in future)
