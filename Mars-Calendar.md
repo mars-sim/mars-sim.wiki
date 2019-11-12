@@ -1,17 +1,17 @@
 # Mars Calendar
-`Revised : 19 Feb 2019`
+`Revised : 12 Nov 2019`
 
 ## Timekeeping on Mars
 
 We have come a long way from having ambitions to send humans to Mars. In preparing for humanity to one day settling on Mars and begins a whole new way of life, it is conceivable that a brand new calendar be created to cope with the change of time and seasons for this unique planet. [Discussions](http://ops-alaska.com/time/) on how to keep track of time on Mars are numerous on the internet.
 
-One basic question is that what day and time on Earth a future colonist should declare as the year 0 on Mars.
+One basic question is that what day and time on Earth a future colonist should declare as the **Year 0** on Mars.
 
-While the Planetary Society's [Mars' Calendar](http://planetary.org/explore/space-topics/mars/mars-calendar.html) considers `April 11, 1955` as the prime candidate, [Shaun Moss](https://marscalendar.com/epoch) of the Mars Society and Peter Kokh of the Moon Society proposed that "March 12, 1609" be the most fitting one. 
+While the Planetary Society's [Mars' Calendar](http://planetary.org/explore/space-topics/mars/mars-calendar.html) considers `April 11, 1955` as the prime candidate, [Shaun Moss](https://marscalendar.com/epoch) of the Mars Society and Peter Kokh of the Moon Society proposed that 'March 12, 1609' be the most fitting one. 
 
-The advantage of this particular earth date was that it coincided with the `areocentric solar longitude (Ls)` at zero degree, i.e. Ls=0°. It also bore the testament of the beginning of humankind's first love affairs with Mars with the invention of Galileo's telescope and his scientific observations circa 1609. 
+The advantage of having 'March 12, 1609' was that it coincided with the `areocentric solar longitude (Ls)` at zero degree, i.e. Ls = 0°. It also bore the testament of the beginning of humankind's first love affairs with Mars with the invention of Galileo's telescope and his scientific observations circa 1609.
 
-This is a convenient designation since `Ls` does a good job of defining the seasons of Mars. From the point of view of the northern hemisphere, Ls is 0° at the vernal equinox (beginning of northern spring), 90° at summer solstice, 180° at autumnal equinox, and 270° at winter solstice. 
+This is a convenient designation since `Ls` does the perfect job of defining the seasons of Mars. From the point of view of the northern hemisphere, Ls is 0° at the vernal equinox (beginning of northern spring), 90° at summer solstice, 180° at autumnal equinox, and 270° at winter solstice. 
 
 ## Design of the Mars Calendar
 
@@ -107,5 +107,7 @@ It's either in 3-digit millisol format without the decimals, e.g. from `000` to 
 Therefore, after putting the date and the time together with a colon separator in between, you will see `07-Adir-03:523.234`.
 
 As you may have guessed, the Martian timestamp is in the format of `orbit-month-sol:millisols`.
+
+[MarsClock](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/time/MarsClock.java) is the class that encapsulates the job of tracking time on Mars.
 
 In future, we will incorporate a *time zone system* similar to this [one](http://www.aresastro.com/2016/03/ares-time-zone-system/) proposed by Ares Astronautics.
