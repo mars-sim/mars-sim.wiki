@@ -1,15 +1,16 @@
 ## SVG Graphics
-`Revised : 02 Nov 2019`
+`Revised : 25 Nov 2019`
 
 The `mars-sim ui` sub-module is integrated with SVG graphics.
 
-The mapping for finding the SVG file for an object in the settlement view is defined in [svg_image_mapping.properties](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-ui/src/main/resources/svg/svg_image_mapping.properties)
+The mapping for finding the SVG file for an object in the settlement view is defined in [svg_image_mapping.properties](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-ui/src/main/resources/svg/svg_image_mapping.properties). It
+is read by [SVGMapUtil](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-ui/src/main/java/org/mars_sim/msp/ui/swing/tool/settlement/SVGMapUtil.java)'s `loadSVGImageMappingPropertiesFile()` method.
 
 For example, for defining a graphic for the "lander hab", the file needs a line:
 
-`building.lander\ hab = lander_hab.svg`
+`building.lander_hab = lander_hab.svg`
 
-> Note: the whitespace within a building name must be preceded (or escaped) with a back slash character, i.e. "\\".
+# Note 1: the definition of a building is in buildings.xml. For a construction foundation/site/frame, it's in construction.xml.
 
 There are the following phase keywords for picking a svg graphic object :
 
