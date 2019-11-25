@@ -10,7 +10,7 @@ For example, for defining a graphic for the "lander hab", the file needs a line:
 
 `building.lander_hab = lander_hab.svg`
 
-# Note 1: the definition of a building is in buildings.xml. For a construction foundation/site/frame, it's in construction.xml.
+> Note 1: the definition of a building is in buildings.xml. For a construction foundation/site/frame, it's in construction.xml.
 
 There are the following phase keywords for picking a svg graphic object :
 
