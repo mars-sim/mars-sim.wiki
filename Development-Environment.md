@@ -1,11 +1,11 @@
 # Development Environment
-`Revised : 14 Sep 2019`
+`Revised : 27 Nov 2019`
 
-To be able to test, compile and write codes for mars-sim, one would have to set up the initial development environment by obtaining the following software and installing them on your machine at the minimum : 
+In order to test, compile and code for mars-sim, you will need to set up a development environment by obtaining the following software and installing them on your machine at the minimum : 
 
 ## (1). JDK Requirement
 
-Beginning r4925 (see [comments](https://github.com/mars-sim/mars-sim/issues/156#issuecomment-508957849)), our master branch has officially been switched to using Java 11.
+Beginning r4945 (see [comments](https://github.com/mars-sim/mars-sim/issues/156#issuecomment-508957849)), our master branch has officially been switched to using Java 11. We no longer support Java 8 or Java 9.
 
 ~~As of [r4268](https://github.com/mars-sim/mars-sim/commit/a46096bf0feab7f2bf8904df24520198bde47c18), our master branch has officially been switched to using jdk 9 or above (incompatible with jdk 8 from now on) as agreed upon in [issue 37](https://github.com/mars-sim/mars-sim/issues/37). Find your desired jdk package (Java 9 and above) and install it in your machine.~~
 
@@ -13,6 +13,7 @@ Beginning r4925 (see [comments](https://github.com/mars-sim/mars-sim/issues/156#
 
 * [Oracle's Official JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [Oracle's RI Binary (build 11+28) Java SE 11](http://jdk.java.net/java-se-ri/11)
+* [BellSoft's Liberica JDK](https://bell-sw.com/)
 * [AdoptOpenJDK](https://adoptopenjdk.net/index.html?variant=openjdk11)
 * [ojdkbuild's OpenJDK and OpenJFX](https://github.com/ojdkbuild/ojdkbuild)
 * [Zulu's OpenJDK](https://www.azul.com/downloads/zulu/zulu-windows/)
@@ -87,11 +88,13 @@ See the GuiGarage's [comments](http://www.guigarage.com/my-thoughts-about-java-b
 
 Also, see this [blog](https://darylmathison.com/2015/04/12/there-is-a-mojo-in-my-dojo-how-to-write-a-maven-plugin/) regarding Maven Plug-in.
 
-## (3). Repository History
+## (3). Repositories
 
 As of 3.1.0-p6, the official repository for mars-sim has been switched from SVN on Sourceforge to Git on GitHub.
 
-While the latest source codes are found in the Master Branch in GitHub, the location for downloading the compiled binary package of mars-sim remains in Sourceforge.
+As a result, the latest source code is hosted in the `Master Branch` in GitHub Project Site and one may download the latest prerelease build from the [Release Tab](https://github.com/mars-sim/mars-sim/releases).
+
+All the official release versions are at [Sourceforge](https://sourceforge.net/projects/mars-sim/files/latest/download).
 
 ## (4). IDE Tool
 
