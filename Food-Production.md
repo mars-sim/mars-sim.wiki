@@ -35,7 +35,7 @@ If you want to see the supply and demand of a particular food resource, open the
 
 ### Dessert
 
-As of build 5184, the following 8 types of food items are considered "desserts" :
+As of build 5184, the following 7 types of food items are considered "dessert" :
 
 | Dessert |
 |--|
