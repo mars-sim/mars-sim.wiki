@@ -1,28 +1,31 @@
-`Revised : 28 Nov 2019`
+## Food Production
+
+`Revised : 29 Nov 2019`
+
+### Food Resources
 
 Prior to v3.07, there was one and only one edible `Amount Resource` that conveniently called *food*. 
 
-### Edible resources
-
 Since then, we have added a variety of edible resources, including all crop produce (such as `soy bean`) and their derived products (such as `soymilk`, `soybean oil`, `tofu`, `soy flour`, etc.) as defined in [resources.xml](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/resources/conf/resources.xml).
 
-
-### What is a process 
-
-A [Food Production Process](https://github.com/mars-sim/mars-sim/tree/master/mars-sim-ui/src/main/resources/docs/help/food) takes some inputs of resources and gives some outputs of food resources.
-
-No doubt, it is very similar to a `Manufacturing Process` in the concept of operation.
-
-If a settlement has a surplus of a food resource, another settlement that has a demand for it but does NOT have enough will trade with this settlement. 
-
+As of build 5191, there are 82 edible food items in total.
 
 ### Resources that make other resources
 
-Some food resources can be utilized for creating other Amount Resource or Item Resource (or Part). For instance, `cane fiber` is a fiber processed from the crop `sugarcane`. We also have `fiber cloth` which is a cloth made from `soy fiber` and `cane fiber`.
+Some food resources can be utilized for creating other *Amount Resource* or *Item Resource* (a.k.a. *Part*). 
+
+For instance, `cane fiber` is a processed fiber that can be produced by the crop `sugarcane`. 
+
+Another example is `fiber cloth`, which is a Item Resource made from the combination of `soy fiber` and `cane fiber`.
+
+
+### Food Production process 
+
+A [Food Production Process](https://github.com/mars-sim/mars-sim/tree/master/mars-sim-ui/src/main/resources/docs/help/food) takes some inputs of resources and gives some outputs of food resources.
+
+No doubt, it is very similar to a `Manufacturing Process` in its concept of operation.
 
 We could definitely expand how others food resources could be utilized in manufacturing and construction as some might become the bases for plastics production, shredded plant material for strengthening bricks, bamboo or wood for construction, etc.
-
-We might include different types of fertilizer suitable for different food crops.
 
 
 ### Tool for inspecting food resources
@@ -47,6 +50,10 @@ As of build 5184, the following 7 types of food items are considered "dessert" :
 | granola bar | 
 | blueberry muffin |
 
+### Trading resources
+
+If settlement A has a surplus of a food resource and settlement B may have a high demand for it, settlement B will attempt to start a Trading Mission with settlement A. 
+
 ### Future : algae and animals
 
 In future, we may model the contribution of small animals such as fish, shrimp, insects (mealworms, etc) as food resources.
@@ -55,6 +62,7 @@ Also, we notice the idea of *algae farming* has been frequently quoted in many j
 
 One day, we may code how 'algae' grows and produces fuel or performs other chemical processes that benefit the colonists.
 
+We might even include different types of fertilizer suitable for boosting the growth of different crops so as to yield more food crops during the harvest.
 
 ## References :
 
