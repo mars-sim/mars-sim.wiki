@@ -1,4 +1,4 @@
-`Revised : 20 Sep 2019`
+`Revised : 28 Nov 2019`
 
 Prior to v3.07, there was one and only one edible `Amount Resource` that conveniently called *food*. 
 
@@ -33,6 +33,19 @@ If you want to start or end a food production process, open the `Food` tab of a 
 
 If you want to see the supply and demand of a particular food resource, open the `Goods` tab in Monitor Tool and it will show the Value Points (VP) of all resources.
 
+### Dessert
+
+As of build 5184, the following 8 types of food items are considered "desserts" :
+
+| Dessert |
+|--|
+| sesame milk |
+| soymilk|
+| sugarcane juice | 
+| cranberry juice | 
+| strawberry | 
+| granola bar | 
+| blueberry muffin |
 
 ### Future : algae and animals
 
