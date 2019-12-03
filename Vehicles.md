@@ -1,5 +1,7 @@
 ## Vehicles
-`Revised : 2 Oct 2019`
+`Revised : 3 Dec 2019`
+
+![Pressurized Cybertruck on Mars](https://scontent-lax3-1.xx.fbcdn.net/v/t1.0-9/s960x960/78279702_2862110767152622_7950290365351723008_o.jpg?_nc_cat=108&_nc_ohc=J-S4u3TPVPsAQmfesPhec7UXl_1gBEKBdvslAOg2uBdli4_-wb8hwYcxA&_nc_ht=scontent-lax3-1.xx&oh=374d732250acf59716b69cc7176c2024&oe=5E85E6CD)
 
 ### Vehicle Type
 
