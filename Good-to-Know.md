@@ -18,7 +18,7 @@ See the links below that we put together for Mars enthusiasts if you like the id
 * NASA's [Mars missions](https://mars.jpl.nasa.gov/) such as Mars Insight, Mars Odyssey, Mars Exploration Rovers, Mars Reconnaissance Orbiter, Mars Science Laboratory, and MAVEN.
 
 ### Simulated Environments : 
-* [Self-Deployable Habitat for Extreme Environments (SHEE)](http://spacearchitect.org/portfolios/shee-self-deployable-habitat-for-extreme-environments/). See [video](https://www.youtube.com/watch?v=VN0KCEDTJ0k)
+* [Self-Deployable Habitat for Extreme Environments (SHEE)](https://www.liquifer.com/shee-self-deployable-habitat-for-extreme-environments/). See [video](https://www.youtube.com/watch?v=VN0KCEDTJ0k)
 * [Mars Desert Research Station (MDRS)](http://mdrs.marssociety.org/)
 * [Flashline Mars Arctic Research Station (FMARS)](http://fmars.marssociety.org/)
 
