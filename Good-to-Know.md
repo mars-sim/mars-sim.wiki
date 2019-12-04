@@ -1,5 +1,5 @@
 ## Good to Know
-`Revised : 13 Oct 2019`
+`Revised : 3 Dec 2019`
 
 See the links below that we put together for Mars enthusiasts if you like the idea of human settling on Mars.
 
@@ -16,6 +16,11 @@ See the links below that we put together for Mars enthusiasts if you like the id
 ### Current Mars Missions :
 * ESA's [Mars Express](http://www.esa.int/Our_Activities/Space_Science/Mars_Express) 
 * NASA's [Mars missions](https://mars.jpl.nasa.gov/) such as Mars Insight, Mars Odyssey, Mars Exploration Rovers, Mars Reconnaissance Orbiter, Mars Science Laboratory, and MAVEN.
+
+### Simulated Environments : 
+* [Self-Deployable Habitat for Extreme Environments (SHEE)](http://spacearchitect.org/portfolios/shee-self-deployable-habitat-for-extreme-environments/). See [video](https://www.youtube.com/watch?v=VN0KCEDTJ0k)
+* [Mars Desert Research Station (MDRS)](http://mdrs.marssociety.org/)
+* [Flashline Mars Arctic Research Station (FMARS)](http://fmars.marssociety.org/)
 
 ### Terraforming :
 * [Terraforming Mars](https://en.wikipedia.org/wiki/Terraforming_of_Mars) in wikipedia
