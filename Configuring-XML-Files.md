@@ -1,10 +1,14 @@
 # Configuring XML Files
-`Revised : 10 Sep 2019`
+`Revised : 15 Dec 2019`
 
 Most of the Mars Simulation Project's configuration files are 
 primarily written in XML format. Some are in JSON. 
 
 This guide will get you started with editing the XML files.
+
+They are NOT a part of any saved sims at all. 
+
+At the beginning of a sim (whether it is starting a brand new sim, or loading from a new sim), the values/attributes/properties contained in these xml files will be *read* into the RAM
 
 Most attributes and properties are designed to 
 tolerate a range of values. However, they are not all 
