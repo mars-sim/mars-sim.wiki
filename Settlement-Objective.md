@@ -1,11 +1,11 @@
 ## Settlement Objective
-`Revised : 14 Aug 2019`
+`Revised : 18 Dec 2019`
 
 Each settlement should be able to declare some well-defined goal(s).
 
 These stated goals will affect how a settlement will develop and expand and may even affect some of the design of a settlement such as building placement patterns and construction priority.
 
-Since 3.1.0-p4, we have introduced choosing an overarching objective for each settlement.
+Since 3.1.0, we have introduced choosing an overarching objective for each settlement.
 
 There are 6 types of objectives available : 
 * Crop Farm
@@ -15,9 +15,15 @@ There are 6 types of objectives available :
 * Trade Town
 * Tourism
 
+We also define the level of effort for each objective. 1 being minimal effort, 5 being maximum effort.
+
 Changing a settlement objective will affect how `GoodsManager` calculates the VP of various resources, thereby affecting the priority of manufacturing, food production and crop farming in that settlement.
 
-In future, we are planning to add : 
+In future, we will explore the following : 
+
+* Operational objectives - allow players to adjust the level of effort on various categories of operations : EVA Ops, Vehicle Ops, Malfunction/Maintenance Ops, Greenhouse Ops, etc.
+
+* Economic objectives - measure the economic output of a settlement by the frequency and the amount of manufacturing and even trading transaction with other settlements.
 
 * Voting or Feedback - commander or chiefs may weight in deciding/approving the direction of where the settlement is going.
 
