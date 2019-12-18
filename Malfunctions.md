@@ -1,6 +1,6 @@
 # Malfunctions
 
-`Revised : 01 Aug 2019`
+`Revised : 18 Dec 2019`
 
 The perils of living on Mars are very real. 
 
@@ -54,6 +54,16 @@ For sure, there is an intrinsic relationship between Malfunction and [Reliabilit
 
 Suffice to say that a person's [Personality Trait](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/person/PersonalityTraitType.java), namely `Neuroticism`, also plays a role in contributing to the malfunction of Equipment or Part that he/she is utilizing.
 
+### MALFUNCTION EVENTS
+When a [malfunction](https://github.com/mars-sim/mars-sim/wiki/Malfunctions) occurs, we define and capture the following information :  
+- the actor/witness is identified
+- the place/location is identified
+- an equipment (rover, EVA Suit, etc) or a building involved is identified. 
+- the *scope* of the malfunction (namely, the [building function](https://github.com/mars-sim/mars-sim/wiki/Building-Function) or a system) being affected.
+- the required repair work time is calculated*.
+
+
+### CAUSES
 There are 3 probable causes of malfunctions that we model : 
 
 | Cause of Malfunctions |
@@ -68,4 +78,20 @@ The `Software Quality Control` type has to do with the failure of a bot (possess
 
 The `Human Factor` type of malfunctions involve the nervousness factor of a settler as explained above.
 
-See [ticket 194](https://github.com/mars-sim/mars-sim/issues/194) for in-depth discussion on what to improve in future.
+## REPAIR TYPES
+In mars-sim, we define 3 types of repair work that follows a malfunction: 
+
+| Types of repair work|
+| --- |
+| General Repair|
+| Emergency Repair |
+| EVA Repair |
+
+Some malfunctions require 3 types of repair while some having just 1 or 2 types.
+
+Currently, the core engine pick the best mechanic as **the chief repairer** for each type of repair. 
+However, anyone who has reasonably good *mechanical* skill can join in the repair effort to speed up the process.
+
+
+### DISCUSSIONS
+See https://github.com/mars-sim/mars-sim/issues/194) and https://github.com/mars-sim/mars-sim/issues/177 for in-depth discussions on what to improve in future.
