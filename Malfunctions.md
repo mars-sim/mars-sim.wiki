@@ -94,4 +94,4 @@ However, anyone who has reasonably good *mechanical* skill can join in the repai
 
 
 ### DISCUSSIONS
-See https://github.com/mars-sim/mars-sim/issues/194) and https://github.com/mars-sim/mars-sim/issues/177 for in-depth discussions on what to improve in future.
+See [194](https://github.com/mars-sim/mars-sim/issues/194) and [177](https://github.com/mars-sim/mars-sim/issues/177) for in-depth discussions on what to improve in future.
