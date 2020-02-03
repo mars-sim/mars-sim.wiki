@@ -1,8 +1,8 @@
 # Role
-`Revised : 19 Sep 2019`
+`Revised : 2 Feb 2020`
 
 ### Type of Role
-Each settler is assigned with a [`Role`](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/person/RoleType.java) to play in mars-sim. 
+Each settler is assigned with a [`Role`](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/person/RoleType.java) to play out in mars-sim. 
 
 | Type of Role |
 | --- |
@@ -26,7 +26,7 @@ Each settler is assigned with a [`Role`](https://github.com/mars-sim/mars-sim/bl
 
 As of r4847, there are 17 types of roles : 3 heads, 7 chiefs and 7 specialists.
 
-While the `Job` defines the kind of tasks a person will perform, the `Role` is a hierarchical position that entails special privileges as well extra duties and responsibilities.
+While the `Job` of a person narrow the type of tasks one may perform, the `Role` of a person is a hierarchical position inherited with duties and responsibilities as well as special privileges. 
 
 ### Roles in a Settlement
 In a settlement with 4 or more people, a `Commander` will be appointed as the head of missions and operations. 
@@ -37,7 +37,7 @@ If a settlement has 17 or more people, it will elect the `Division chiefs` -- th
 
 > Note that a division chief is the one best fitted within its specialist role.
 
-The rest of the members will fill up to be one of the 7 specialist.
+The rest of the members will fill up to be one of the 7 specializations.
 
 | 7 Division Chiefs |
 | --- |
@@ -77,7 +77,7 @@ In [r5047](ccf7c7e6fac1e9834f41ae1945d723d453a9e59e), we apply a improved algori
 We also add [findBestFit()](https://github.com/mars-sim/mars-sim/blob/ccf7c7e6fac1e9834f41ae1945d723d453a9e59e/mars-sim-core/src/main/java/org/mars_sim/msp/core/person/ai/role/RoleUtil.java#L117-L156) in `RoleUtil` to 
 to find the best person for a role as it iterates over everyone in a settlement.
 
-This way, it let each specialist role be filled at least once before filling another person at the same specialist role again.
+This way, it lets each specialist role be filled at least once before filling another person in the same specialization.
 
 ### Prior Training
 
