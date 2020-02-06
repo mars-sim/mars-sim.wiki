@@ -1,6 +1,6 @@
 # Other Ideas
 
-`Revised : 27 Jul 2018`
+`Revised : 6 Feb 2020`
 
 * Versioning - incorporate [Semantic Versioning Specification](https://semver.org/)
 * Settler Life Cycle - settler age tracking, life cycle (birth -> reproduction -> death).
@@ -23,3 +23,4 @@
 * In-map Information - Information on different sites.
 * Generating Person Names - Separating male/female first names and last names to randomly generate person names.
 * Dynamic Resupplies - Modify or add new resupplies from Earth for each settlement based on its achievement or relationship with Earth.
+* Construction Material - use the volcanic basalt for building support and fabric and fiber for common use.
