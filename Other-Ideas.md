@@ -24,3 +24,5 @@
 * Generating Person Names - Separating male/female first names and last names to randomly generate person names.
 * Dynamic Resupplies - Modify or add new resupplies from Earth for each settlement based on its achievement or relationship with Earth.
 * Construction Material - use the volcanic basalt for building support and fabric and fiber for common use.
+
+![volcanic basalt](https://ksr-ugc.imgix.net/assets/022/823/011/087203113a7184bd338708ba14c278be_original.jpg?ixlib=rb-2.1.0&w=680&fit=max&v=1539027939&auto=format&gif-q=50&q=92&s=2ab410398a071db3aa9fcaddd571250d)
