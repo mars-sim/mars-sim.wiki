@@ -1,5 +1,5 @@
 # Setting Up Eclipse IDE with Git
-`Revised : 14 Sep 2019`
+`Revised : 20 Jul 2020`
 
 This section explains how to configure and check out the Mars Simulation Project in the Eclipse IDE using Git.
 
@@ -67,7 +67,13 @@ Alternatively, you may install Git separately on your machine and follow the sim
 
 ## (D). Install Kotlin Plugin 
 
-[Kotlin Plugin for Eclipse](https://marketplace.eclipse.org/content/kotlin-plugin-eclipse) is available in Eclipse Marketplace. See step-by-step [instructions](https://kotlinlang.org/docs/tutorials/getting-started-eclipse.html) for installing it.
+1. The support for kotlin has been added in mars-sim as a future proof effort. For now the kotlin source codes have been commented until further notice.
+
+2. There are two options for adding kotlin in mars-sim : 
+a. Install [Kotlin Plugin for Eclipse](https://marketplace.eclipse.org/content/kotlin-plugin-eclipse) via Eclipse Marketplace 
+b. Follow the step-by-step [instructions](https://kotlinlang.org/docs/tutorials/getting-started-eclipse.html) using traditional method for manually installing the plugin.
+
+3. Future kotlin plugin may require changing the xml commands in mars-sim's multi-maven's main folder's pom.xml. Please refer to this [kotlin reference](https://kotlinlang.org/docs/reference/using-maven.html) page for further detail.
 
 ## (E). Setting up Java Build Path 
 
