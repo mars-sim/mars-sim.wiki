@@ -26,7 +26,7 @@ Changing a settlement objective will affect how `GoodsManager` calculates the VP
 
 ### Categories of Operation
 
-Also, there are 3 *Categories of Operations* that has a certain Level of Effort associated with it. 1 being minimal effort, 5 being maximum effort.
+Also, there are 3 *Categories of Operations* that has a certain Level of Effort associated with it.
 
 | Categories of Operations |
 | --- |
@@ -36,7 +36,7 @@ Also, there are 3 *Categories of Operations* that has a certain Level of Effort 
 
 At the beginning of a simulation, the level of effort of each operation is set to 1 by default.
 
-You can change it to between 0 to 5. Internally, the level of effort is converted to a modifier value.
+You can change it to between 0 to 5 (0 being minimal effort, 5 being maximum effort). Internally, the level of effort is converted to a modifier value.
 
 The higher the modifier value of an operation more resources the settlement will be devoted toward its effort.
 
@@ -52,11 +52,11 @@ We plan to explore the following concepts :
 
 * Bias - if the commander and the majority of folks in that settlement are researchers, they would be more inclined to have the settlement growing into a research park or district, etc.
 
-* A diversity of objectives - If a simulation has numerous settlements, they should have somewhat diverse objectives so that they may complement one another. A diversity of objectives would promote trading between settlements. These settlements will help out one another in some tangible ways (such as exchanging experts in certain fields to get passed a research or manufacturing hurdle) as each settlement becomes uniquely qualified in what it offers on Mars.
+* A Diversity of Objectives - If a simulation has numerous settlements, they should have somewhat diverse objectives so that they may complement one another. A diversity of objectives would promote trading between settlements. These settlements will help out one another in some tangible ways (such as exchanging experts in certain fields to get passed a research or manufacturing hurdle) as each settlement becomes uniquely qualified in what it offers on Mars.
 
 * Construction - tweak how starting a new "Construction Missions" be affected by the development objective. Any plans should be brought to a town hall meeting for discussions. Once these these plans are "approved", the settlers will work together to re-configure the settlement to fulfill its stated purpose.
 
 * Resupply - re-purpose the `Resupply Tool` to allow users to re-configure the settlement in such a way that more user design elements on how a settlement's development planning is captured. 
 
-* Look and Feel - how a settlement looks should be naturally evolved from its objective or the path taken in its strategic planning and development.
+* Settlement's Look and Feel - how a settlement looks should be naturally evolved from its objective or the path taken in its strategic planning and development.
 
