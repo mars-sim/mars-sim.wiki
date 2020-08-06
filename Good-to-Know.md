@@ -1,11 +1,12 @@
 ## Good to Know
-`Revised : 3 Dec 2019`
+`Revised : 5 Aug 2020`
 
 See the links below that we put together for Mars enthusiasts if you like the idea of human settling on Mars.
 
 ### Poster : 
-* ![Mars Base](https://cdn.shopify.com/s/files/1/3003/0152/products/Mars-Poster-Crop_2048x2048.jpg?v=1548092845)
-> Note: purchase your wallpaper copy [here](https://standard.tv/collections/in-a-nutshell/products/in-a-nutshell-mars-poster)
+* 2015 Mars base illustrations for National Geographic Kids Magazine from https://www.humanmars.net/ : 
+![1](https://1.bp.blogspot.com/--1QLxjK8OJo/ViIONZlpaTI/AAAAAAAABUk/nDIbCGhrLmQ/s2048/Mars%2Bbase%2Billustration%2B1%2Bfor%2BNational%2BGeographic%2BKids%2BMagazine.jpg)
+![1](https://4.bp.blogspot.com/-Nbxe-gPYdic/ViIORRZ5qCI/AAAAAAAABUs/KnOmLHURasc/s2048/Mars%2Bbase%2Billustration%2B2%2Bfor%2BNational%2BGeographic%2BKids%2BMagazine.jpg)
 
 ### Wiki :
 * [Mars](http://en.wikipedia.org/wiki/Mars) in Wikipedia
