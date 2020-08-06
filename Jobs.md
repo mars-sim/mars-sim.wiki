@@ -1,12 +1,15 @@
-# Jobs
-`Revised : 17 Sep 2019`
+## Jobs
+`Revised : 6 Aug 2020`
+
+### Intro
 
 A job is like a profession or a specialty. It determines the type of tasks that a settler would and would NOT perform. 
 
 While each settler is initially assigned a particular job at the beginning of a new simulation (With the exception of the settlers in the `Alpha Crew` roster), players can request changing one's job manually during the simulation.
 
+### Types
 
-There is a total of 17 types of Jobs as follows : 
+There is a total of 18 types of Jobs as follows : 
 
 | Type of Jobs |
 | --- |
@@ -24,11 +27,14 @@ There is a total of 17 types of Jobs as follows :
 | Physicist |
 | Pilot |
 | Politician* |
+| Psychologist |
 | Reporter |
 | Technician |
 | Trader|
 
 > Note : The `Politician` Job is for the Mayor/President of a large settlement only.
+
+### Job Demand
 
 The settlement automatically prioritizes what jobs and how many slots are needed based upon the following 2 criteria :  
 (1). The capability of a settler
@@ -53,6 +59,7 @@ Below is an example of the console display of the job demand, job deficit and po
 >            Physicist      0.1      0.1       0
 >                Pilot      1.1      0.6       0
 >           Politician      2.6      1.3       0
+>         Psychologist      1.3      0.9       0
 >             Reporter      0.7      0.4       0
 >           Technician      1.6      0.1       1
 >               Trader      1.4      0.7       0
@@ -61,6 +68,8 @@ Below is an example of the console display of the job demand, job deficit and po
 The *capability score* is based on the natural attributes as well as the skill subject and level of a person. 
 
 e.g. In case of the `Areologist` job, a person's capability score is the weighted sum of his `Areology` Skill level, `Academic Aptitude` and `Experience Aptitude` points.
+
+### Job Prospect
 
 Note that the `JobManager` class is responsible for computing the *Job Prospect* score on each settler. 
 
