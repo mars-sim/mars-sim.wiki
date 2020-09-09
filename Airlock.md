@@ -1,0 +1,48 @@
+## Airlock
+`Revised : 8 Sep 2020`
+
+### A. Introduction
+
+This page discuss how we model the initial stage and the end stage of an Extra Vehicular Activity (EVA) operation within an airlock.
+
+Operationally speaking, there is essentially two major parts that we have to tackle with, namely, the **ingress** and the **egress**.
+
+### B. EVA Egress
+
+Owning to the difference in the atmosphere between the inside of the settlement and the outside world on Mars, a person must be thoroughly prepared in order to step out onto Mars surface.
+
+When decided to carry out an EVA, the person must go through the following 12 well-defined steps inside an available airlock before he/she may walk on Mars : 
+
+| # | Phase | 
+| --- | ---| 
+| 1 | Request egress for an EVA| 
+| 2 | Lock the Outer Door | 
+| 3 | Pressurize the Chamber | 
+| 4 | Unlock the Inner Door | 
+| 5 | Enter the airlock | 
+| 6 | Lock the Inner Door | 
+| 7 | Walk to the Chamber | 
+| 8 | Select an EVA suit | 
+| 9 | Don the EVA suit | 
+| 10 | Depressurize the Chamber | 
+| 11 | Unlock the Outer Door | 
+| 12 | Leave the airlock | 
+
+### C. EVA Ingress
+
+Similarly, when done for an EVA, the person must go through the following 12 well-defined steps inside an available airlock in order to be released back into the settlement environment :  
+
+| # | Phase | 
+| --- | ---| 
+| 1 | Request Ingress from EVA | 
+| 2 | Lock the Inner Door | 
+| 3 | Depressurize the Chamber | 
+| 4 | Unlock the Outer Door | 
+| 5 | Enter the airlock | 
+| 6 | Lock the Outer Door | 
+| 7 | Walk to a Chamber | 
+| 8 | Pressurize the Chamber | 
+| 9 | Unlock the Inner Door | 
+| 10 | Doff the EVA suit | 
+| 11 | Put Away the suit and Clean up | 
+| 12 | Leave the Airlock | 
