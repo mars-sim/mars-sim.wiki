@@ -1,5 +1,5 @@
 ## Greenhouse Operation
-`Revised 07 Nov 2018`
+`Revised 21 Sep 2020`
 
 ### Crop Model
 
@@ -7,22 +7,25 @@ In mars-sim, [Farming](https://github.com/mars-sim/mars-sim/blob/master/mars-sim
 
 On the other hand, [CropType](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/structure/building/function/farming/CropType.java) is the class that model all the crucial steps running through the full growing cycle of a crop.
 
-In terms of modeling how a food crop grows, we develop an in-house Crop Model as follows : 
+In terms of modeling how a food crop grows, we develop an in-house Crop Model in terms of the following inputs, outputs and environmental conditions : 
 
-All food crop
-* a. require inputs (crop seed, nutrients, water, co2).
-* b. produce outputs (more crop seeds, o2, food, other materials).
-* c. need favorable environmental factors (temperature, amount of light, fertilizers and soil condition).
-* d. need work time from a settler or a bot (modified by stress, skill, etc.) 
-* e. need a specialized building to offer protection and control.
+All food crops : 
+* Inputs - Requirements in terms of crop tissue culture, crop seed, nutrients, water, co2, amount of light, etc..
+* Outputs - Products in terms of crop seeds, O2, food resources, item resources, etc..
+* Condition 1 - Favorable environmental factors such as temperature, fertilizers, soil condition, etc..
+* Condition 2 - Work Time from a settler or a bot, as modified by stress, skill, etc.. 
+* Condition 3 - Specialized building to offer protection and control.
 
 We also define the following 6 characteristics in [crops.xml](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/resources/conf/crops.xml) for each individual crop : 
-* (1) `growing-time` : # of sols
-* (2) `crop-category` : crop type
-* (3) `edible-biomass` : in tonnes per hectare or gram per square meter per day
-* (4) `edible-water-content` : in proportion of 1 (1 is 100%)
-* (5) `inedible-biomass` : in tonnes per hectare
-* (6) `daily-PAR` : in mole per square meter per day
+
+| Param Name | Description |
+| --- | --- |
+| growing-time | # of sols |
+| crop-category | crop type |
+| edible-biomass | in tonnes per hectare (or gram per square meter) per day |
+| edible-water-content | in proportion of 1 (1.0 means 100%) |
+| inedible-biomass | in tonnes per hectare |
+| daily-PAR | in mole per square meter per day |
 
 ### Growth Phases
 
