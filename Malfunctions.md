@@ -1,12 +1,13 @@
-# Malfunctions
+## Malfunctions
 
-`Revised : 18 Dec 2019`
+`Revised : 02 Oct 2020`
 
-The perils of living on Mars are very real. 
+According to [Murphy's Law](https://en.wikipedia.org/wiki/Murphy%27s_law), anything that can go wrong will go wrong.
 
-According to [Murphy's Law](https://en.wikipedia.org/wiki/Murphy%27s_law), an equipment and a part may fail due to wear and tear over time. 
+Similarly, an equipment and a part can fail due to either (1) its reliability rating or (2) its wear and tear condition.
 
-In mars-sim, we model a total of 39 types of malfunctions that may occur : 
+### Types of Malfunctions
+The perils of living on Mars are very real. In mars-sim, we model a total of 39 types of malfunctions that may occur : 
 
 | Malfunctions |
 | --- |
@@ -54,7 +55,7 @@ For sure, there is an intrinsic relationship between Malfunction and [Reliabilit
 
 Suffice to say that a person's [Personality Trait](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/person/PersonalityTraitType.java), namely `Neuroticism`, also plays a role in contributing to the malfunction of Equipment or Part that he/she is utilizing.
 
-### MALFUNCTION EVENTS
+### Malfunction Events
 When a [malfunction](https://github.com/mars-sim/mars-sim/wiki/Malfunctions) occurs, we define and capture the following information :  
 - the actor/witness is identified
 - the place/location is identified
@@ -63,7 +64,7 @@ When a [malfunction](https://github.com/mars-sim/mars-sim/wiki/Malfunctions) occ
 - the required repair work time is calculated*.
 
 
-### CAUSES
+### Probable Cause
 There are 3 probable causes of malfunctions that we model : 
 
 | Cause of Malfunctions |
@@ -78,7 +79,7 @@ The `Software Quality Control` type has to do with the failure of a bot (possess
 
 The `Human Factor` type of malfunctions involve the nervousness factor of a settler as explained above.
 
-## REPAIR TYPES
+### Repair Types
 In mars-sim, we define 3 types of repair work that follows a malfunction: 
 
 | Types of repair work|
@@ -93,5 +94,5 @@ Currently, the core engine pick the best mechanic as **the chief repairer** for 
 However, anyone who has reasonably good *mechanical* skill can join in the repair effort to speed up the process.
 
 
-### DISCUSSIONS
+### Discussions
 See [194](https://github.com/mars-sim/mars-sim/issues/194) and [177](https://github.com/mars-sim/mars-sim/issues/177) for in-depth discussions on what to improve in future.
