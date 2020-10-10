@@ -45,9 +45,13 @@ As of build 5184, the following 7 types of food items are considered "dessert" :
 
 ### Preparing Meals
 
-We define a total of 15 types of main dishes, 10 side dishes, and 4 soups that can be made. See [meals.xml]()
+We define a total of 15 types of main dishes, 10 side dishes, and 4 soups that can be made. See [meals.xml](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/resources/xml/meals.xml)
 
-For now, the kitchen may cook and serve any of them (main dish, side dish, or soups), depending on what ingredients are available from crop harvest in the settlement's greenhouse.
+Currently, the effect of the main dishes, the side dishes and soups are indistinguishable. 
+
+All meals serve to provide energy and reduce hunger by mass. They only differ from the ingredients that they comprise. 
+
+At crop harvest, each food crop will be turned into its food resource.
 
 
 
@@ -70,9 +74,11 @@ If no oil is being produced in a settlement, the quality score of meal in a kitc
 
 Note that the quality score of each batch of meals is being displayed in the Kitchen/Cafeteria tab in the settlement unit window / panel.
 
+
 ### Trading resources
 
 If settlement A has a surplus of a food resource and settlement B may have a high demand for it, settlement B will attempt to start a Trading Mission with settlement A. 
+
 
 ### Tool for Inspecting Food Resources
 
@@ -92,6 +98,7 @@ Also, we notice the idea of *algae farming* has been frequently quoted in many j
 One day, we may code how 'algae' grows and produces fuel or performs other chemical processes that benefit the colonists.
 
 We might even include different types of fertilizer suitable for boosting the growth of different crops so as to yield more food crops during the harvest.
+
 
 ## References :
 
