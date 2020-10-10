@@ -1,6 +1,6 @@
 ## Food Production
 
-`Revised : 29 Nov 2019`
+`Revised : 09 Oct 2020`
 
 ### Food Resources
 
@@ -28,15 +28,7 @@ No doubt, it is very similar to a `Manufacturing Process` in its concept of oper
 We could definitely expand how others food resources could be utilized in manufacturing and construction as some might become the bases for plastics production, shredded plant material for strengthening bricks, bamboo or wood for construction, etc.
 
 
-### Tool for inspecting food resources
-
-Currently, if you want to keep track of how much a food resource in available, open the `Food` tab in `Monitor Tool` and it will show the amount in kg for each settlement.
-
-If you want to start or end a food production process, open the `Food` tab of a settlement's window and choose that food production process.
-
-If you want to see the supply and demand of a particular food resource, open the `Goods` tab in Monitor Tool and it will show the Value Points (VP) of all resources.
-
-### Dessert
+### Preparing Dessert
 
 As of build 5184, the following 7 types of food items are considered "dessert" :
 
@@ -50,9 +42,46 @@ As of build 5184, the following 7 types of food items are considered "dessert" :
 | granola bar | 
 | blueberry muffin |
 
+
+### Preparing Meals
+
+We define a total of 15 types of main dishes, 10 side dishes, and 4 soups that can be made. See [meals.xml]()
+
+For now, the kitchen may cook and serve any of them (main dish, side dish, or soups), depending on what ingredients are available from crop harvest in the settlement's greenhouse.
+
+
+
+### Oil for Meals
+
+Currently, we have the following 6 types of oils being produced from primarily food crop in the greenhouse.
+
+| Oil Type | Origin |
+| -- | -- |
+| Sesame Oil | Oil pressed from sesame seeds |
+| Rice Bran Oil | Oil extracted from the germ and inner husk of rice |
+| Peanut Oil | Oil extracted from peanuts |
+| Garlic Oil | Oil pressed from garlic |
+| Soybean Oil | Oil derived from soybean |
+| Fish Oil | Oil derived from fish |
+
+Meals are made in kitchens by chefs. 
+
+If no oil is being produced in a settlement, the quality score of meal in a kitchen will be lower.
+
+Note that the quality score of each batch of meals is being displayed in the Kitchen/Cafeteria tab in the settlement unit window / panel.
+
 ### Trading resources
 
 If settlement A has a surplus of a food resource and settlement B may have a high demand for it, settlement B will attempt to start a Trading Mission with settlement A. 
+
+### Tool for Inspecting Food Resources
+
+Currently, if you want to keep track of how much a food resource in available, open the `Food` tab in `Monitor Tool` and it will show the amount in kg for each settlement.
+
+If you want to start or end a food production process, open the `Food` tab of a settlement's window and choose that food production process.
+
+If you want to see the supply and demand of a particular food resource, open the `Goods` tab in Monitor Tool and it will show the Value Points (VP) of all resources.
+
 
 ### Future : algae and animals
 
