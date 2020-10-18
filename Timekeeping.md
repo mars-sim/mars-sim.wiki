@@ -1,9 +1,11 @@
-# Mars Calendar
-`Revised : 2 Aug 2020`
+## Timekeeping 
+`Revised : 18 Oct 2020`
 
-## A. Timekeeping on Mars
+We have come a long way from having ambitions to send humans to Mars. 
 
-We have come a long way from having ambitions to send humans to Mars. In preparing for humanity to one day settling on Mars and begins a whole new way of life, it is conceivable that a brand new calendar be created to cope with the change of time and seasons for this unique planet. [Discussions](http://ops-alaska.com/time/) on how to keep track of time on Mars are numerous on the internet.
+In preparing for humanity to one day settling on Mars and begins a whole new way of life, it is conceivable that a brand new calendar be created to cope with the change of time and seasons for this unique planet. [Discussions](http://ops-alaska.com/time/) on how to keep track of time on Mars are numerous on the internet.
+
+### A. Year Zero
 
 One basic question is that what day and time on Earth a future colonist should declare as the **Year 0** on Mars.
 
@@ -13,7 +15,7 @@ The advantage of having this date as **Year 0** was that it coincided with the `
 
 This is a convenient designation since `Ls` does the perfect job of defining the seasons of Mars. From the point of view of the northern hemisphere, Ls is 0° at the vernal equinox (beginning of northern spring), 90° at summer solstice, 180° at autumnal equinox, and 270° at winter solstice. 
 
-## B. Calendar Design
+### B. Calendar Design
 
 The Martian calendar used in mars-sim is a variant form of the [Utopian Calendar](https://marscalendar.com/background) for the Mars Society. It was based on Tom Gangale/Frans Blok's Darian Calendar.
 
@@ -30,7 +32,7 @@ A leap orbit must satisfy the following 3 conditions at the same time :
 (3). divisible by 500.
 
 
-### 1. Martian Month 
+### C. Martian Month 
 
 An orbit has 24 months with either 27 or 28 Sols. 
 
@@ -70,7 +72,7 @@ If that year is leap orbit and the month number is 24, that month has 28 sols.
 The month names are based on Frans Blok's Rotterdam System.
 
 
-### 2. Martian Week 
+### D. Martian Week 
 
 There are seven sols in a Martian week with the following week names:
 
@@ -88,7 +90,7 @@ Every Martian month has 4 weeks. On months with 27 sols, the last week only has 
 
 This allows the first sol of every month and every orbit to be `Heliosol`.
 
-### 3. Martian Time - Millisols
+### E. Martian Time - Millisols
 
 The time of the day, i.e. a sol, is loosely based on Bruce Mackenzie's [Metric Time for Mars](http://ops-alaska.com/time/mckenzie/mckenzie.htm).
 
@@ -110,10 +112,13 @@ As you may have guessed, the Martian timestamp is in the format of `orbit-month-
 
 [MarsClock](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/time/MarsClock.java) is the class that encapsulates the job of tracking time on Mars.
 
-### 4. Martian Time Zone
+*msols* is simply the truncated or integer form of *millisols*. So, if the current millisol is 345.3, then the msol is 345.
+
+### F. Martian Time Zone
 
 How should we define Time Zones on Mars ? 
 
 In future, mars-sim may incorporate a time zone system similar to the [Ares Time Zone System](http://www.aresastro.com/2016/03/ares-time-zone-system/) as proposed by Ares Astronautics.
 
-This system creates 24 divisions of time zones, each having a wide of 15 degree longitudes, over the entire surface of Mars. 
+This system may create 24 divisions of time zones, each having a wide of 15 degree longitudes, over the entire surface of Mars.
+ 
