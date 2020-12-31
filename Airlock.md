@@ -1,5 +1,5 @@
 ## Airlock
-`Revised : 21 Sep 2020`
+`Revised : 30 Dec 2020`
 
 ### A. Introduction
 
@@ -7,7 +7,21 @@ This page discuss how we model the initial stage and the end stage of an Extra V
 
 Operationally speaking, there is essentially two major parts that we have to tackle with, namely, the **ingress** and the **egress**.
 
-### B. EVA Egress
+### B. Airlock Chambers
+
+There is a total of 4 chambers in an EVA Airlock building.
+
+Currently, each of these 4 chambers may be operating at a state different from any other chamber's state :
+
+There are 4 possible states here
+| # | State | 
+| --- | ---| 
+|1.| De-pressurized |
+|2.| De-pressurizing |
+|3.| Pressurizing |
+|4.| Pressurized |
+
+### C. EVA Egress
 
 Owning to the difference in the atmosphere between the inside of the settlement and the outside world on Mars, a person must be thoroughly prepared in order to step out onto Mars surface.
 
@@ -28,7 +42,7 @@ These steps were undertaken by a settler when performing the [ExitAirlock](https
 
 > Note that [r5356](https://github.com/mars-sim/mars-sim/commit/13244965a3237e798ccb78e8021ad677415172c0) replaced the old 5 task phases with the above new task phases. 
 
-### C. EVA Ingress
+### D. EVA Ingress
 
 Similarly, when done for an EVA, the person must go through the following well-defined phases inside an available airlock in order to be released back into the settlement environment :  
 
@@ -49,4 +63,8 @@ These steps were undertaken by a settler when performing the [EnterAirlock](http
 
 [r5375](https://github.com/mars-sim/mars-sim/commit/fd01d1b0dcad38fbda91c31c9b115bcb5ea43a5c) automated the locking / unlocking of inner / outer door and reduced the number of phases in both ingress and egress.
 
+
+Q : Operationally speaking, when should a chamber be re-pressurized ?
+
+A : It's not needed until someone who is at phase 5 "Pressurize the Chamber" of an EVA ingress. It will cause the chamber pressure to be equalized to the settlement's air pressure so that he/she may walk out of the airlock building onto the settlement interior. 
 
