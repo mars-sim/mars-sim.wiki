@@ -7,9 +7,10 @@ a simulation of future human settlement of Mars.
 ### A. Introduction
 
 1. [[FAQ (Frequently Asked Questions)|Frequently Asked Questions]]
-1. [[Simulation and Modeling|Simulation and Modeling]]
 1. [[Good to Know|Good to Know]]
+1. [[Remote Console Connection|Remote Console Connection]] - how to run in true headless mode
 1. [[Roadmap|Roadmap]]
+1. [[Simulation and Modeling|Simulation and Modeling]]
 
 ### B. Core Concepts
 1. [[Airlock|Airlock]] - how to model operationally the ingress from an EVA and egress for an EVA 
@@ -56,11 +57,9 @@ a simulation of future human settlement of Mars.
 1. [[Development Environment|Development Environment]]
 1. [[Inline Help|Inline Help]]
 1. [[Miscellaneous|Miscellaneous]]
-1. [[UML Diagrams|UML Diagrams]]
-1. [[Translation|Translation]]
 1. [[SVG Graphics|SVG Graphics]]
-1. [[Remote Console Connection|Remote Console Connection]]
-
+1. [[Translation|Translation]]
+1. [[UML Diagrams|UML Diagrams]]
 
 ### D. New Proposals (to be implemented in future)
 
