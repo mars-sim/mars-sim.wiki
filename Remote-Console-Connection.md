@@ -17,7 +17,7 @@ These steps assume that the client is running on a Windows machine with Putty in
 
 1. Run the mars-sim in headless mode. This will open a SSH service on port 18080 by default.
 
-`java -jar mars-sim-headless-3.2.1-jar-with-dependencies.jar -new -timeratio 1024 -remote 18080`
+`java -jar mars-sim-headless-3.1.2-jar-with-dependencies.jar -new -timeratio 1024 -remote 18080`
 
 2. The simulation will start and open a SSH service as shown in the log output.
 
