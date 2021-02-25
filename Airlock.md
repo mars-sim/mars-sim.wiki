@@ -1,5 +1,5 @@
 ## Airlock
-`Revised : 30 Dec 2020`
+`Revised : 24 Feb 2021`
 
 ### A. Introduction
 
@@ -10,6 +10,8 @@ Operationally speaking, there is essentially two major parts that we have to tac
 ### B. Airlock Chambers
 
 There is a total of 4 chambers in an EVA Airlock building.
+
+Each chamber can be utilized by a person. Up to a total of 4 persons can be using the airlock simultaneously.
 
 Currently, each of these 4 chambers may be operating at a state different from any other chamber's state :
 
@@ -62,6 +64,32 @@ These steps were undertaken by a settler when performing the [EnterAirlock](http
 > Note that [r5352](https://github.com/mars-sim/mars-sim/commit/2fb626c649b319865f1f8f757d4abb736126dd00) replaced the old 5 task phases with the above new task phases. 
 
 [r5375](https://github.com/mars-sim/mars-sim/commit/fd01d1b0dcad38fbda91c31c9b115bcb5ea43a5c) automated the locking / unlocking of inner / outer door and reduced the number of phases in both ingress and egress.
+
+### E. Zones 
+
+Whether it's ingress or egress, there's always a total of 5 zones that a person has to step through.
+
+| # | Zone | 
+| --- | ---| 
+| 0 | Outside Interior Door | 
+| 1 | Inside Interior Door | 
+| 2 | In a Chamber | 
+| 3 | Inside Exterior Door | 
+| 4 | Outside Exterior Door | 
+
+For egress, 
+A person first arrives at zone 0, awaiting the interior door to open. 
+At zone 1, a person waits to enter into one of the 4 chambers. 
+At zone 2, a person dons an EVA suit and fills up with resources.
+At zone 3, a person waits for the Exterior Door to open.
+At zone 4, a person is officially on the surface of Mars. 
+
+For Ingress, 
+A person first arrives at zone 4, awaiting the exterior door to open. 
+At zone 3, a person waits to enter into one of the 4 chambers. 
+At zone 2, a person doff an EVA suit and empty its resources.
+At zone 1, a person waits for the Interior Door to open.
+At zone 0, a person leaves the airlock portion of the building and is officially inside a settlement.
 
 
 Q : Operationally speaking, when should a chamber be re-pressurized ?
