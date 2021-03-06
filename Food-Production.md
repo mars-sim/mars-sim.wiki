@@ -1,22 +1,23 @@
 ## Food Production
 
-`Revised : 09 Oct 2020`
+`Revised : 07 Mar 2021`
 
 ### Food Resources
 
-Prior to v3.07, there was one and only one edible `Amount Resource` that conveniently called *food*. 
+Prior to v3.07, there was one and only one *edible* `Amount Resource` conveniently called `food`. 
 
-Since then, we have added a variety of edible resources, including all crop produce (such as `soy bean`) and their derived products (such as `soymilk`, `soybean oil`, `tofu`, `soy flour`, etc.) as defined in [resources.xml](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/resources/conf/resources.xml).
+Since then, we have added a variety of edible food resources. This includes all crop produce (such as `sesame`, `wheat`, `soybean`, `rice`) and their derived products (such as `rice flour`, `wheat flour`, `sesame oil`, `soymilk`, `soybean oil`, `tofu`, `soy flour`, etc.) as defined in [resources.xml](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/resources/conf/resources.xml).
 
-As of build 5191, there are 82 edible food items in total.
+As of build 5191, there are 82 edible food resources in total.
+
 
 ### Resources that make other resources
 
-Some food resources can be utilized for creating other *Amount Resource* or *Item Resource* (a.k.a. *Part*). 
+Some food resources can be utilized for creating other `Amount Resource` or `Item Resource` (a.k.a. `Part`). 
 
 For instance, `cane fiber` is a processed fiber that can be produced by the crop `sugarcane`. 
 
-Another example is `fiber cloth`, which is a Item Resource made from the combination of `soy fiber` and `cane fiber`.
+Another example is `fiber cloth`, which is an `Item Resource` made from the combination of `soy fiber` and `cane fiber`.
 
 
 ### Food Production process 
@@ -25,12 +26,12 @@ A [Food Production Process](https://github.com/mars-sim/mars-sim/tree/master/mar
 
 No doubt, it is very similar to a `Manufacturing Process` in its concept of operation.
 
-We could definitely expand how others food resources could be utilized in manufacturing and construction as some might become the bases for plastics production, shredded plant material for strengthening bricks, bamboo or wood for construction, etc.
+We could definitely expand how others food resources could be utilized in manufacturing and construction as some might become the bases for plastics production, shredded plant material for strengthening bricks, bamboo or wood for construction, etc..
 
 
 ### Preparing Dessert
 
-As of build 5184, the following 7 types of food items are considered "dessert" :
+As of build 5184, the following 7 types of food resources are considered "dessert" :
 
 | Dessert |
 |--|
@@ -43,9 +44,10 @@ As of build 5184, the following 7 types of food items are considered "dessert" :
 | blueberry muffin |
 
 
+
 ### Preparing Meals
 
-We define a total of 15 types of main dishes, 10 side dishes, and 4 soups that can be made. See [meals.xml](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/resources/xml/meals.xml)
+We define a total of 15 types of main dishes, 10 side dishes, and 4 soups that can be made. See [meals.xml](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/resources/xml/meals.xml).
 
 Currently, the effect of the main dishes, the side dishes and soups are indistinguishable. 
 
@@ -72,17 +74,17 @@ Meals are made in kitchens by chefs.
 
 If no oil is being produced in a settlement, the quality score of meal in a kitchen will be lower.
 
-Note that the quality score of each batch of meals is being displayed in the Kitchen/Cafeteria tab in the settlement unit window / panel.
+Note that the quality score for each batch of meals is being displayed in the Kitchen/Cafeteria tab in the Settlement Unit Window.
 
 
 ### Trading resources
 
-If settlement A has a surplus of a food resource and settlement B may have a high demand for it, settlement B will attempt to start a Trading Mission with settlement A. 
+If settlement A has a surplus of a food resource and settlement B has a high demand for it, settlement B will attempt to start a Trading Mission with settlement A to trade that food resource.
 
 
 ### Tool for Inspecting Food Resources
 
-Currently, if you want to keep track of how much a food resource in available, open the `Food` tab in `Monitor Tool` and it will show the amount in kg for each settlement.
+Currently, if you want to keep track of how much a food resource in available, open the `Food` tab in `Monitor Tool` and it will show the quantity or the amount in kg for each settlement.
 
 If you want to start or end a food production process, open the `Food` tab of a settlement's window and choose that food production process.
 
