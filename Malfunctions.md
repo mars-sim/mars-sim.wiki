@@ -56,13 +56,19 @@ For sure, there is an intrinsic relationship between Malfunction and [Reliabilit
 Suffice to say that a person's [Personality Trait](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/person/PersonalityTraitType.java), namely `Neuroticism`, also plays a role in contributing to the malfunction of Equipment or Part that he/she is utilizing.
 
 ### Malfunction Events
-When a [malfunction](https://github.com/mars-sim/mars-sim/wiki/Malfunctions) occurs, we define and capture the following information :  
+When a [malfunction](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/malfunction/Malfunction.java) occurs, we define and capture the following information :  
 - the actor/witness is identified
 - the place/location is identified
 - an equipment (rover, EVA Suit, etc) or a building involved is identified. 
-- the *scope* of the malfunction (namely, the [building function](https://github.com/mars-sim/mars-sim/wiki/Building-Function) or a system) being affected.
-- the required repair work time is calculated*.
+- Type of Malfunction captured as [MalfunctionMeta](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/malfunction/MalfunctionMeta.java)
 
+The MalfunctionMeta is defined in the malfunction.xml configuration file. It defines the characteristics of the Malfunction such as:
+- the type and duration of the required repair work
+- any parts need to perform the repair
+- severity
+- any effect on the LifeSupport
+- *scope* of the malfunction (namely, the [building function](https://github.com/mars-sim/mars-sim/wiki/Building-Function) or a system) being affected
+The last attribute allows the same type of Malfunction to occur in numerous locations/buildings.
 
 ### Probable Cause
 There are 3 probable causes of malfunctions that we model : 
