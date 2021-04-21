@@ -1,5 +1,5 @@
 # Development Environment
-`Revised : 27 Nov 2019`
+`Revised : 21 Apr 2021`
 
 In order to test, compile and code for mars-sim, you will need to set up a development environment by obtaining the following software and installing them on your machine at the minimum : 
 
@@ -11,16 +11,16 @@ Beginning r4945 (see [comments](https://github.com/mars-sim/mars-sim/issues/156#
 
 ### A. Install a Compiled Java 11 or OpenJDK 11 available at : 
 
-* [Oracle's Official JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
-* [Oracle's RI Binary (build 11+28) Java SE 11](http://jdk.java.net/java-se-ri/11)
-* [BellSoft's Liberica JDK](https://bell-sw.com/)
-* [AdoptOpenJDK](https://adoptopenjdk.net/index.html?variant=openjdk11)
-* [ojdkbuild's OpenJDK and OpenJFX](https://github.com/ojdkbuild/ojdkbuild)
-* [Zulu's OpenJDK](https://www.azul.com/downloads/zulu/zulu-windows/)
-* [dmlloyd's OpenJDK](https://github.com/dmlloyd/openjdk/releases)
-* [chriswhocodes](https://chriswhocodes.com/)
-* [SkyLandTW's OpenJFX builds](https://github.com/SkyLandTW/OpenJFX-binary-windows/releases)
-* [alexkasko's older builds](https://github.com/alexkasko/openjdk-unofficial-builds)
+* [Official OpenJDK 16/17](https://github.com/openjdk/jdk/releases)
+* [Oracle's Official Java SE 7/8/11/16](https://www.oracle.com/java/technologies/javase-downloads.html)
+* [Oracle's RI Binary Java SE 16](https://jdk.java.net/java-se-ri/16)
+* [BellSoft's Liberica OpenJDK 8/11/16](https://bell-sw.com/)
+* [AdoptOpenJDK OpenJDK 8/11/16](https://adoptopenjdk.net/index.html?variant=openjdk11)
+* [ojdkbuild's OpenJDK maintenance builds 8/11/15](https://github.com/ojdkbuild/ojdkbuild/releases)
+* [Zulu's OpenJDK 6/7/8/11/13/15/16/17](https://www.azul.com/downloads/zulu-community)
+* [SkyLandTW's OpenJFX 8](https://github.com/SkyLandTW/OpenJFX-binary-windows/releases)
+* [alexkasko's older builds OpenJDK 6/7](https://github.com/alexkasko/openjdk-unofficial-builds)
+* [Amazon Corretto OpenJDK 8/11/16](https://aws.amazon.com/corretto/)
 
 > Note 1 : Before Java 11, Oracle's Official JDK is bundled with JavaFX. Beginning Java 11, JavaFX is decoupled from JDK and is available separately. 
 
@@ -43,9 +43,9 @@ Beginning r4945 (see [comments](https://github.com/mars-sim/mars-sim/issues/156#
 
 ### C. Manage your Java environment
 
-If you have multiple versions of JDK/JRE installed, switch to Java 11 when developing mars-sim.
+If you have multiple versions of JDK/JRE installed, make sure you know which version you have designated to run on Eclipse IDE and make sure the path have set up properly to run from the same version by using "java -version" in the Command Prompt in Windows.
 
-If your platform is linux/MacOS, you may use [jenv](http://www.jenv.be/) to simplify switching between Java 8,9,10 and Java 11. 
+If your platform is Linux/MacOS, you may use [jenv](http://www.jenv.be/) to simplify switching between Java 8,9,10 and Java 11. 
 
 > Note that most Java apps are compiled under Java 8 and can only run on Java 8.
 
