@@ -55,9 +55,10 @@ These commands can be used with different Unit types once a connection has been 
 
 ## Person Commands
 These commands are available specifically when connected to a Person. The Common and Shared commands above are also available.
-|Command|Short format|Description| 
+
+|Command|Short format|Description|Argument| 
 |--|--|--|--|
-|airlock|/al|Time person has spent in an airlocak by Mission Sol|
+|airlock|/al|Time person has spent in an airlock by Mission Sol|
 |bed|/be|Designated bed for this Person|
 |eva|/e|Time person has spend doing EVA by Mission Sol|
 |friend|/fr|List of friends|
@@ -77,7 +78,7 @@ These commands are available specifically when connected to a Person. The Common
 Connection to a Robot does not have any explicit Robot focused commands; it just uses the Common and Shared commands from above.
 
 ## Settlement Commands
-These commands are available specifically when connected to a entSettlem. The Command and Shared commands above are also available.
+These commands are available specifically when connected to a Settlement. The Command and Shared commands above are also available.
 |Command|Short format|Description| 
 |--|--|--|
 |bed|/b|Bed counts in the whole Settlement|
@@ -91,12 +92,12 @@ These commands are available specifically when connected to a entSettlem. The Co
 |level|/lv|Show and change the levels of EVA suit product
 |meals|/me|List of cooked meals available|
 |mission now|/mn|Status of any active missions of the Settlement|
-|mission radius|/mr||
+|mission radius|/mr|Set and change the maximum radius distance for Missions|
 |objective|/o|Change the objective target & level of the Settlement|
-|people|/pe||
-|processes|/pr||
-|research|/re||
-|resource|/rs|
+|people|/pe|Status of all People associated with the Settlement|
+|processes|/pr|Status of all the resource processes in the Settlement|
+|research|/re|Details to the benefits of current research|
+|resource|/rs|Storage and consumption details of critical resources, i.e. oxygen, water & co2| 'oxygen', 'water' or 'co2' 
 |robots|/rb|List of Robots associated with the Settlement|
 |role|/rl|What citizens are acting which Roles|
 |science|/sc|Summary of all Scientific Studies executed at the Settlement|
@@ -115,3 +116,57 @@ These commands are available specifically when connected to a Vehicle. The Commo
 |status|/st|Shows the current status of the Vehicle including driver, speed, state & location|
  
 ## Examples
+Example of use
+```
+MarsNet >  ​date
+                Mission Sol : 16
+                  Mars Date : 00-Adir-16
+                  Mars Time : 433.512
+                 Earth Date : 2028-09-02
+                 Earth Time : 11:58:26 (UT)
+                     Uptime : 02h 58m 24s
+
+Last Pulse execution (msec) : 125
+     Last sleep time (msec) : 97
+                Pulse count : 18407
+
+MarsNet >  ​/c Ray Bradbury
+Connecting to Ray Bradbury .....
+Hi, My name is Ray Bradbury and I am a Doctor based in Schiaparelli Point where I am the Resource Specialist
+At the moment I am Teaching Assisting Researcher to Elias Andersen
+Status is Peak in performance, Relaxed, Nominal, Famished, and Want a Sip.
+Ray Bradbury >  ​task
+ Task stack
+ --------------------------------------------
+Teaching Assisting Researcher to Elias Andersen (Teaching)
+
+Ray Bradbury >  ​/c Schiaparelli Point
+Connecting to Schiaparelli Point .....
+Connected to Schiaparelli Point
+                  Objective : Crop Farm
+                   Location : (0.00° N, 0.00° W)
+                 Population : 20
+
+                  Area | Level
+------------------------------
+                Repair |     1
+           Maintenance |     1
+   EVA Suit Production |     1
+
+Schiaparelli Point >  ​meals
+ Lander Hab 1
+ --------------------------------------------
+No meals available
+ Lander Hab 2
+ --------------------------------------------
+No meals available
+ Lander Hab 3
+ --------------------------------------------
+No meals available
+ Lounge 1
+ --------------------------------------------
+No meals available
+
+Schiaparelli Point > 
+
+```

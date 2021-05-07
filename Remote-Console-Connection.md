@@ -6,7 +6,7 @@ The headless mode provides the ability for users to connect remote using any sta
 
 Examples are Putty (Windows), OpenSSH (Linux) or ConnectBot (Android); many others are available.
 
-This route requires a username & password and then provides a text Console input matching that of the UI Console. 
+This route requires a username & password and then provides a text Console input matching that of the UI Console. Details [[Mars Net Console]].
 
 The headless mode creates a default 'admin' user with a generated password.
 
