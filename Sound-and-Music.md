@@ -11,6 +11,8 @@ It's available for downloading at this [location](https://github.com/mars-sim/ma
 
 In order to use the background music during the simulation, just place Areologie.ogg and/or any ogg music files of your choice inside the folder `[$USER_MACHINE]/.mars-sim/music/`.
 
+Note that mars-sim currently requires the use of ogg format for background music. Make sure you convert your favorite sound tracks into .ogg in order to be picked up by the audio player in mars-sim.
+
 ### Development
 In v3.1.0, we have since added a background music loop. We now have a sound panel for volume control for both background music and sound effect.
 
