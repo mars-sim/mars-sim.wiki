@@ -153,7 +153,7 @@ Then in `Airlock`'s `timePassing()` below, one would check if an airlock operato
 
 Note that the `activate` must be true in order to proceed with checking if the operator exist and elect someone if no one is the operator.
 
-Let say the last EVA team has just left the airlock and so the airlock was depressurized. 
+Let say the last EVA team had just left the airlock and so the airlock was in the depressurized state. 
 
 In the end of the `requestEgress()` in `ExitAirlock`, the person who has been elected as the operator will need to do something as follow 
 
@@ -175,15 +175,15 @@ In the end of the `requestEgress()` in `ExitAirlock`, the person who has been el
 
 ```
 
-So the operator will call setPhase(PRESSURIZE_CHAMBER) to go to the next TaskPhase in the next cycle
+So the operator will call `setPhase(PRESSURIZE_CHAMBER)` to go to the next Task Phase in the next cycle.
 
-In `pressurizeChamber()` method in ExitAirlock, he will proceed with the pressurization.
+In `pressurizeChamber()` method in `ExitAirlock`, he will proceed with the pressurization.
 
-Note that other team members who are with him in the airlock will NOT need to go to PRESSURIZE_CHAMBER TaskPhase.
+Note that other team members who are with him in the airlock will NOT need to go to `PRESSURIZE_CHAMBER` TaskPhase.
 
-They will wait in the REQUEST_EGRESS TaskPhase. 
+They will wait in the `REQUEST_EGRESS` TaskPhase. 
 
-When the chamber has bee pressurized and ready, they will step into the ENTER_AIRLOCK TaskPhase directly.
+When the chamber has been pressurized and ready, they will step into the `ENTER_AIRLOCK` Task Phase directly.
 
 ```
 	if (airlock.isPressurized() && !airlock.isInnerDoorLocked()) {
@@ -198,4 +198,6 @@ When the chamber has bee pressurized and ready, they will step into the ENTER_AI
 		setPhase(ENTER_AIRLOCK);
 	}
 ```
+
+Feel free to add to the idea of modeling the airlock operation.
 
