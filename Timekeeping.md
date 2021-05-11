@@ -1,5 +1,5 @@
 ## Timekeeping 
-`Revised : 18 Oct 2020`
+`Revised : 10 May 2021`
 
 We have come a long way from having ambitions to send humans to Mars. 
 
@@ -16,6 +16,16 @@ The advantage of having this date as **Year 0** was that it coincided with the `
 This is a convenient designation since `Ls` does the perfect job of defining the seasons of Mars. From the point of view of the northern hemisphere, Ls is 0° at the vernal equinox (beginning of northern spring), 90° at summer solstice, 180° at autumnal equinox, and 270° at winter solstice. 
 
 ### B. Calendar Design
+
+| Earth | Mars |
+| --- | --- |
+| Year | Orbit |
+| Month | Month |
+| Week | Week |
+| Day | Sol |
+| Hour | Decasol  |
+| Minute | Centisol  |
+| Second | Millisol |
 
 The Martian calendar used in mars-sim is a variant form of the [Utopian Calendar](https://marscalendar.com/background) for the Mars Society. It was based on Tom Gangale/Frans Blok's Darian Calendar.
 
@@ -42,32 +52,32 @@ If the month number is divisible by 6, that month has 27 sols.
 
 If that year is leap orbit and the month number is 24, that month has 28 sols.
 
-| Month Name | # of Sols |
-| --- | --- |
-| Adir | 28 |
-| Bora | 28 |
-| Coan | 28 |
-| Deti | 28 |
-| Edal | 28 |
-| Flo | 27 |
-| Geor | 28 |
-| Heliba | 28 |
-| Idanon | 28 |
-| Jowani | 28 |
-| Kireal | 28 |
-| Larno	 | 27 |
-| Medior | 28 |
-| Neturima | 28 |
-| Ozulikan | 28 |
-| Pasurabi | 28 |
-| Rudiakel | 28 |
-| Safundo | 27 |
-| Tiunor | 28 |
-| Ulasja | 28 |
-| Vadeun | 28 |
-| Wakumi | 28 |
-| Xetual | 28 |
-| Zungo	 | 27 (or 28 if in leap orbit) |
+| # | Month Name | # of Sols |
+| --- | --- | --- |
+| 1 | Adir | 28 |
+| 2 | Bora | 28 |
+| 3 | Coan | 28 |
+| 4 | Deti | 28 |
+| 5 | Edal | 28 |
+| 6 | Flo | 27 |
+| 7 | Geor | 28 |
+| 8 | Heliba | 28 |
+| 9 | Idanon | 28 |
+| 10 | Jowani | 28 |
+| 11 | Kireal | 28 |
+| 12 | Larno  | 27 |
+| 13 | Medior | 28 |
+| 14 | Neturima | 28 |
+| 15 | Ozulikan | 28 |
+| 16 | Pasurabi | 28 |
+| 17 | Rudiakel | 28 |
+| 18 | Safundo | 27 |
+| 19 | Tiunor | 28 |
+| 20 | Ulasja | 28 |
+| 21 | Vadeun | 28 |
+| 22 | Wakumi | 28 |
+| 23 | Xetual | 28 |
+| 24 | Zungo  | 27 (or 28 if in leap orbit) |
 
 The month names are based on Frans Blok's Rotterdam System.
 
@@ -76,15 +86,15 @@ The month names are based on Frans Blok's Rotterdam System.
 
 There are seven sols in a Martian week with the following week names:
 
-| Week |
-| --- |
-| Heliosol |
-| Neriosol |
-| Libersol |
-| Terrasol |
-| Venusol |
-| Mercusol |
-| Jovisol |
+| # | Week |
+| --- | --- |
+| 1 | Heliosol |
+| 2 | Neriosol |
+| 3 | Libersol |
+| 4 | Terrasol |
+| 5 | Venusol |
+| 6 | Mercusol |
+| 7 | Jovisol |
 
 Every Martian month has 4 weeks. On months with 27 sols, the last week only has 6 sols and `Jovisol` is clipped. 
 
