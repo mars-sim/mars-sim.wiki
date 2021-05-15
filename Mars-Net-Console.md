@@ -1,6 +1,6 @@
 
 # MarsNet Console Overview
-`Revised : 07 May 2021`
+`Revised : 15 May 2021`
 
 ## Overview
 The Console mode provides a means to interact with the simulation. It provides a set of text based commands. Different simulation entities can be accessed via a connect command to drill down into specific details.
@@ -30,6 +30,7 @@ To the Console prompt the following commands can be entered that control the Sim
 |save|/sv|Save the simulation|
 |speed|/sp|Change the simulation speed|
 |stop|/st|Stop and terminate the simulation.|
+|trace diag|/td|Toggle the trace diagnostics. This feature dumps the Task Probability cache to an external file whenever it is recalculated. It is only available in Expert mode.|
 
 ## Common Commands
 To the Console prompt the following commands can be entered in all situations:
@@ -43,22 +44,23 @@ To the Console prompt the following commands can be entered in all situations:
 These commands can be used with different Unit types once a connection has been established with the `connect` command.
 |Command|Short format|Description|Types|Arguments| 
 |--|--|--|--|--|
+|activities|/ac|Displays the recorded Tasks during a sol. Optional argument of the mission sol to display|Person & Robot|mission sol number
 |airlocks|/ai|Displays the status of any Airlocks on the connected Unit|Vehicle & Settlement|
 |attributes|/at|Show the personality attributes|Person & Robot|         
 |bye|/#|Disconnects from a Unit|All||
-|create malfunction|/mc|Create a malfunction in the Unit. This will prompt for the malfunction details. It is only available in Expert mode|Robot, Settlement & Vehicle|,
+|create malfunction|/mc|Create a malfunction in the Unit. This will prompt for the malfunction details. It is only available in Expert mode|Robot, Settlement & Vehicle|
 |inventory|/i|Display the inventory of the Unit. This can be a long list so the partial name of any item can be specified as an argument|Person, Vehicle & Settlement|partial item name|
 |location|/l|Current unit location; this may be internal or Mars Surface|All|
 |malfunction|/ml|Displays the status of any active malfunctions of the Unit|Robot, Settlement & Vehicle|
 |mission|/m|Displays the status of the assigned Mission|Person, Robot & Vehicle|
 |skills|/sk|Display the various skills of the Unit|Person & Robot|
+|task|/ta|Description of current Task and sub tasks|Person & Robot|
 
 ## Person Commands
 These commands are available specifically when connected to a Person. The Common and Shared commands above are also available.
 
 |Command|Short format|Description|Argument| 
 |--|--|--|--|
-|airlock|/al|Time person has spent in an airlock by Mission Sol|
 |bed|/be|Designated bed for this Person|
 |eva|/e|Time person has spend doing EVA by Mission Sol|
 |friend|/fr|List of friends|
@@ -71,7 +73,6 @@ These commands are available specifically when connected to a Person. The Common
 |social|/so|Social standing of this Person in community|
 |status|/ss|High level description of this Person. This is also the introduction message when connecting|
 |study|/ss|Details of any Scientific Study this person is participating in|
-|task|/ta|Description of current Task and sub tasks|
 |training|/t|Training records of the Person|
       
 ## Robot Commands
