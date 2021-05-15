@@ -1,6 +1,6 @@
 # Simulation and Modeling
 
-`Revised : 31 Aug 2019`
+`Revised : 9 May 2021`
 
 ### Modeling Methodology
 
@@ -10,12 +10,14 @@ In terms of modeling technologies and applications, *Discrete Event Simulation* 
 
 On the other hand, *Agent-Based Modeling and Simulation (ABMS)* is a relatively newer paradigm that we attempt to implement in a limited sense. See [this](http://www.scholarpedia.org/article/Agent_based_modeling) for more info. 
 
-mars-sim is an educational effort in finding a mixed approach of DES and ABMS with heuristic techniques to address the level of simulation in establishing a prospective Martian settlement in near future that are feasible to be implemented in a typical PC desktop computer found in today's home. 
+mars-sim is an educational effort in finding a mixed approach of DES and ABMS with heuristic techniques to address the level of simulation in establishing a prospective Martian settlement in near future. 
 
-For now, our implementation of ABMS is somewhat limited and does NOT include a wide range of interactions between agents. 
+mars-sim showcases features of operation modeling for a small size colony that are feasible to be implemented in a typical PC desktop computer. 
+
+Since we are still exploring our approach to ABMS, we welcome your contribution in identifying modeling a wide range of interactions between agents. 
 
 
-### Object-Oriented
+### Object-Oriented Java
 
 Under the object-oriented approach, each settler is an object that has internal states. 
 
@@ -34,9 +36,7 @@ So, `10 ticks/s` means that there are 10 updates in each second. On each frame, 
 
 While these scores are affected by a person's internal state, the environmental factors, and the needs of the settlement collective, they represent the relative likelihood that this person will perform a particular task or mission. 
 
-With some exceptions, the task or the mission with the highest score would mean having the highest probability of being chosen by via a **pseudo-random number generator (PRNG)** implemented in Java.
-
-For example, we divide the task of tending the greenhouse into 4 distinct phases: tending the crop, inspecting the crop, cleaning, and checking on the equipment. 
+With some exceptions, the task or the mission with the highest score would mean having the highest probability of being chosen by via the [MersenneTwister](https://en.wikipedia.org/wiki/Mersenne_Twister) algorithm **pseudo-random number generator (PRNG)** implemented in Java.
 
 
 ### Relationship Dynamic

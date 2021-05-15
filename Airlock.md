@@ -1,5 +1,5 @@
 ## Airlock
-`Revised : 24 Feb 2021`
+`Revised : 11 May 2021`
 
 ### A. Introduction
 
@@ -42,7 +42,7 @@ When decided to carry out an EVA, the person must go through the following well-
 
 These steps were undertaken by a settler when performing the [ExitAirlock](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/person/ai/task/ExitAirlock.java) sub task. 
 
-> Note that [r5356](https://github.com/mars-sim/mars-sim/commit/13244965a3237e798ccb78e8021ad677415172c0) replaced the old 5 task phases with the above new task phases. 
+> Note that [r5356](https://github.com/mars-sim/mars-sim/commit/13244965a3237e798ccb78e8021ad677415172c0) replaced the old 5 task phases with the above 8 new task phases. 
 
 ### D. EVA Ingress
 
@@ -61,38 +61,143 @@ Similarly, when done for an EVA, the person must go through the following well-d
 
 These steps were undertaken by a settler when performing the [EnterAirlock](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/person/ai/task/EnterAirlock.java) sub task. 
 
-> Note that [r5352](https://github.com/mars-sim/mars-sim/commit/2fb626c649b319865f1f8f757d4abb736126dd00) replaced the old 5 task phases with the above new task phases. 
+> Note that [r5352](https://github.com/mars-sim/mars-sim/commit/2fb626c649b319865f1f8f757d4abb736126dd00) replaced the old 5 task phases with the above 8 new task phases. 
 
-[r5375](https://github.com/mars-sim/mars-sim/commit/fd01d1b0dcad38fbda91c31c9b115bcb5ea43a5c) automated the locking / unlocking of inner / outer door and reduced the number of phases in both ingress and egress.
+[r5375](https://github.com/mars-sim/mars-sim/commit/fd01d1b0dcad38fbda91c31c9b115bcb5ea43a5c) automated the locking / unlocking of inner / outer door and reduced the number of task phases in both ingress and egress.
 
 ### E. Zones 
 
-Whether it's ingress or egress, there's always a total of 5 zones that a person has to step through.
+Whether it's ingress or egress, there's a total of 5 zones that a person has to step through.
 
 | # | Zone | 
 | --- | ---| 
-| 0 | Outside Interior Door | 
-| 1 | Inside Interior Door | 
+| 0 | Outside Interior/Inner Door | 
+| 1 | Inside Interior/Inner Door | 
 | 2 | In a Chamber | 
-| 3 | Inside Exterior Door | 
-| 4 | Outside Exterior Door | 
+| 3 | Inside Exterior/Outer Door | 
+| 4 | Outside Exterior/Outer Door | 
 
 For egress, 
-A person first arrives at zone 0, awaiting the interior door to open. 
+A person first arrives 
+At zone 0, awaiting the interior door to open. 
 At zone 1, a person waits to enter into one of the 4 chambers. 
 At zone 2, a person dons an EVA suit and fills up with resources.
 At zone 3, a person waits for the Exterior Door to open.
 At zone 4, a person is officially on the surface of Mars. 
 
 For Ingress, 
-A person first arrives at zone 4, awaiting the exterior door to open. 
+A person first arrives 
+At zone 4, awaiting the exterior door to open. 
 At zone 3, a person waits to enter into one of the 4 chambers. 
 At zone 2, a person doff an EVA suit and empty its resources.
 At zone 1, a person waits for the Interior Door to open.
 At zone 0, a person leaves the airlock portion of the building and is officially inside a settlement.
 
+### F. Q & A
 
-Q : Operationally speaking, when should a chamber be re-pressurized ?
+Q : Operationally speaking, when should a chamber be re-pressurized during an EVA ingress ?
 
-A : It's not needed until someone who is at phase 5 "Pressurize the Chamber" of an EVA ingress. It will cause the chamber pressure to be equalized to the settlement's air pressure so that he/she may walk out of the airlock building onto the settlement interior. 
+A : It's not needed until someone who is at Task Phase 5 "Pressurize the Chamber" of an EVA ingress. 
+
+It will cause the chamber pressure to be equalized to that of the settlement so that he/she may walk out of the airlock building onto the settlement interior. 
+
+### G. Airlock Operator
+
+Since we have 4 possible airlock states, we need to designate a person in charge of the airlock state change.
+
+This person is called the *airlock operator*. There can only be one person inside and outside of airlock to be assigned with this responsibility. 
+
+Intuitively, as a team lead, what he wants to do (namely, EVA egress or ingress) would directly affect the airlock's state.
+
+Say, he's doing EVA egress, the airlock will have to be pressurized before he and his team can walk in.
+
+Later on, after he has donned on the EVA suit, the airlock will need to be depressurized in such a way that he and his team can step out onto the surface of Mars.
+
+Right now, as of build 5678, we use the following code snippet to signify that someone is interesting in *activating* the airlock, as seen in the `requestEgress()` in `ExitAirlock`
+
+```
+			if (!airlock.isActivated()) {
+				// Only the airlock operator may activate the airlock
+				airlock.setActivated(true);
+			}
+```
+
+Then in `Airlock`'s `timePassing()` below, one would check if an airlock operator has been elected : 
+```
+	/**
+	 * Time passing for airlock. Check for unusual situations and deal with them.
+	 * Called from the unit owning the airlock.
+	 * 
+	 * @param time amount of time (in millisols)
+	 */
+	public void timePassing(double time) {
+		
+		if (activated) {
+			
+			if (!occupantIDs.isEmpty() || !awaitingInnerDoor.isEmpty() || !awaitingOuterDoor.isEmpty()) {
+				// Create a new set of candidates
+				checkOperatorPool();
+				
+				if (!operatorPool.contains(operatorID) || operatorID.equals(Integer.valueOf(-1))) {					
+					// If no operator has been elected
+					electAnOperator();
+				}
+				else if (!occupantIDs.isEmpty() && !occupantIDs.contains(operatorID)) {
+					// Need to give the preference to those inside the chamber
+					electAnOperator();
+				}
+			}
+		}
+	}
+```
+
+Note that the `activate` must be true in order to proceed with checking if the operator exist and elect someone if no one is the operator.
+
+Let say the last EVA team had just left the airlock and so the airlock was in the depressurized state. 
+
+In the end of the `requestEgress()` in `ExitAirlock`, the person who has been elected as the operator will need to do something as follow 
+
+```
+		if (!airlock.isActivated()) {
+			// Only the airlock operator may activate the airlock
+			airlock.setActivated(true);
+		}
+				
+		if (airlock.isOperator(id)) {
+					
+			logger.log(person, Level.FINE, 4_000, "Ready to pressurize the chamber.");
+					
+			if (!airlock.isPressurized() || !airlock.isPressurizing()) {
+				// Get ready for pressurization
+				setPhase(PRESSURIZE_CHAMBER);
+			}
+		}
+
+```
+
+So the operator will call `setPhase(PRESSURIZE_CHAMBER)` to go to the next Task Phase in the next cycle.
+
+In `pressurizeChamber()` method in `ExitAirlock`, he will proceed with the pressurization.
+
+Note that other team members who are with him in the airlock will NOT need to go to `PRESSURIZE_CHAMBER` TaskPhase.
+
+They will wait in the `REQUEST_EGRESS` TaskPhase. 
+
+When the chamber has been pressurized and ready, they will step into the `ENTER_AIRLOCK` Task Phase directly.
+
+```
+	if (airlock.isPressurized() && !airlock.isInnerDoorLocked()) {
+		// If airlock has already been ressurized,
+		// then it's ready for entry
+				
+		logger.log(person, Level.INFO, 4_000,
+		"Chamber already pressurized for entry in " 
+		+ airlock.getEntity().toString() + ".");
+
+		// Skip PRESSURIZE_CHAMBER phase and go to the ENTER_AIRLOCK phase
+		setPhase(ENTER_AIRLOCK);
+	}
+```
+
+Feel free to add to the idea of modeling the airlock operation.
 
