@@ -1,6 +1,6 @@
 ## Malfunctions
 
-`Revised : 02 Oct 2020`
+`Revised : 15 May 2021`
 
 According to [Murphy's Law](https://en.wikipedia.org/wiki/Murphy%27s_law), anything that can go wrong will go wrong.
 
@@ -66,7 +66,7 @@ The MalfunctionMeta is defined in the malfunction.xml configuration file. It def
 - the type and duration of the required repair work
 - any parts need to perform the repair
 - severity
-- any effect on the LifeSupport
+- any effect on the life support
 - *scope* of the malfunction (namely, the [building function](https://github.com/mars-sim/mars-sim/wiki/Building-Function) or a system) being affected
 The last attribute allows the same type of Malfunction to occur in numerous locations/buildings.
 
@@ -101,4 +101,4 @@ However, anyone who has reasonably good *mechanical* skill can join in the repai
 
 
 ### Discussions
-See [194](https://github.com/mars-sim/mars-sim/issues/194) and [177](https://github.com/mars-sim/mars-sim/issues/177) for in-depth discussions on what to improve in future.
+See [#321](https://github.com/mars-sim/mars-sim/issues/321), [#194](https://github.com/mars-sim/mars-sim/issues/194) and [#177](https://github.com/mars-sim/mars-sim/issues/177) for in-depth discussions on what to improve in future.
