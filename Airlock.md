@@ -1,5 +1,5 @@
 ## Airlock
-`Revised : 11 May 2021`
+`Revised : 23 May 2021`
 
 ### A. Introduction
 
@@ -69,13 +69,13 @@ These steps were undertaken by a settler when performing the [EnterAirlock](http
 
 Whether it's ingress or egress, there's a total of 5 zones that a person has to step through.
 
-| # | Zone | 
-| --- | ---| 
-| 0 | Outside Interior/Inner Door | 
-| 1 | Inside Interior/Inner Door | 
-| 2 | In a Chamber | 
-| 3 | Inside Exterior/Outer Door | 
-| 4 | Outside Exterior/Outer Door | 
+| # | Zone | Purpose |
+| --- | --- | --- |
+| 0 | Outside Interior Door | Inside the settlement or vehicle |
+| 1 | Inside Interior Door | the area waiting for the Interior Door to open |
+| 2 | In a Chamber | where the occupant dons or doff the EVA suit |
+| 3 | Inside Exterior Door |  the area waiting for the Exterior Door to open  |
+| 4 | Outside Exterior Door | Outside the settlement or vehicle | 
 
 For egress, 
 A person first arrives 
