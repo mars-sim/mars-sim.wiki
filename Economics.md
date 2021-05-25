@@ -1,5 +1,5 @@
 # Economics
-`Revised : 29 Oct 2019`
+`Revised : 25 May 2021`
 
 Martian settlements are blessed with productive resources--labor and managerial talent, tools and machinery, land and mineral deposits--which are used to produce goods and services. 
 
@@ -9,17 +9,19 @@ First, the exchange of goods and services in mars-sim is based on the `Value Poi
 
 To know what VP does, let's first take a look at what a `Good` is in mars-sim. 
 
-### Goods
+### A. Goods
 As of build 5124, there is a total of 379 goods and are classified into 5 categories as follows : 
 
 | Categories of Goods | Quantity |
 | --- | --- |
-| Amount Resource | 218 |
-| Item Resource (Part) | 149 |
-| Equipment | 3 |
+| Amount Resource | 232 |
+| Item Resource (Part) | 143 |
+| Equipment | 1 |
 | Container | 5 |
 | Vehicle | 4 |
-| **TOTAL** | 379 |
+| **TOTAL** | 385 |
+
+Among them, there is a total of 121 food resources (edible resources).
 
 A `Good` is an item that is available for trading between settlements and each `Good` has a VP associated with it and VP changes over time, depending on the supply and demand of this `Good`.
 
@@ -27,20 +29,26 @@ VP is an index for measuring what the inhabitants of a settlement wants and valu
 
 It's an important part of the AI to help determine what they manufacture, construct, salvage, trade, what missions and tasks they will perform. 
 
-### Supply and Demand
-VP helps determine a settlement inhabitant's priorities, representing the value of something collectively to a settlement's inhabitants.  VP is represented mathematically by `(demand / supply)` within a certain period of time.  
+### B. Supply and Demand
+VP helps determine a settlement inhabitant's priorities, representing the value of something collectively to a settlement's inhabitants.  
 
-Demand for food, for example, might be the estimated amount (kg) of food needed by the settlement population for one Sol.  
+Mathematically speaking, 
+
+`VP = Demand * modifier / Math.log(supply) `
+
+over a certain period of time.  
+
+Demand for food, for example, might be the estimated amount (kg) of food needed by the settlement population for one Sol. 
+
 The supply is how much (kg) food they have currently.  
 
-The good value of food helps determine how much pressure there is on inhabitants to focus on growing food and how
-much value they put on food when they trade with other settlements.
+The good value of food helps determine how much pressure there is on inhabitants to focus on growing food and how much value they put on food when they trade with other settlements.
 
 If food has a lot of value, there might be more demand to construct new greenhouses to produce food, and therefore more value on the construction materials to build those greenhouses.
 
 Several times each sol, the [GoodsManager](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/structure/goods/GoodsManager.java) in each settlement calculates and updates the VP of each good.
 
-### Trading
+### C. Trading
 Since there is no standard currency established yet on Mars, what if a settlement has a high demand over an item that another settlement has high supply on that item ? Here is where the idea of trading comes in. 
 
 The [CreditManager](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/structure/goods/CreditManager.java) keeps track of how traders negotiate trades with neighboring settlements and the surplus/deficit based on the VPs of the resources in exchange computed in each trading session.
@@ -51,3 +59,18 @@ Because a trade who barters negotiation rarely produces a perfect buy/sell trade
 offers a *IOU* credit/surplus while the other is indebted to a trade. 
 
 The Credit tab shows the overall credit balance between two settlements. Positive points means credits. Negative points means debts. 
+
+### D. Price 
+
+Beginning r5092, we implemented a rudimentary form of *price* for each good in mars-sim. 
+
+Our approach to derive the price of a good consists of
+1. Value point (VP) of a good
+2. The Input Base cost (IBC) of a good
+3. The Output Base cost (OBC) of a good
+
+The GoodsManager computes the price mathematically as the 
+
+`VP * IBC / (quantity or amount) * OBC / (quantity or amount) `
+
+We will further develop the concept of the price of a good and how it may be utilized for a settlement.
