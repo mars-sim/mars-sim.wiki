@@ -34,7 +34,7 @@ VP helps determine a settlement inhabitant's priorities, representing the value 
 
 Mathematically speaking, 
 
-`VP = Demand * modifier / Math.log(supply) `
+`VP = Demand * modifier / Math.log(1 + supply) `
 
 over a certain period of time.  
 
@@ -65,12 +65,15 @@ The Credit tab shows the overall credit balance between two settlements. Positiv
 Beginning r5092, we implemented a rudimentary form of *price* for each good in mars-sim. 
 
 Our approach to derive the price of a good consists of
-1. Value point (VP) of a good
-2. The Input Base cost (IBC) of a good
-3. The Output Base cost (OBC) of a good
+
+| # | Price of a Good |
+| --- | --- | 
+| 1 | Value Point (VP) of a Good|
+| 2 | The Input Base Cost (IBC) of a Good |
+| 3 | The Output Base Cost (OBC) of a Good |
 
 The GoodsManager computes the price mathematically as the 
 
-`VP * IBC / (quantity or amount) * OBC / (quantity or amount) `
+`P = VP * (IBC + OBC )/ (fractional quantity or amount) `
 
 We will further develop the concept of the price of a good and how it may be utilized for a settlement.
