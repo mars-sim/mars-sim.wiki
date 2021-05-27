@@ -74,6 +74,6 @@ Our approach to derive the price of a good consists of
 
 The GoodsManager computes the price mathematically as the 
 
-`P = VP * (IBC + OBC )/ (fractional quantity or amount) `
+`P = modifier * (IBC + OBC )/ (fractional quantity or amount) `
 
 We will further develop the concept of the price of a good and how it may be utilized for a settlement.
