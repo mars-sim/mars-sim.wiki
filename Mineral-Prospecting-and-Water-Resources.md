@@ -114,8 +114,9 @@ In summary,
 
 | Type of Mission | Resources | 
 | --- | --- |
-| Regolith Prospecting | 3 types of regoliths, 6 types of ore deposits | 
-| Exploration / Mining | 10 types of mineral concentrations |
+| Regolith Prospecting | 3 special types of Regoliths (6 ores) | 
+| Exploration | Rock Samples |
+| Mining | 10 types of Mineral Concentrations |
 | Ice Prospecting | Ice |
 
 Feel free to comment and provide feedback on threads [1](https://github.com/mars-sim/mars-sim/issues/154) [2](https://github.com/mars-sim/mars-sim/issues/234) for on-going discussions on how various minerals and water may be extracted on Mars.
