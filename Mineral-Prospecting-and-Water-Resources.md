@@ -106,4 +106,4 @@ However, the poly-hydrated sulfate minerals or phyllo-silicate are also consider
 
 > Note: see this recent [commit](https://github.com/mars-sim/mars-sim/commit/489f7e4c5343a8ec0aeaf501bb254ba063c6eb90#comments) regarding the improved mineral modeling.
 
-Do provide feedback on this [thread](https://github.com/mars-sim/mars-sim/issues/154) for on-going discussions on how water may be extracted on Mars.
+Feel free to comment and provide feedback on threads [1](https://github.com/mars-sim/mars-sim/issues/154) [2](https://github.com/mars-sim/mars-sim/issues/234) for on-going discussions on how various minerals and water may be extracted on Mars.
