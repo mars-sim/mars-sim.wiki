@@ -52,7 +52,7 @@ Then it will create a list of coordinates where certain mineral groups or [miner
 
 ## B. Water from Ores 
 
-### Q2 : Is it possible to extract water from certain ore deposits ? 
+### Q2 : How do you extract water from certain ore deposits ? 
 
 Yes, for now, we have modeled the following 6 water-bound regolith-derived ores :
 
@@ -65,7 +65,7 @@ Yes, for now, we have modeled the following 6 water-bound regolith-derived ores 
 | Gypsum |
 | Smectite |
 
-In conjunction with the 3 reference cases from a 2015 **NASA's Mars Water ISRU Study**, we have adjusted how certain mineral contents may be extracted from Martian regolith.
+In conjunction with the 3 reference cases from a 2015 **NASA's Mars Water ISRU Study**, we have adjusted how ores may be extracted from Martian regolith.
 
 | NASA Reference Case | mars-sim name | Deposit Type |
 | --- | --- | --- |
@@ -105,5 +105,17 @@ No doubt, digging up granular ice would be the best way of acquiring water.
 However, the poly-hydrated sulfate minerals or phyllo-silicate are also considered water resources and the prime candidate minerals for the extraction of water. 
 
 > Note: see this recent [commit](https://github.com/mars-sim/mars-sim/commit/489f7e4c5343a8ec0aeaf501bb254ba063c6eb90#comments) regarding the improved mineral modeling.
+
+### Q3 : how do you collect these 3 special types of regoliths ? 
+
+The player may create an `Regolith Prospecting` Mission to collect these 3 types of regoliths that have various ore contents in them.
+
+In summary,
+
+| Type of Mission | Resources | 
+| --- | --- |
+| Regolith Prospecting | 3 types of regoliths, 6 types of ore deposits | 
+| Exploration / Mining | 10 types of mineral concentrations |
+| Ice Prospecting | Ice |
 
 Feel free to comment and provide feedback on threads [1](https://github.com/mars-sim/mars-sim/issues/154) [2](https://github.com/mars-sim/mars-sim/issues/234) for on-going discussions on how various minerals and water may be extracted on Mars.
