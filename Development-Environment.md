@@ -121,21 +121,24 @@ If you are running Windows 10, add Eclipse IDE's root folder to the exclusion li
 ### C. [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 As of [r4055](https://github.com/mars-sim/mars-sim/commit/2f194b9f24ef4e9f7d5a2ecdbaf06cb686d005b6), IntelliJ 2021.1.2 has been verified to work well.
 
-1. Install groovy separately from IntelliJ (already downloaded as a maven dependency). 
+1. Download and install groovy SDK in your machine (IntelliJ's Groovy Plug-in may or may not work). 
 
-> Note : Go to this [site](https://groovy.apache.org/download.html) to download Apache Groovy. Version 3.0.8 has been known to work well under IntelliJ.
+> Note : Go to this [site](https://groovy.apache.org/download.html) to download Apache Groovy and install it in your machine. Version 3.0.8 has been known to work well under IntelliJ.
 
-2. Associate each maven sub-module with Groovy. This step required for mars-sim's sub-module to work in only IntelliJ IDE. It's not required for Eclipse IDE.
+2. Associate each maven sub-module with Groovy's installed folder. This step is required for mars-sim's sub-module to work since IntelliJ IDE's Groovy plug-in does not automatically integrate with mars-sim. Note that Groovy is NOT required in case of Eclipse IDE.
 
 > Note : Go to this [page](https://www.jetbrains.com/help/idea/getting-started-with-groovy.html#add_groovy_support) in IntelliJ site and follow the steps in *Add Groovy support for an existing project﻿*. 
 
-3. To launch mars-sim with IntelliJ, in "Edit or Run/Debug Configurations", set up the following : 
+3. Associate your favorite JDK to all the modules of mars-sim by right clicking a sub-module and choose `Open Module Settings`
+
+4. To launch mars-sim with IntelliJ, in "Edit or Run/Debug Configurations", set up the following : 
 >  - Build and run : `Java Bundled` or your favorite JDK, `-cp mars-sim-main` 
 >  - Main class : `org.mars_sim.msp.MarsProject`
 >  - Program Argument : `-new`
 >  - Working directory: `C:/[YOUR PATH]/mars-sim`
 >  - Use classpath of module : `mars-sim-main`
 
+5. If you use Java 16, make sure you update Kotlin to 1.5 or else mars-sim won't compile.
 
 ### D. [Netbean IDE](https://netbeans.org/)
 One must first experiment in setting up how to launch mars-sim from within Netbean.
