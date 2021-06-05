@@ -1,5 +1,5 @@
 # Development Environment
-`Revised : 21 Apr 2021`
+`Revised : 05 Jun 2021`
 
 In order to test, compile and code for mars-sim, you will need to set up a development environment by obtaining the following software and installing them on your machine at the minimum : 
 
@@ -106,57 +106,41 @@ All the official release versions are at [Sourceforge](https://sourceforge.net/p
 * [[Setting Up Eclipse IDE with Git|Setting Up Eclipse IDE with Git]]
 * [[Setting Up Eclipse IDE with SVN|Setting Up Eclipse IDE with SVN]]
 
-> NOTE 1 : Using Eclipse Java IDE Photon 4.8.x is recommended 
+If you are running Windows 10, add Eclipse IDE's root folder to the exclusion list of the Windows Defender to speed up the startup of Eclipse. See this [email](https://bugs.eclipse.org/bugs/show_bug.cgi?id=548443#c28).
 
-> NOTE 2 : With Java 9 support, a library or a container can now be added to the module path as opposed to the classpath. see [Eclipse Project Oxygen.1a (4.7.1a) - New and Noteworthy](https://www.eclipse.org/eclipse/news/4.7.1a/#java-9)
+> NOTE 1 : Eclipse Java IDE 2021-03 is known to work well for developing mars-sim.
+
+> NOTE 2 : With Java 9 support, a library or a container can now be added to the module path as opposed to the classpath. see [Eclipse Project Oxygen.1a (4.7.1a) - New and Noteworthy](https://www.eclipse.org/eclipse/news/4.7.1a/#java-9).
 
 > NOTE 3 : For Java 10, see [Eclipse Project Oxygen.3a (4.7.3a) - New and Noteworthy](https://www.eclipse.org/eclipse/news/4.7.3a/)
 
-> NOTE 4 : *(Updated 17 Jun 2018)* If you have multiple versions of JDK installed in your machine, make sure you have the following setup correctly : (1). Match the Java Compiler with your desire version (such as 9 or 10) at Menu's `Window | Preferences | Java | Compiler | Compiler compliance level : 1.9`; (2). Match the `JRE System Library` to `JavaSE-9` or `JavaSE-10`. Double check it in `Properties` | `Java Build Path` | `Libraries` tab | `Modulepath`.
+> NOTE 4 : If you have multiple versions of JDK installed in your machine, make sure you have the following setup correctly : (1). Match the Java Compiler with your desire version (such as 11) at Menu's `Window | Preferences | Java | Compiler | Compiler compliance level : 11`; (2). Match the `JRE System Library` to `JavaSE-11`. Double check it in `Properties` | `Java Build Path` | `Libraries` tab | `Modulepath`.
 
 > NOTE 5 : in order to avoid reporting minor changes due to # of adding/subtracting white spaces in Eclipse. Check the box "Ignore white space" at Menu's `Window | Preferences | General | Compare/Patch` so that Eclipse may ignore line-endings and white space changes.
 
 ### C. [IntelliJ IDEA](https://www.jetbrains.com/idea/)
-As of [r4055](https://github.com/mars-sim/mars-sim/commit/2f194b9f24ef4e9f7d5a2ecdbaf06cb686d005b6), the use of IntelliJ has been verified to work well.
+As of [r4055](https://github.com/mars-sim/mars-sim/commit/2f194b9f24ef4e9f7d5a2ecdbaf06cb686d005b6), IntelliJ 2021.1.2 has been verified to work well.
 
-> Note A : One must install groovy (already downloaded as a maven dependency)
+1. Install groovy separately from IntelliJ (already downloaded as a maven dependency). 
 
-> Note B : To launch mars-sim with IntelliJ, in "Run Configurations", set up the following : 
->  - Main class : org.mars_sim.msp.javafx.MarsProjectFX
->  - Program Argument : -new
->  - Working directory: C:\[YOUR PATH]mars-sim\mars-sim-main\src\main\java\
->  - Use classpath of module : mars-sim-main
->  - JRE : C:\Program Files\Java\jdk-10.0.1\jre (or YOUR PATH to a specific version of JDK)
+> Note : Go to this [site](https://groovy.apache.org/download.html) to download Apache Groovy. Version 3.0.8 has been known to work well under IntelliJ.
 
-> Note C : For building with JDK 11, add the following to pom.xml to fix the problem with Groovy 2.5.3 requiring JAXB:
+2. Associate each maven sub-module with Groovy. This step required for mars-sim's sub-module to work in only IntelliJ IDE. It's not required for Eclipse IDE.
 
+> Note : Go to this [page](https://www.jetbrains.com/help/idea/getting-started-with-groovy.html#add_groovy_support) in IntelliJ site and follow the steps in *Add Groovy support for an existing project﻿*. 
 
-    <dependency
-        <groupId>javax.xml.bind</groupId>
-        <artifactId>jaxb-api</artifactId>
-        <version>2.2.11</version>
-    </dependency>
-    <dependency>
-         <groupId>com.sun.xml.bind</groupId>
-        <artifactId>jaxb-core</artifactId>
-        <version>2.2.11</version>
-        </dependency>
-    <dependency>
-        <groupId>com.sun.xml.bind</groupId>
-        <artifactId>jaxb-impl</artifactId>
-        <version>2.2.11</version>
-    </dependency>
-    <dependency>
-        <groupId>javax.activation</groupId>
-        <artifactId>activation</artifactId>
-        <version>1.1.1</version>
-    </dependency>
+3. To launch mars-sim with IntelliJ, in "Edit or Run/Debug Configurations", set up the following : 
+>  - Build and run : `Java Bundled` or your favorite JDK, `-cp mars-sim-main` 
+>  - Main class : `org.mars_sim.msp.MarsProject`
+>  - Program Argument : `-new`
+>  - Working directory: `C:/[YOUR PATH]/mars-sim`
+>  - Use classpath of module : `mars-sim-main`
 
 
 ### D. [Netbean IDE](https://netbeans.org/)
 One must first experiment in setting up how to launch mars-sim from within Netbean.
 
-> Note : in all cases, the url for the current GH's repo is https://github.com/mars-sim/mars-sim.git. The old SF's SVN repo at https://svn.code.sf.net/p/mars-sim/code will be closed soon. Please switch to GH's repo asap.
+> Note : in all cases, the url for the current GH's repo is `https://github.com/mars-sim/mars-sim.git`. The old SF's SVN repo at https://svn.code.sf.net/p/mars-sim/code will be closed soon. Please switch to GH's repo asap.
 
 ## (5). Coding Guideline
 We are in the process of developing a coding guideline. See [[Coding Recommendations|Coding Recommendations]].
