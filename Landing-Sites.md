@@ -1,7 +1,7 @@
 ## Landing Sites
 `Revised : 5 Aug 2020`
 
-We may look at 3 types of the `Landing Site` Factors / Criteria as follows : 
+There are 3 types of the factors or criteria for selecting a proper landing site : 
 
 | Criteria/Factors |
 | --- |
