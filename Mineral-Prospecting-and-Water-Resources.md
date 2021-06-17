@@ -1,5 +1,5 @@
 # Mineral Prospecting and Water Resources
-`Revised : 31 May 2021`
+`Revised : 17 Jun 2021`
 
 ![Hellas Basin Area - an impact that accumulated various mineral deposits as this area was being cooled](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Hellas_basin_topo.jpg/360px-Hellas_basin_topo.jpg)
 
@@ -40,6 +40,7 @@ The name, locale and frequency of these minerals may be found in [minerals.xml](
 
 The [MineralMapConfig](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/mars/MineralMapConfig.java) class is responsible for parsing minerals.xml into the core engine as soon as a new simulation is created. 
 
+
 There are 3 locale types where the mineral concentrations are found as follows : 
 
 | # | Locale Type |
@@ -51,6 +52,7 @@ There are 3 locale types where the mineral concentrations are found as follows :
 Then it will create a list of coordinates where certain mineral groups or [mineral concentrations](https://github.com/mars-sim/mars-sim/blob/4e99e1911eff5e44fd877e328a0c7d3bf8ce1544/mars-sim-core/src/main/java/org/mars_sim/msp/core/mars/MineralConcentration.java#L7-L23) can be found on the surface map by creating the [RandomMineralMap](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/mars/RandomMineralMap.java) class.
 
 ![This color-coded elevation map of Mars’ equatorial region shows `Arcadia Planitia` at upper left, northwest of Olympus Mons and the Tharsis shield volcanoes (USGS)](https://github.com/mars-sim/mars-sim.github.io/blob/master/images/arcadia%20planitia.jpg)
+> his color-coded elevation map of Mars’ equatorial region shows `Arcadia Planitia` at upper left, northwest of Olympus Mons and the Tharsis shield volcanoes (USGS).
 
 ## B. Water from Ores 
 
