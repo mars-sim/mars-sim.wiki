@@ -52,7 +52,7 @@ There are 3 locale types where the mineral concentrations are found as follows :
 Then it will create a list of coordinates where certain mineral groups or [mineral concentrations](https://github.com/mars-sim/mars-sim/blob/4e99e1911eff5e44fd877e328a0c7d3bf8ce1544/mars-sim-core/src/main/java/org/mars_sim/msp/core/mars/MineralConcentration.java#L7-L23) can be found on the surface map by creating the [RandomMineralMap](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/mars/RandomMineralMap.java) class.
 
 ![This color-coded elevation map of Mars’ equatorial region shows `Arcadia Planitia` at upper left, northwest of Olympus Mons and the Tharsis shield volcanoes (USGS)](https://github.com/mars-sim/mars-sim.github.io/blob/master/images/arcadia%20planitia.jpg)
-> his color-coded elevation map of Mars’ equatorial region shows `Arcadia Planitia` at upper left, northwest of Olympus Mons and the Tharsis shield volcanoes (USGS).
+> This color-coded elevation map of Mars’ equatorial region shows `Arcadia Planitia` at upper left, northwest of Olympus Mons and the Tharsis shield volcanoes (USGS).
 
 ## B. Water from Ores 
 
@@ -69,7 +69,7 @@ Yes, for now, we have modeled the following 6 water-bound regolith-derived ores 
 | Gypsum |
 | Smectite |
 
-In conjunction with the 3 reference cases from a 2015 **NASA's Mars Water ISRU Study**, we have adjusted how ores may be extracted from Martian regolith.
+In conjunction with the 3 reference cases from a 2015 **NASA's Mars Water ISRU Study**, we model how ores may be extracted from Martian regolith.
 
 | NASA Reference Case | mars-sim name | Deposit Type |
 | --- | --- | --- |
