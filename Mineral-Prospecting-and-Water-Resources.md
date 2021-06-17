@@ -110,6 +110,9 @@ However, the poly-hydrated sulfate minerals or phyllo-silicate are also consider
 
 > Note: see this recent [commit](https://github.com/mars-sim/mars-sim/commit/489f7e4c5343a8ec0aeaf501bb254ba063c6eb90#comments) regarding the improved mineral modeling.
 
+Read this phys.org [article](https://phys.org/news/2021-05-mid-latitude-glaciers-mars-human-explorers.html) regarding how to locate the sub-surface ice sheet near in the southern region of Arcadia Planitia that shows signs of glaciers and glacial activity.
+
+
 ### Q3 : how do you collect these 3 special types of regoliths ? 
 
 The player may create an `Regolith Prospecting` Mission to collect these 3 types of regoliths that have various ore contents in them.
