@@ -5,7 +5,9 @@ This section explains how to configure and check out the Mars Simulation Project
 
 ## (A). Install the following tools and/or plugins:
 
-1. Eclipse IDE for Java Developers version (4.8.x to 4.12)
+1. Eclipse IDE for Java Developers version (4.8 to 4.20)
+
+> NOTE : As of build 5913, Eclipse Java IDE 2021-06 is known to work well for developing mars-sim.
 
 For your reference, see [a listing of SDK version of Eclipse IDE](http://download.eclipse.org/eclipse/downloads/). Download the eclipse [installer](https://www.eclipse.org/downloads/) and upon running the installer, choose `Eclipse IDE for Java Developers` edition to proceed with the installation.
 
@@ -95,7 +97,7 @@ To change the build path's library to JavaSE-11 or above in each submodule (such
 4. In `Properties` | `Java Build Path` | `Libraries` tab | `Modulepath`,
    click on the arrowhead to expand in order to see which version of `JRE System Library [JavaSE-__]` is in use.
    
-5. If it's `JRE System Library [JavaSE-11]`, click on `Edit...` button on the right side panel. It will open up a new window so that you may change the `Execution environment:` into your targeted JDK version, for instance, `JavaSE-11 (jdk-11.0.3)`
+5. If it's `JRE System Library [JavaSE-11]`, click on `Edit...` button on the right side panel. It will open up a new window so that you may change the `Execution environment:` into your targeted JDK version, e.g., `JavaSE-11 (jdk-11.0.3)`
 
 
 ## (F). Building mars-sim for distribution
