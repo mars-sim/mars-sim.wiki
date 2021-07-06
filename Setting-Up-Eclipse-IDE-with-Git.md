@@ -75,7 +75,7 @@ Alternatively, you may install Git separately on your machine and follow the sim
 a. Install [Kotlin Plugin for Eclipse](https://marketplace.eclipse.org/content/kotlin-plugin-eclipse) via Eclipse Marketplace 
 b. Follow the step-by-step [instructions](https://kotlinlang.org/docs/tutorials/getting-started-eclipse.html) using traditional method for manually installing the plugin.
 
-> Note 1: the official IntelliJ kotlin plug-in is reportedly buggy. See . As a result, if it is not configured correctly in Eclipse, it will report as an error (also a red crossmark on the mars-sim-core submodule) in Eclipse.  
+> Note 1: the official IntelliJ kotlin plug-in is reportedly buggy. See the [comments](https://marketplace.eclipse.org/content/kotlin-plugin-eclipse)  on the Reviews section. If not being configured correctly in Eclipse, the kotlin src files will be reported as an error (also a red crossmark on the mars-sim-core submodule) in Eclipse.  
 
 > Note 2: instead of using the official plugin, use this user's [enchanced plug-in](https://github.com/bvfalcon/kotlin-eclipse-2021) that has resolved a number of bugs. Add this [update site URL](https://s3.eu-central-1.amazonaws.com/github.bvfalcon/kotlin-eclipse/eclipse-releases/2021-06/) in Eclipse's 
 Help -> Install New Software...
