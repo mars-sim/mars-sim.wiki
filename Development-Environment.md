@@ -108,7 +108,7 @@ All the official release versions are at [Sourceforge](https://sourceforge.net/p
 
 If you are running Windows 10, add Eclipse IDE's root folder to the exclusion list of the Windows Defender to speed up the startup of Eclipse. See this [email](https://bugs.eclipse.org/bugs/show_bug.cgi?id=548443#c28).
 
-> NOTE 1 : Eclipse Java IDE 2021-03 is known to work well for developing mars-sim.
+> NOTE 1 : As of build 5913, Eclipse Java IDE 2021-06 is known to work well for developing mars-sim.
 
 > NOTE 2 : With Java 9 support, a library or a container can now be added to the module path as opposed to the classpath. see [Eclipse Project Oxygen.1a (4.7.1a) - New and Noteworthy](https://www.eclipse.org/eclipse/news/4.7.1a/#java-9).
 
