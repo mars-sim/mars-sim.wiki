@@ -99,10 +99,10 @@ All the official release versions are at [Sourceforge](https://sourceforge.net/p
 ## (4). IDE Tool
 
 ### A. Console/Terminal/Command Line
-* [[Setting Up Command Line Environment uith Git|Setting Up Command Line Environment with Git]]
+* [[Setting Up Command Line Environment with Git|Setting Up Command Line Environment with Git]]
 * [[Setting Up Command Line Environment with SVN|Setting Up Command Line Environment with SVN]]
 
-### B. Eclipse IDE for Java *(Updated 17 Jun 2018)*
+### B. Eclipse IDE for Java *(Updated 6 Jul 2021 regarding Kotlin plug-in)*
 * [[Setting Up Eclipse IDE with Git|Setting Up Eclipse IDE with Git]]
 * [[Setting Up Eclipse IDE with SVN|Setting Up Eclipse IDE with SVN]]
 
