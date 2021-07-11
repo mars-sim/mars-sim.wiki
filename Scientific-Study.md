@@ -1,11 +1,11 @@
 # Scientific Study
-`Revised : 17 Sep 2019`
+`Revised : 10 Jul 2021`
 
 The surface of Mars is an ultimate science laboratory. In mars-sim, settlers may engage in scientific studies of various subjects and levels.
 
 ### Science Types
 
-There are 9 subjects of scientific study available in mars-sim : 
+There are 11 subjects of scientific study available in mars-sim : 
 
 | Science Type |
 | --- |
@@ -14,10 +14,13 @@ There are 9 subjects of scientific study available in mars-sim :
 | Biology |
 | Botany |
 | Chemistry |
+| Engineering |
 | Mathematics |
 | Medicine |
 | Meteorology |
 | Physics |
+| Psychology |
+
 
 ### Phase
 
