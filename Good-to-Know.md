@@ -1,7 +1,7 @@
 ## Good to Know
 `Revised : 18 Jul 2021`
 
-See the links below that we put together for Mars enthusiasts if you like the idea of human settling on Mars.
+See the links below for Mars enthusiasts: 
 
 ### Poster : 
 * 2015 Mars base illustrations for National Geographic Kids Magazine from https://www.humanmars.net/ : 
