@@ -1,15 +1,17 @@
 # Setting Up Eclipse IDE with Git
-`Revised : 6 Jul 2021`
+`Revised : 25 Sep 2021`
 
 This section explains how to configure and check out the Mars Simulation Project in the Eclipse IDE using Git.
 
 ## (A). Install the following tools and/or plugins:
 
-1. Eclipse IDE for Java Developers version (4.8 to 4.20)
+1. Eclipse IDE for Java Developers version 
 
-> NOTE : As of build 5913, Eclipse Java IDE 2021-06 is known to work well for developing mars-sim.
+> NOTE : As of build 6193, Eclipse Java IDE's latest version 2021-09 (4.21.0) is known to work well for developing mars-sim.
 
-For your reference, see [a listing of SDK version of Eclipse IDE](http://download.eclipse.org/eclipse/downloads/). Download the eclipse [installer](https://www.eclipse.org/downloads/) and upon running the installer, choose `Eclipse IDE for Java Developers` edition to proceed with the installation.
+It is highly recommended to download the eclipse installer [here](https://www.eclipse.org/downloads/). Once downloaded, run it and chose "Eclipse IDE for java Developers" will suffice. The Eclipse Marketplace and the Git plug-in would come in pre-installed. 
+
+For your reference, see [a listing of SDK version of Eclipse IDE](http://download.eclipse.org/eclipse/downloads/).
 
 > Warning : the SDK version of Eclipse IDE does NOT include Eclipse Marketplace. Only the regular version Eclipse IDE has built-in Eclipse Marketplace.
 
@@ -49,7 +51,7 @@ This is known as [m2e Eclipse Plug-in](http://download.eclipse.org/technology/m2
 
 6. Click `Next` button
 
-7. Check the `master` branch (and Uncheck the `develop` branch)
+7. Check the `master` branch (and do UNCHECK all other branches)
 
 8. In `Directory`, Type in the desired name of the folder that you want to save the cloned mars-sim file (e.g. `D:\eclipse\4.8\git\mars-sim`)
 
@@ -77,7 +79,7 @@ b. Follow the step-by-step [instructions](https://kotlinlang.org/docs/tutorials/
 
 > Note 1: the official IntelliJ kotlin plug-in is reportedly buggy. See the [comments](https://marketplace.eclipse.org/content/kotlin-plugin-eclipse)  on the Reviews section. If not being configured correctly in Eclipse, the kotlin src files will be reported as an error (also a red crossmark on the mars-sim-core submodule) in Eclipse.  
 
-> Note 2: instead of using the official plugin, use this user's [enchanced plug-in](https://github.com/bvfalcon/kotlin-eclipse-2021) that has resolved a number of bugs. Add this [update site URL](https://s3.eu-central-1.amazonaws.com/github.bvfalcon/kotlin-eclipse/eclipse-releases/2021-06/) in Eclipse's 
+> Note 2: instead of using the official plugin, use this [enhanced plug-in](https://github.com/bvfalcon/kotlin-eclipse-2021) that has resolved a number of bugs by adding this [update site URL](https://s3.eu-central-1.amazonaws.com/github.bvfalcon/kotlin-eclipse/eclipse-releases/2021-06/) in Eclipse's 
 Help -> Install New Software...
 
 3. Future kotlin plugin may require changing the xml commands in mars-sim's multi-maven's main folder's pom.xml. Please refer to this [kotlin reference](https://kotlinlang.org/docs/reference/using-maven.html) page for further detail.
