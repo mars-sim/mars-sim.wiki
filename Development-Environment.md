@@ -50,7 +50,7 @@ If you are on Windows OS, you may use the Oracle `Java Control Panel` (Note : it
 
 Go to `Desktop Settings` tab and choose the one you want. However, it doesn't always work, especially if you or an Java app that you have installed have already manually inserted a `JAVA_HOME` variable in your system path. 
 
-In that case, you can always go to `Environment Variables` panel to manually alter the `Path` variable in such a way that you decide which whichever Java version will be run. Note that the order of precedence is paramount.   
+In that case, you can always go to `Environment Variables` panel to manually alter the `Path` variable in such a way that you decide whichever Java version will be run. Note that the order of precedence is paramount.   
 
 ### D. Workaround for mars-sim binaries requiring OpenJFX (EXPERIMENTAL)
 
@@ -105,15 +105,13 @@ All the official release versions would continue to be hosted at [Sourceforge](h
 
 If you are running Windows 10, add Eclipse IDE's root folder to the exclusion list of the Windows Defender to speed up the startup of Eclipse. See this [email](https://bugs.eclipse.org/bugs/show_bug.cgi?id=548443#c28).
 
-> NOTE 1 : As of build 5913, Eclipse Java IDE 2021-06 is known to work well for developing mars-sim.
+> NOTE 1 : As of build 6193, Eclipse Java IDE's latest version 2021-09 (4.21.0) is known to work well for developing mars-sim.
 
 > NOTE 2 : With Java 9 support, a library or a container can now be added to the module path as opposed to the classpath. see [Eclipse Project Oxygen.1a (4.7.1a) - New and Noteworthy](https://www.eclipse.org/eclipse/news/4.7.1a/#java-9).
 
-> NOTE 3 : For Java 10, see [Eclipse Project Oxygen.3a (4.7.3a) - New and Noteworthy](https://www.eclipse.org/eclipse/news/4.7.3a/)
+> NOTE 3 : If you have multiple versions of JDK installed in your machine, make sure you have the following setup correctly : (1). Match the Java Compiler with your desire version (such as 11) at Menu's `Window | Preferences | Java | Compiler | Compiler compliance level : 11`; (2). Match the `JRE System Library` to `JavaSE-11`. Double check it in `Properties` | `Java Build Path` | `Libraries` tab | `Modulepath`.
 
-> NOTE 4 : If you have multiple versions of JDK installed in your machine, make sure you have the following setup correctly : (1). Match the Java Compiler with your desire version (such as 11) at Menu's `Window | Preferences | Java | Compiler | Compiler compliance level : 11`; (2). Match the `JRE System Library` to `JavaSE-11`. Double check it in `Properties` | `Java Build Path` | `Libraries` tab | `Modulepath`.
-
-> NOTE 5 : in order to avoid reporting minor changes due to # of adding/subtracting white spaces in Eclipse. Check the box "Ignore white space" at Menu's `Window | Preferences | General | Compare/Patch` so that Eclipse may ignore line-endings and white space changes.
+> NOTE 4 : in order to avoid reporting minor changes due to # of adding/subtracting white spaces in Eclipse. Check the box "Ignore white space" at Menu's `Window | Preferences | General | Compare/Patch` so that Eclipse may ignore line-endings and white space changes.
 
 ### C. [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 As of [r4055](https://github.com/mars-sim/mars-sim/commit/2f194b9f24ef4e9f7d5a2ecdbaf06cb686d005b6), IntelliJ 2021.1.2 has been verified to work well.
