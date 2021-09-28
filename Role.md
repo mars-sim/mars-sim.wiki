@@ -1,5 +1,5 @@
 # Role
-`Revised : 2 Feb 2020`
+`Revised : 27 Sep 2021`
 
 ### Type of Role
 Each settler is assigned with a [`Role`](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/person/RoleType.java) to play out in mars-sim. 
@@ -9,22 +9,24 @@ Each settler is assigned with a [`Role`](https://github.com/mars-sim/mars-sim/bl
 | Mayor |
 | Commander |
 | Sub-Commander |
+| Chief of Agriculture |
+| Chief of Computing|
 | Chief of Engineering |
 | Chief of Mission Planning |
 | Chief of Logistics and Operations |
-| Chief of Agriculture |
 | Chief of Science |
 | Chief of Safety and Health |
 | Chief of Supply and Resources |
+| Agriculture Specialist |
+| Computing Specialist |
 | Engineering Specialist |
 | Mission Specialist |
 | Logistic Specialist |
-| Agriculture Specialist |
 | Safety Specialist | 
 | Science Specialist |
 | Resource Specialist |
 
-As of r4847, there are 17 types of roles : 3 heads, 7 chiefs and 7 specialists.
+As of r4847, there are 17 types of roles : 3 heads, 8 chiefs and 8 specialists.
 
 While the `Job` of a person narrow the type of tasks one may perform, the `Role` of a person is a hierarchical position inherited with duties and responsibilities as well as special privileges. 
 
@@ -37,19 +39,20 @@ If a settlement has 17 or more people, it will elect the `Division chiefs` -- th
 
 > Note that a division chief is the one best fitted within its specialist role.
 
-The rest of the members will fill up to be one of the 7 specializations.
+The rest of the members will fill up to be one of the 8 specializations.
 
 | 7 Division Chiefs |
 | --- |
-| Chief of Engineering |
-| Chief of Mission Planning |
-| Chief of Logistics and Operations |
 | Chief of Agriculture |
-| Chief of Science |
+| Chief of Computing|
+| Chief of Engineering |
+| Chief of Logistics and Operations |
+| Chief of Mission Planning |
 | Chief of Safety and Health |
+| Chief of Science |
 | Chief of Supply and Resources |
 
-As of r4847, the **3-Division** specialty scheme is no longer being used and the **7-Division** specialty scheme is being adopted. The number and the type of specialists and its corresponding division chief will be proportional to the number of population. 
+As of r4847, the **3-Division** specialty scheme is no longer being used and the **8-Division** specialty scheme is being adopted. The number and the type of specialists and its corresponding division chief will be proportional to the number of population. 
 
 For a settlement with 51 or more people, a Mayor will be elected for administrative work. 
 
@@ -64,7 +67,6 @@ At the start of the sim, if the `Commander Mode` is chosen, players may create a
 If `Sandbox Mode` is chosen, a settler who has the best *Role Prospect Score* of a role will be elected. 
 
 During the simulation, if a head role or a chief role is vacated (e.g. if someone passes away), it will be re-elected automatically.
-
 
 ### Role Prospect
 
