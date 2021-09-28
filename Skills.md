@@ -1,7 +1,7 @@
 # Skills
-`Revised : 10 Sep 2019`
+`Revised : 27 Sep 2021`
 
-Every settler has a variety of skills at his disposal and may acquire the following 18 skills at the beginning of or during the simulation : 
+Every settler has a variety of skills at his disposal and may acquire the following 19 skills at the beginning of or during the simulation : 
 
 ### Skill Types
 
@@ -12,6 +12,7 @@ Every settler has a variety of skills at his disposal and may acquire the follow
 | Biology |
 | Botany |
 | Chemistry |
+| Computing |
 | Construction |
 | Cooking |
 | EVA Operations |
@@ -22,7 +23,7 @@ Every settler has a variety of skills at his disposal and may acquire the follow
 | Medicine |
 | Meteorology |
 | Physics |
-| Driving |
+| Piloting |
 | Reporting |
 | Trading |
 
@@ -33,6 +34,7 @@ Skills can prove useful in various tasks while stationed, and can improve with e
 1. `Biology` - the study of life and living organisms, including their structure, function, growth, evolution, distribution, and taxonomy. On the Mars settlement, this is mostly human focused.
 1. `Botany` - a branch of biology, botany is the science of plant life.
 1. `Chemistry` - the study of the composition, properties and behavior of matter.
+1. `Computing` - the aptitude of operating and programming computer software and computing devices.
 1. `Construction` - a process that consists of the building or assembling of infrastructure.
 1. `Cooking` - the art or practice of preparing food for consumption with the use of heat.
 1. `EVA Operations` - EVA stands for ExtraVehicular Activity and covers all kinds of operations performed outside a habitat or vehicle.
