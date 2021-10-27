@@ -1,6 +1,6 @@
 ## Food Production
 
-`Revised : 07 Mar 2021`
+`Revised : 27 Oct 2021`
 
 ### Food Resources
 
@@ -47,7 +47,7 @@ As of build 5184, the following 7 types of food resources are considered "desser
 
 ### Preparing Meals
 
-We define a total of 15 types of main dishes, 10 side dishes, and 4 soups that can be made. See [meals.xml](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/resources/xml/meals.xml).
+We define a total of 18 types of main dishes, 14 side dishes (5 soups) that can be made. See [meals.xml](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/resources/xml/meals.xml).
 
 Currently, the effect of the main dishes, the side dishes and soups are indistinguishable. 
 
@@ -90,10 +90,14 @@ If you want to start or end a food production process, open the `Food` tab of a 
 
 If you want to see the supply and demand of a particular food resource, open the `Goods` tab in Monitor Tool and it will show the Value Points (VP) of all resources.
 
+### Fish Harvesting
 
-### Future : algae and animals
+Since v3.2.0, we have added a FISHERY building function and a Fish Farm building. Large Greenhouse also houses a small fish pool for growing fish.
 
-In future, we may model the contribution of small animals such as fish, shrimp, insects (mealworms, etc) as food resources.
+
+### Future : Algae and Animals
+
+In future, we may model the contribution of small animals such as shrimp, insects (mealworms, etc) as food resources.
 
 Also, we notice the idea of *algae farming* has been frequently quoted in many journal papers dealing with living and thriving in a space colony. 
 
