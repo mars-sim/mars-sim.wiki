@@ -1,5 +1,5 @@
 # Skills
-`Revised : 27 Sep 2021`
+`Revised : 25 Oct 2021`
 
 Every settler has a variety of skills at his disposal and may acquire the following 20 skills at the beginning of or during the simulation : 
 
@@ -35,19 +35,19 @@ Skills can prove useful in various tasks while stationed, and can improve with e
 1. `Biology` - the study of life and living organisms, including their structure, function, growth, evolution, distribution, and taxonomy. On the Mars settlement, this is mostly human focused.
 1. `Botany` - a branch of biology, botany is the science of plant life.
 1. `Chemistry` - the study of the composition, properties and behavior of matter.
-1. `Computing` - the aptitude of operating and programming computer software and computing devices.
+1. `Computing` - the mastery of using devices to perform computation.
 1. `Construction` - a process that consists of the building or assembling of infrastructure.
 1. `Cooking` - the art or practice of preparing food for consumption with the use of heat.
 1. `EVA Operations` - EVA stands for Extra-vehicular Activity and covers all kinds of operations performed outside a habitat or vehicle.
-1. `Management` - the administrative talent for managing the settlement
+1. `Management` - the administrative talent for managing the settlement.
 1. `Materials Science` - is an interdisciplinary field applying the properties of matter to various areas of science and engineering.
 1. `Mathematics` - the abstract study of topics such as quantity, structure, space, and change.
 1. `Mechanics` - the branch of science concerned with the behavior of physical bodies when subjected to forces or displacements, and the subsequent effects of the bodies on their environment.
 1. `Medicine` - the field of applied science related to the art of healing by diagnosis, treatment, and prevention of disease.
 1. `Meteorology` - the interdisciplinary scientific study of the atmosphere.
 1. `Physics` - the study of matter and its motion through space and time, along with related concepts such as energy and force.
-1. `Piloting` - the controlled operation and movement of a vehicle, such as a car, carriage, truck or bus.
-1. `Psychology` - the affinity to apply psychological insights in interpersonal relationship.
+1. `Piloting` - the controlled operation and movement of a vehicle, such as drones, explorer rovers, transport rovers, cargo rovers, and light utility vehicles.
+1. `Psychology` - the study of human psyche and the affinity to apply psychological insights in interpersonal relationship.
 1. `Reporting` - writing reports, capturing the moments and putting together documentary/docudrama. 
 1. `Trading` - the transfer of the ownership of goods from one person or entity to another by getting something in exchange from the buyer.
 
