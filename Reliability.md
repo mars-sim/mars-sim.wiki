@@ -1,10 +1,10 @@
 # Reliability
 
-`Revised : 25 Oct 2019`
+`Revised : 15 Nov 2021`
 
-Beginning r4133, we have implemented new reliability modeling to supplement with how the maintenance and malfunctions are being handled in the simulation. 
+Beginning r4133, we have implemented new reliability modeling to supplement with how the maintenance and malfunctions are being handled in the simulation for each item resource (aka part). 
 
-3 Basic Components of Reliability : 
+3 Basic metrics of Reliability : 
 
 | Metrics | Unit |
 | --- | --- |
@@ -14,11 +14,11 @@ Beginning r4133, we have implemented new reliability modeling to supplement with
 
 By definition, *MTBF*, an industry standard that gives the average time between failures for a component or a *Part*. 
 
-Incidentally, *MTBF* for a given part/component is also the inverse of the `Failure Rate`. 
+Incidentally, *MTBF* for a given part/component is also the adjusted value of the inverse of the `Failure Rate`. 
 
 At the beginning, each part is given a *Reliability* of 99.999% and a standard *Failure Rate* of 3%. 
 
-For simplicity sake, in each [malfunction](https://github.com/mars-sim/mars-sim/wiki/Malfunctions), we also derive a **composite** metric called the `Probability of Failure` from the 3 metrics above. 
+For simplicity sake, in each pre-defined [malfunction](https://github.com/mars-sim/mars-sim/wiki/Malfunctions), we also derive a **composite** metric called the `Probability of Failure` from the 3 metrics above. 
 
 Below is a snapshot of the command prompt log screen : 
 ```
@@ -41,12 +41,16 @@ Below is a snapshot of the command prompt log screen :
 
 https://github.com/mars-sim/mars-sim/blob/46a8e7ebd9a0a64d4c07665829ffe9ab1351960e/mars-sim-core/src/main/java/org/mars_sim/msp/core/malfunction/MalfunctionManager.java#L482-L575
 
-When an incident/malfunction occurs over a *Part*, these 3 metrics (as well as the probability of failure of that malfunction) will be recomputed and updated dynamically.  
+When an incident/malfunction occurs over a *part*, these 3 metrics (as well as the probability of failure of that malfunction) will be recomputed and updated dynamically.  
 
 The [MalfunctionManager](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/malfunction/MalfunctionManager.java) class is responsible for doing the update whenever a malfunction occurs. 
 
-> Note: regardless, new reliability data is re-computed daily.
+Obviously the reliability % gets better and the MTBF of a part would improve on each sol having no malfunction occurs.
+
+> Note: regardless, new reliability data is re-computed daily. 
 
 https://github.com/mars-sim/mars-sim/blob/46a8e7ebd9a0a64d4c07665829ffe9ab1351960e/mars-sim-core/src/main/java/org/mars_sim/msp/core/malfunction/MalfunctionFactory.java#L34-L71
 
 The [MalfunctionFactory](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/malfunction/MalfunctionFactory.java) class is responsible for storing the reliability, failure rate and MTBF of each Part.
+
+See https://github.com/mars-sim/mars-sim/issues/507 for adding the ability to showcase the reliability data for each part.
