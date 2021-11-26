@@ -1,5 +1,5 @@
 ## Construction
-`Revised 22 Nov 2019` 
+`Revised 25 Nov 2021` 
 
 ### Two Approaches
 There are two ways of adding a building in mars-sim, namely, via *Resupply Tool* or *Mission Tool*.
@@ -27,7 +27,7 @@ The construction tree below shows the tree hierarchy of the type of foundation/s
 
 #### 1. Surface foundation 3m x 2m 
 ```
-Surface foundation 3x2
+Surface foundation 3m x 2m
  └── Brick bin frame
        ├── Concrete storage bin 
        ├── Cement storage bin 
@@ -41,7 +41,7 @@ Surface foundation 3x2
 
 #### 2. Surface foundation 5m x 5m
 ```
-Surface foundation 5x5
+Surface foundation 5m x 5m
  ├── Steel frame tower
  |     └── Wind turbine
  └── Small steel frame
@@ -51,16 +51,28 @@ Surface foundation 5x5
 
 #### 3. Surface foundation 10m x 5m
 ```
-Surface foundation 10x5
+Surface foundation 10m x 5m
  └── Array frame
        ├── Solar photovoltaic array
        ├── Solar thermal array
        └── Small battery array
 ```
 
-#### 4. Subsurface foundation 5m x 5m x 3m
+#### 4. Surface foundation 9m x 9m
 ```
-Subsurface foundation 5x5x3
+Surface foundation 9m x 9m
+ └── Round hab frame
+       ├── Lander hab
+       ├── Storage hab
+       ├── Research hab
+       ├── Residential hab
+       ├── Medical hab
+       └── Machinery hab
+```
+
+#### 5. Subsurface foundation 5m x 5m x 3m
+```
+Subsurface foundation 5m x 5m x 3m
  └── Small brick shed frame
        ├── Manufacturing shed
        ├── Bunkhouse
@@ -68,56 +80,56 @@ Subsurface foundation 5x5x3
        └── Mining lab
 ```
 
-#### 5. Subsurface foundation 5m x 10m x 3m
+#### 6. Subsurface foundation 5m x 10m x 3m
 ```
-Subsurface foundation 5x10x3
+Subsurface foundation 5m x 10m x 3m
  └── Vaulted glass brick frame
        └── Inground greenhouse
 ```
 
-#### 6. Subsurface foundation 10m x 10m x 3m
+#### 7. Subsurface foundation 10m x 10m x 3m
 ```
-Subsurface foundation 10x10x3
+Subsurface foundation 10m x 10m x 3m
  └── Small vaulted brick frame
         └── Outpost hub
 ```
 
-#### 7. Ramped subsurface foundation 15m x 18m x 5m
+#### 8. Ramped subsurface foundation 15m x 18m x 5m
 ```
-Ramped subsurface foundation 15x18x5
+Ramped subsurface foundation 15m x 18m x 5m
  └── Garage brick frame
         └── Loading dock garage
 ```
 
-#### 8. Shallow borehole drilling site 5m x 10m
+#### 9. Shallow borehole drilling site 5m x 10m
 ```
 Shallow borehole drilling site
  └── Small areothermal well frame
         └── Small areothermal well
 ```
 
-#### 9. Deep borehole drilling site 10m x 15m
+#### 10. Deep borehole drilling site 10m x 15m
 ```
 Deep borehole drilling site
  └── Large areothermal well frame
         └── Large areothermal well
 ```
 
-#### 10. Surface foundation variable size
+#### 11. Surface foundation variable size
 ```
 Surface foundation variable size
  └── Hallway frame
         └── Hallway
 ```
 
-#### 11. Subsurface foundation variable size
+#### 12. Subsurface foundation variable size
 ```
 Subsurface foundation variable size
  └── Brick tunnel frame
         └── Tunnel
 ```
 
-#### 12. Lander hab (refit) -- **FEATURE FOR FUTURE** ---
+#### 13. Lander hab (refit) -- **FEATURE FOR FUTURE** ---
 ```
 Lander hab (refit)
  ├── Storage hab
