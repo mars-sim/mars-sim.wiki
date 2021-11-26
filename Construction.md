@@ -71,7 +71,7 @@ Subsurface foundation 5x5x3
 #### 5. Subsurface foundation 5m x 10m x 3m
 ```
 Subsurface foundation 5x10x3
- └── Vaulted glass brick frame_
+ └── Vaulted glass brick frame
        └── Inground greenhouse
 ```
 
