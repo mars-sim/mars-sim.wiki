@@ -34,3 +34,5 @@ On the other hand, NASA's Extravehicular Mobility Unit (EMU) (another name for t
 However, in mars-sim, both inside a rover or an [EVA suit](https://github.com/mars-sim/mars-sim/wiki/EVA-Suit), an less expensive (Tier 3) low pressurized environment of **17 kPa** or 2.47 psi is adopted for more optimal use of resources.
 
 In future, automated farming can make use of the least expensive (Tier 4) pressure of **6.8 kPa** or 1 psi as the design specification for growing food crop. Human beings, however, would need to don a pressure suit to be able to enter this super low pressure environment.
+
+See the quick description of the U.S.'s [Spacesuit Models of Historical Significance](https://www.primidi.com/space_suit/spacesuit_models_of_historical_significance/american_suit_models)
