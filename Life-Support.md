@@ -43,14 +43,18 @@ What we do currently have is simply pumping away these excess CO2 under the *res
 
 We could first introduce the idea of scrubbing CO2 in [EVA Suit](https://github.com/mars-sim/mars-sim/wiki/EVA-Suit). To do so, we need to build up our understanding in removing CO2 chemically. 
 
-There are several technology candidates available. The old way has been the use of Lithium Hydroxide (LiOH) canisters, a non-regenerative CO2 scrubbing process in which the canisters get saturated with each use and are limited to around 8 hours. 
+There are several technology candidates available. The old way has been the use of Lithium Hydroxide (LiOH) canisters. 
 
-The Portable Life Support System (PLSS) used by NASA's space suit uses LiOH to scrub CO2 metabolic waste from  the suit's air supply.
+The Portable Life Support System (PLSS) used by NASA's space suit uses LiOH to scrub CO2 metabolic waste from  the suit's air supply. However, this process is non-regenerative, in which the canisters get saturated with each use and are limited to around 8 hours. 
 
-Another is making use of Solid Oxide Electrolysis Cell with Yttria-Stabilized Zirconia (YSZ). 
+There are regenerative processes available such as the *Pressure Swing Adsorption (PSA)*. 
 
-There are regenerative processes available such as *Pressure Swing Adsorption (PSA)*. 
+For instance, the Amine Swingbed is an open-loop CO2 removal technology currently being well-tested on-orbit.
 
-Also, one may anticipate the usage of *Rapid Amine Cycle (RAC)* beds that use amine sorbents to temporarily capture CO2 and water and then regenerate by venting the excess to the vacuum of space. 
+It operates in a PSA cycle and uses *Rapid Amine Cycle (RAC)* beds that use amine sorbents to temporarily capture CO2 and a small amount of water at atmospheric pressure, and then regenerate at reduced pressure by venting the excess to the vacuum of space.
+
+The Amine Swingbed has already achieved its experimental objectives of 1000 hours of operation. It has been used to augment the primary CO2 removal systems, the U.S. CDRA9 and Russian Vozdukh systems.
+
+However, due to the water loss to space during vacuum regeneration of the amine absorbent, this system is currently used only when required due to a large ISS crew or during repair of the primary CO2 removal systems.
 
 We may relocate this process from being under **resource-processing** function to **life-support** function in a building if it's more appropriate to do so.
