@@ -17,7 +17,7 @@ The three phases required to reach these goals are defined as
 | 1 | Proving Ground |
 | 2 | Earth Independent |
 
-In the first and current phase, Phase 0, *Earth Reliant* exploration is focused on research aboard the ISS. 
+In the first and current phase, Phase 0, *Earth Reliant* exploration is focused on research aboard the International Space Station (ISS). 
 
 Space agencies are are currently testing technologies in space stations as they are advancing human health and performance research that will enable deep-space, long-duration missions.
 
@@ -25,7 +25,7 @@ In order to go beyond Phase 0, one of those technologies listed to be fully deve
 
 ### B. Flight Testing
 
-In the International Space Station (ISS), various iterations of flight demonstrations for long-term ECLSS testing are ongoing. They help validate, evaluate and certify various technology candidates for future system.
+Aboard ISS, various iterations of flight demonstrations for long-term ECLSS testing are ongoing. They help validate, evaluate and certify various technology candidates for future system.
 
 In overall, many research and developmental work on sorbents and systems have been identified at various Technology Readiness Levels (TRLs). 
 
