@@ -37,7 +37,7 @@ As we know, CO2 buildup can lead to death of the settlers in a Mars settlement.
 
 In mars-sim, we have not established a detail model for scrubbing or removing CO2 in the life support system. 
 
-What we do currently have is simply pumping away these excess CO2 under the *resource-processing* function called *Carbon Dioxide Pump* process as found in various buildings such as 'Lander Hab', 'Inflatable Greenhouse', 'Large Greenhouse', 'Fish Farm', and 'Inground Greenhouse'. 
+What we do currently have is simply pumping away these excess CO2 under the *resource-processing* function called *Carbon Dioxide Pump* process as found in various buildings such as 'Lander Hab', 'Inflatable Greenhouse', 'Large Greenhouse', 'Fish Farm', and 'Inground Greenhouse' in [buildings.xml](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/resources/xml/buildings.xml).
 
 ### D. Future
 
@@ -49,6 +49,8 @@ The Portable Life Support System (PLSS) used by NASA's space suit uses LiOH to s
 
 Another is making use of Solid Oxide Electrolysis Cell with Yttria-Stabilized Zirconia (YSZ). 
 
-There are regenerative processes available such as Pressure Swing Adsorption (PSA). Also, the usage of Rapid Amine Cycle (RAC) beds that use amine sorbents to temporarily capture CO2 and water and then regenerate by venting the excess to the vacuum of space. 
+There are regenerative processes available such as *Pressure Swing Adsorption (PSA)*. 
 
-We may relocate this process from **life-support** function to *resource-processing* function in a building   if it's more appropriate to do so.
+Also, one may anticipate the usage of *Rapid Amine Cycle (RAC)* beds that use amine sorbents to temporarily capture CO2 and water and then regenerate by venting the excess to the vacuum of space. 
+
+We may relocate this process from being under **resource-processing** function to **life-support** function in a building if it's more appropriate to do so.
