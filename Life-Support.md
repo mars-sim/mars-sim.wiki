@@ -53,7 +53,7 @@ For instance, the Amine Swingbed is an open-loop CO2 removal technology currentl
 
 It operates in a PSA cycle and uses *Rapid Amine Cycle (RAC)* beds that use amine sorbents to temporarily capture CO2 and a small amount of water at atmospheric pressure, and then regenerate at reduced pressure by venting the excess to the vacuum of space.
 
-The Amine Swingbed has already achieved its experimental objectives of 1000 hours of operation. It has been used to augment the primary CO2 removal systems, the U.S. CDRA9 and Russian Vozdukh systems.
+The Amine Swingbed has already achieved its experimental objectives of 1000 hours of operation. It has been used to augment the primary CO2 removal systems, the U.S. Carbon Dioxide Removal Assembly (CDRA) and Russian Vozdukh systems.
 
 However, due to the water loss to space during vacuum regeneration of the amine absorbent, this system is currently used only when required due to a large ISS crew or during repair of the primary CO2 removal systems.
 
