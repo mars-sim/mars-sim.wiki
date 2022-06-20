@@ -1,7 +1,7 @@
 ## Radiation Exposure
 `Revised : 19 Jun 2022`
 
-### Introduction
+### A. Introduction
 There are three types of radiation events tracked by mars-sim : 
 
 | Type of Radiation |
@@ -22,7 +22,7 @@ Without the huge magnetic bubble, called the magnetosphere, which deflects the v
 
 Red and blue areas are zones where stronger-than-average magnetic fields protect the planet from solar wind erosion.
 	
-### EVA Operation 
+### B. EVA Operation 
 The Baseline Radiation is being the standard dose of background radiation received during an EVA operation on the surface of Mars.
 
 In a GCR event, EVA operations will be kept minimal but are not necessarily stopped.
@@ -31,7 +31,7 @@ In a SEP event, EVA operations will cease (unless the repairs are critical for t
 
 We calculate the probability of exposure based on NASA recent studies on Curiosity's Radiation Assessment Detector (RAD).
 
-### Body Regions
+### C. Body Exposure
 
 There are 3 regions of exposures on a human body that we are interested in examining : 
 
@@ -51,7 +51,7 @@ For assessment, we keep track of the exposure over the following 3 time interval
 
 The exposure level is in the unit of milli-Sieverts [milli-Sv].
 
-### Radiation Shielding
+### D. Radiation Shielding
 
 In future, we may model material in development that have the potential to shield settlers
 from radiations. 
@@ -62,7 +62,7 @@ spaces left in between the tubes.
 
 Boron is also an excellent absorber secondary neutrons, making hydrogenated BNNTs an ideal shielding material.
 
-### References
+### E. References
 1. http://www.boulder.swri.edu/~hassler/rad/
 2. http://www.swri.org/3pubs/ttoday/Winter13/pdfs/MarsRadiation.pdf
 3. http://www.mars-one.com/faq/health-and-ethics/how-much-radiation-will-the-settlers-be-exposed-to
