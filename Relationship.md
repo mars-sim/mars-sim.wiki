@@ -1,15 +1,13 @@
 # Relationship
-`Revised : 5 Jun 2022`
+`Revised : 13 Jul 2022`
 
 ### A. Relationship Score 
 
-In real world, relationship defines how human beings interact with one another. 
+In real world, how human beings relates and interact with one another is complex. 
 
 No doubt, interpersonal relationship is an abstract concept that is difficult to quantify. 
 
 In mars-sim, the relationship is modeled as a permutation score (i.e. `one-way`) of a person toward someone else. 
-
-Relationship also affects work performance. Thus, relationship impacts the way *Tasks* and *Missions* are carried out in a subtle manner.
 
 Thus the *opinion* of A on B is NOT the same as the opinion of B on A. `{A, B}` is NOT equal to `{B, A}`. They are NOT reciprocal.
 
@@ -37,7 +35,11 @@ And this opinion get updated through direct or indirect interaction.
 
 For instance, person A is collaborating on a task together with person B, if things go smoothly and no accident is encountered, the person A's opinion of person B (and vice versa) improves.
 
-However, if an malfunction happened in a Lander Hab while person A is performing routine maintenance, this would lower the opinion of person B (in the same building) toward person A.  
+### C. Effects
+
+Relationship affects work performance. Thus, relationship impacts the way *Tasks* and *Missions* are carried out in a subtle manner.
+
+e.g. if an malfunction happened in a Lander Hab while person A is performing routine maintenance, this would lower the opinion of person B (in the same building) toward person A.  
 
 The neurotic personality of an individual can indirectly affects other's opinion on him as he/she tends to be clumsy and is more prone to accidents.  
 
@@ -45,17 +47,11 @@ If A has a very low opinion of B, then A will tend to stay away from B as much a
 
 Thus the opinion affects interaction between two individuals. It increases/decreases the probability of joining a scientific study, teaching a skill to someone, or recruiting someone to join a mission trip, or even selecting which dining facility or a gym to visit, etc.. 
 
-### C. Future
+### D. Theory of Love
 
-As we all know, human relationship, after all, is **multi-dimensional**. It should NOT be measured in a linear fashion and represents more than just a score between 0 and 100.
+Psychologist Robert Sternberg proposed a triangular theory of love in interpersonal relationship.
 
-Also, the *emotional state* of a person could be modeled in such a way that may impact relationship. This will add new complexity as to how the settlers relate to one another. 
-
-Participate in this [thread](https://github.com/mars-sim/mars-sim/issues/126) for further discussion.
-
-In addition, famous psychologist Robert Sternberg proposed the triangular theory of love in interpersonal relationship.
-
-According to triangular theory of love following three components lay the foundation in love affairs and marriages.
+According to this theory, there are three components laying the foundation in love affairs and marriages: 
 
 1. Passion
 2. Intimacy
@@ -65,8 +61,17 @@ A combination of the level of intensity of the three components creates an uniqu
 
 | Component | Description |
 | --- | --- |
-| Passion | Passion refers to the physical and sexual attraction between two individuals. Individuals must feel physically attracted to each other for the charm to stay in relationship for a much longer period of time. |
+| Passion | Passion refers to the physical/sexual (and/or soulish/spiritual) attraction between two individuals. Individuals must feel physically attracted to each other for the charm to stay in relationship for a much longer period of time. |
 | Intimacy | The amount of closeness between two individuals in a relationship refers to intimacy. Partners must gel with each other and a strong bond between them is essential. | 
 | Commitment | The decision of two individuals to stay together forever is called commitment. Commitment is nothing but two people deciding to be with each other life-long either by staying together or by entering the wedlock. |
 
 See this paper at https://www.hofstra.edu/pdf/community/slzctr/stdcsl/stdcsl_triangular.pdf
+
+### E. Future
+
+As we all know, human relationship, after all, is **multi-dimensional**. It should NOT be measured in a linear fashion and represents more than just a score between 0 and 100.
+
+Also, the *emotional state* of a person could be modeled in such a way that may impact relationship. This will add new complexity as to how the settlers relate to one another. 
+
+Participate in this [thread](https://github.com/mars-sim/mars-sim/issues/126) for further discussion.
+
