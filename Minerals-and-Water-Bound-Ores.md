@@ -1,5 +1,5 @@
-# Mineral Prospecting and Water Resources
-`Revised : 17 Jun 2021`
+# Minerals and Water-Bound Ores
+`Revised : 14 Jul 2022`
 
 ![Hellas Basin Area - an impact that accumulated various mineral deposits as this area was being cooled](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Hellas_basin_topo.jpg/360px-Hellas_basin_topo.jpg)
 
@@ -54,11 +54,9 @@ Then it will create a list of coordinates where certain mineral groups or [miner
 ![This color-coded elevation map of Mars’ equatorial region shows `Arcadia Planitia` at upper left, northwest of Olympus Mons and the Tharsis shield volcanoes (USGS)](https://github.com/mars-sim/mars-sim.github.io/blob/master/images/arcadia%20planitia.jpg)
 > This color-coded elevation map of Mars’ equatorial region shows `Arcadia Planitia` at upper left, northwest of Olympus Mons and the Tharsis shield volcanoes (USGS).
 
-## B. Water from Ores 
+## B. Ore Deposits
 
-### Q2 : How do you extract water from certain ore deposits ? 
-
-Yes, for now, we have modeled the following 6 water-bound regolith-derived ores :
+In mars-sim, there are 6 types of ores that can be recovered from regolith :
 
 | Ore Deposits |
 | --- |
@@ -69,7 +67,9 @@ Yes, for now, we have modeled the following 6 water-bound regolith-derived ores 
 | Gypsum |
 | Smectite |
 
-In conjunction with the 3 reference cases from a 2015 **NASA's Mars Water ISRU Study**, we model how ores may be extracted from Martian regolith.
+### Q2 : how do you derive water from regolith ? 
+
+mars-sim offers a simple model of how these regolith-derived ores are water-bound, based on the 3 reference cases from a 2015 **NASA's Mars Water ISRU Study** as follows : 
 
 | NASA Reference Case | mars-sim name | Deposit Type |
 | --- | --- | --- |
@@ -104,14 +104,13 @@ Case A is primarily water, containing minimal amount of minerals.
 | 3% | Bassanite |
 | 3% | Smectite |
 
-No doubt, digging up granular ice would be the best way of acquiring water.
+No doubt, digging up granular ice is still the best way of acquiring water.
 
 However, the poly-hydrated sulfate minerals or phyllo-silicate are also considered water resources and the prime candidate minerals for the extraction of water. 
 
 > Note: see this recent [commit](https://github.com/mars-sim/mars-sim/commit/489f7e4c5343a8ec0aeaf501bb254ba063c6eb90#comments) regarding the improved mineral modeling.
 
 Read this phys.org [article](https://phys.org/news/2021-05-mid-latitude-glaciers-mars-human-explorers.html) regarding how to locate the sub-surface ice sheet near in the southern region of Arcadia Planitia that shows signs of glaciers and glacial activity.
-
 
 ### Q3 : how do you collect these 3 special types of regoliths ? 
 
