@@ -1,5 +1,5 @@
 ## Timekeeping 
-`Revised : 10 May 2021`
+`Revised : 19 Jul 2022`
 
 We have come a long way from having ambitions to send humans to Mars. 
 
@@ -86,15 +86,15 @@ The month names are based on Frans Blok's Rotterdam System.
 
 There are seven sols in a Martian week with the following week names:
 
-| # | Week |
-| --- | --- |
-| 1 | Heliosol |
-| 2 | Neriosol |
-| 3 | Libersol |
-| 4 | Terrasol |
-| 5 | Venusol |
-| 6 | Mercusol |
-| 7 | Jovisol |
+| # | Week | 1-Letter |
+| --- | --- | --- |
+| 1 | Heliosol | H |
+| 2 | Neriosol | N |
+| 3 | Libersol | L |
+| 4 | Terrasol | T |
+| 5 | Venusol | V |
+| 6 | Mercusol | M |
+| 7 | Jovisol | J |
 
 Every Martian month has 4 weeks. On months with 27 sols, the last week only has 6 sols and `Jovisol` is clipped. 
 
@@ -131,4 +131,6 @@ How should we define Time Zones on Mars ?
 In future, mars-sim may incorporate a time zone system similar to the [Ares Time Zone System](http://www.aresastro.com/2016/03/ares-time-zone-system/) as proposed by Ares Astronautics.
 
 This system may create 24 divisions of time zones, each having a wide of 15 degree longitudes, over the entire surface of Mars.
+
+See also this stackexchange [discussion](https://worldbuilding.stackexchange.com/questions/8728/what-would-a-martian-calendar-look-like). 
  
