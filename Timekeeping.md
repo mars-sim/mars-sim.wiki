@@ -86,15 +86,15 @@ The month names are based on Frans Blok's Rotterdam System.
 
 There are seven sols in a Martian week with the following week names:
 
-| # | Week | 1-Letter |
+| Day of the week | Martian Weekday (1-Letter) | Earth Weekday 
 | --- | --- | --- |
-| 1 | Heliosol | H |
-| 2 | Neriosol | N |
-| 3 | Libersol | L |
-| 4 | Terrasol | T |
-| 5 | Venusol | V |
-| 6 | Mercusol | M |
-| 7 | Jovisol | J |
+| 1 | Heliosol (H) | Sunday (S) |
+| 2 | Neriosol (N) | Monday (M) |
+| 3 | Libersol (L) | Tuesday (T) |
+| 4 | Terrasol (T) | Wednesday (W) |
+| 5 | Venusol (V) | Thursday (R) |
+| 6 | Mercusol (M) | Friday (F) |
+| 7 | Jovisol (J) | Saturday (S) |
 
 Every Martian month has 4 weeks. On months with 27 sols, the last week only has 6 sols and `Jovisol` is clipped. 
 
