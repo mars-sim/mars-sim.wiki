@@ -132,5 +132,7 @@ In future, mars-sim may incorporate a time zone system similar to the [Ares Time
 
 This system may create 24 divisions of time zones, each having a wide of 15 degree longitudes, over the entire surface of Mars.
 
-See also this stackexchange [discussion](https://worldbuilding.stackexchange.com/questions/8728/what-would-a-martian-calendar-look-like). 
+See [this](http://ops-alaska.com/time/index.htm) for a wealth of information regarding Martian Time.
+
+See also some interesting [stackexchange discussions](https://worldbuilding.stackexchange.com/questions/8728/what-would-a-martian-calendar-look-like).
  
