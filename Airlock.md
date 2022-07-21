@@ -122,7 +122,7 @@ As of build 5678, we use the following code snippet to signify that someone is i
 			}
 ```
 
-Then in `Airlock`'s `timePassing()` below, one would check if an airlock operator has been elected : 
+Then in `Airlock`'s `timePassing()` below, one would check for all occupant's ids and to see if a proper airlock operator has been elected : 
 ```
 	/**
 	 * Time passing for airlock. Checks for unusual situations and deal with them.
@@ -151,7 +151,7 @@ Then in `Airlock`'s `timePassing()` below, one would check if an airlock operato
 	}
 ```
 
-Note that the `activate` must be true in order to proceed with checking if the operator exist and elect someone if no one is the operator.
+Note that the `activated` must be true in order to proceed with checking if the operator exist and elect someone if no one is the operator.
 
 Let say the last EVA team had just left the airlock and so the airlock was in the depressurized state. 
 
@@ -179,6 +179,8 @@ So the operator will call `setPhase(PRESSURIZE_CHAMBER)` to go to the next Task 
 
 In `pressurizeChamber()` method in `ExitAirlock`, he will authorize the airlock's timePassing() to proceed with the pressurization.
 
+### H. The Logistics
+
 Note that other team members who are with him in the airlock will NOT need to go to `PRESSURIZE_CHAMBER` TaskPhase.
 
 They will wait in the `REQUEST_EGRESS` TaskPhase. 
@@ -199,11 +201,11 @@ When the chamber has been pressurized and ready, they will step into the `ENTER_
 	}
 ```
 
-Feel free to add to the idea of modeling the airlock operation.
+### I. Airlock Activation
 
 In some pre-3.4.0 commits, we further refine the airlock operation.
 
-In pressurizeChamber() phase, the operator who has the ExitAirlock task would need to allow the airlock to be transitioning its state, thus calling airlock.setTransitioning(true) as follows : 
+In `pressurizeChamber()` phase, the operator who has the `ExitAirlock` task would need to allow the airlock to be transitioning its state within the `timePassing()` in `Airlock`, thus calling `airlock.setTransitioning(true)` as follows : 
 
 ```
 			if (!airlock.isActivated()) {
@@ -216,6 +218,8 @@ In pressurizeChamber() phase, the operator who has the ExitAirlock task would ne
 				airlock.setTransitioning(true);	
 			}
 ```
+
+### J. EVA Pre-Breathing
 
 Also, in build [6994](https://github.com/mars-sim/mars-sim/commit/8671314c9486705ed5324fcc571cecedb5e55147), we consider the situation as follows : 
 
