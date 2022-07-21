@@ -1,5 +1,5 @@
 ## Airlock
-`Revised : 23 May 2021`
+`Revised : 21 Jul 2022`
 
 ### A. Introduction
 
@@ -9,11 +9,11 @@ Operationally speaking, there is essentially two major parts that we have to tac
 
 ### B. Airlock Chambers
 
-There is a total of 4 chambers in an EVA Airlock building.
+There is a total of 4 chambers for donning and doffing an EVA suit in an EVA Airlock.
 
-Each chamber can be utilized by a person. Up to a total of 4 persons can be using the airlock simultaneously.
+Each chamber can be utilized by a person. Thus a total of 4 persons can be using the airlock simultaneously.
 
-Currently, each of these 4 chambers may be operating at a state different from any other chamber's state :
+Currently, all chambers are operating at the same state :
 
 There are 4 possible states here
 | # | State | 
@@ -63,7 +63,7 @@ These steps were undertaken by a settler when performing the [EnterAirlock](http
 
 > Note that [r5352](https://github.com/mars-sim/mars-sim/commit/2fb626c649b319865f1f8f757d4abb736126dd00) replaced the old 5 task phases with the above 8 new task phases. 
 
-[r5375](https://github.com/mars-sim/mars-sim/commit/fd01d1b0dcad38fbda91c31c9b115bcb5ea43a5c) automated the locking / unlocking of inner / outer door and reduced the number of task phases in both ingress and egress.
+[r5375](https://github.com/mars-sim/mars-sim/commit/fd01d1b0dcad38fbda91c31c9b115bcb5ea43a5c) automated the locking and unlocking of inner and outer door and reduced the number of task phases in both ingress and egress.
 
 ### E. Zones 
 
@@ -78,16 +78,16 @@ Whether it's ingress or egress, there's a total of 5 zones that a person has to 
 | 4 | Outside Exterior Door | Outside the settlement or vehicle | 
 
 For egress, 
-A person first arrives 
-At zone 0, awaiting the interior door to open. 
+A person first arrives at an EVA airlock within the settlement.
+At zone 0, a person waits for the interior door to open. 
 At zone 1, a person waits to enter into one of the 4 chambers. 
 At zone 2, a person dons an EVA suit and fills up with resources.
 At zone 3, a person waits for the Exterior Door to open.
 At zone 4, a person is officially on the surface of Mars. 
 
 For Ingress, 
-A person first arrives 
-At zone 4, awaiting the exterior door to open. 
+A person first arrives right outside an EVA airlock.
+At zone 4, a person waits for the exterior door to open. 
 At zone 3, a person waits to enter into one of the 4 chambers. 
 At zone 2, a person doff an EVA suit and empty its resources.
 At zone 1, a person waits for the Interior Door to open.
@@ -99,26 +99,26 @@ Q : Operationally speaking, when should a chamber be re-pressurized during an EV
 
 A : It's not needed until someone who is at Task Phase 5 "Pressurize the Chamber" of an EVA ingress. 
 
-It will cause the chamber pressure to be equalized to that of the settlement so that he/she may walk out of the airlock building onto the settlement interior. 
+This would cause the pressure of the chamber to be equalized to that of the settlement so that he may proceed with doffing the EVA suit.
 
 ### G. Airlock Operator
 
-Since we have 4 possible airlock states, we need to designate a person in charge of the airlock state change.
+Since we have 4 possible airlock states, we need to designate a person to be in charge of the airlock state change.
 
-This person is called the *airlock operator*. There can only be one person inside and outside of airlock to be assigned with this responsibility. 
+This person is designated as the *airlock operator*. There can only be one person who is within zone 0-4 to be assigned with this responsibility. 
 
-Intuitively, as a team lead, what he wants to do (namely, EVA egress or ingress) would directly affect the airlock's state.
+This operator is like a team leads. What he wants to do (whether he wants to do an EVA egress or ingress) cause the airlock's state to change.
 
-Say, he's doing EVA egress, the airlock will have to be pressurized before he and his team can walk in.
+If he's doing EVA egress, the airlock will have to be pressurized before he and his team can walk inside.
 
-Later on, after he has donned on the EVA suit, the airlock will need to be depressurized in such a way that he and his team can step out onto the surface of Mars.
+Later on, after he has donned on the EVA suit, he will direct the airlock to be depressurized so that his team can step out onto the surface of Mars.
 
-Right now, as of build 5678, we use the following code snippet to signify that someone is interesting in *activating* the airlock, as seen in the `requestEgress()` in `ExitAirlock`
+As of build 5678, we use the following code snippet to signify that someone is interesting in *activating* the airlock, as seen in the `requestEgress()` in `ExitAirlock`
 
 ```
 			if (!airlock.isActivated()) {
-				// Only the airlock operator may activate the airlock
-				airlock.setActivated(true);
+			    // Only the airlock operator may activate the airlock
+			    airlock.setActivated(true);
 			}
 ```
 
@@ -177,7 +177,7 @@ In the end of the `requestEgress()` in `ExitAirlock`, the person who has been el
 
 So the operator will call `setPhase(PRESSURIZE_CHAMBER)` to go to the next Task Phase in the next cycle.
 
-In `pressurizeChamber()` method in `ExitAirlock`, he will proceed with the pressurization.
+In `pressurizeChamber()` method in `ExitAirlock`, he will authorize the airlock's timePassing() to proceed with the pressurization.
 
 Note that other team members who are with him in the airlock will NOT need to go to `PRESSURIZE_CHAMBER` TaskPhase.
 
@@ -200,4 +200,17 @@ When the chamber has been pressurized and ready, they will step into the `ENTER_
 ```
 
 Feel free to add to the idea of modeling the airlock operation.
+
+In some pre-3.4.0 commits, we further refine the airlock operation.
+
+In build [6994](https://github.com/mars-sim/mars-sim/commit/8671314c9486705ed5324fcc571cecedb5e55147), we consider the situation as follows : 
+
+1. If other occupants have done at least half the prebreathing, then it's difficult for a new occupant to show up and enter the chamber and start donning the EVA suit and be able to catch up or sync up with the activities of earlier occupants.
+
+2. In this case, this person will walk away and cancel his current task and be free to do other things. 
+
+In future, a standard daily EVA schedule would be created for normal EVA operations, instead of having impromptus EVA operation all the time. 
+
+This will effectively prevent the occasional conflicts of using the chambers, especially when ingress and egress happen at the same time and the right airlock state can be difficult to be determined. 
+
 
