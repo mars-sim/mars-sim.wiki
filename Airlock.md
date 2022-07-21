@@ -125,27 +125,27 @@ As of build 5678, we use the following code snippet to signify that someone is i
 Then in `Airlock`'s `timePassing()` below, one would check if an airlock operator has been elected : 
 ```
 	/**
-	 * Time passing for airlock. Check for unusual situations and deal with them.
+	 * Time passing for airlock. Checks for unusual situations and deal with them.
 	 * Called from the unit owning the airlock.
-	 * 
-	 * @param time amount of time (in millisols)
+	 *
+	 * @param pulse
 	 */
-	public void timePassing(double time) {
-		
+	public void timePassing(ClockPulse pulse) {
+
 		if (activated) {
+
+			double time = pulse.getElapsed();
 			
-			if (!occupantIDs.isEmpty() || !awaitingInnerDoor.isEmpty() || !awaitingOuterDoor.isEmpty()) {
-				// Create a new set of candidates
-				checkOperatorPool();
-				
-				if (!operatorPool.contains(operatorID) || operatorID.equals(Integer.valueOf(-1))) {					
-					// If no operator has been elected
-					electAnOperator();
-				}
-				else if (!occupantIDs.isEmpty() && !occupantIDs.contains(operatorID)) {
-					// Need to give the preference to those inside the chamber
-					electAnOperator();
-				}
+			if (transitioning) {
+				// Starts the air exchange and state transition
+				addTime(time);
+			}
+
+			if (pulse.isNewMSol()) {
+				// Check occupants
+				checkOccupantIDs();
+				// Check the airlock operator
+				checkOperator();
 			}
 		}
 	}
@@ -162,7 +162,7 @@ In the end of the `requestEgress()` in `ExitAirlock`, the person who has been el
 			// Only the airlock operator may activate the airlock
 			airlock.setActivated(true);
 		}
-				
+
 		if (airlock.isOperator(id)) {
 					
 			logger.log(person, Level.FINE, 4_000, "Ready to pressurize the chamber.");
@@ -203,7 +203,21 @@ Feel free to add to the idea of modeling the airlock operation.
 
 In some pre-3.4.0 commits, we further refine the airlock operation.
 
-In build [6994](https://github.com/mars-sim/mars-sim/commit/8671314c9486705ed5324fcc571cecedb5e55147), we consider the situation as follows : 
+In pressurizeChamber() phase, the operator who has the ExitAirlock task would need to allow the airlock to be transitioning its state, thus calling airlock.setTransitioning(true) as follows : 
+
+```
+			if (!airlock.isActivated()) {
+				// Only the airlock operator may activate the airlock
+				airlock.setActivated(true);
+			}
+			
+			if (airlock.isOperator(id)) {
+				// Command the airlock state to be transitioned to "pressurized"
+				airlock.setTransitioning(true);	
+			}
+```
+
+Also, in build [6994](https://github.com/mars-sim/mars-sim/commit/8671314c9486705ed5324fcc571cecedb5e55147), we consider the situation as follows : 
 
 1. If other occupants have done at least half the prebreathing, then it's difficult for a new occupant to show up and enter the chamber and start donning the EVA suit and be able to catch up or sync up with the activities of earlier occupants.
 
