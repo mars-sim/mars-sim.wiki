@@ -1,7 +1,7 @@
 # Attributes
-`Revised : 21 Oct 2018`
+`Revised : 17 Sep 2022`
 
-Each person has a score on each of the following 14 Natural Attributes : 
+Each person has a score on each of the following 15 Natural Attributes : 
 
 | Natural Attributes |
 | --- |
@@ -11,6 +11,7 @@ Each person has a score on each of the following 14 Natural Attributes :
 | Attractiveness |
 | Courage |
 | Conversation |
+| Creativity |
 | Emotional Stability |
 | Endurance |
 | Experience Aptitude |
@@ -20,11 +21,11 @@ Each person has a score on each of the following 14 Natural Attributes :
 | Stress Resilience | 
 | Teaching | 
 
-The attributes affects the likelihood of a person being picked and placed into some leadership roles such as the Commander, Sub-Commander, Mayor, and the Chiefs.
+Some attributes affect the likelihood of a person being picked and placed into some leadership roles such as the Commander, Sub-Commander, Mayor, and the Chiefs.
 
-It also directly influences the capability of a person to be able to handle a job or be given a job needed by the settlement.
+Some directly influence the capability of a person to be able to handle a job or be given a job needed by the settlement.
 
-On the other hand, a robot has a score on each of the following 6 Attributes : 
+Similarly, a robot is endowed with the following 6 Attributes : 
 
 | Robotic Attributes |
 | --- |
