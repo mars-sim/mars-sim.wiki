@@ -1,9 +1,9 @@
 # EVA Suit
-`Revised : 25 Aug 2020`
+`Revised : 17 Sep 2022`
 
-### Components
+### Parts
 
-An `EVA suit` consists of the following 12 components:
+An `EVA suit` consists of the following 12 part components:
 
 | Parts |
 | --- |
@@ -42,7 +42,8 @@ Players may choose to speed up the production of these EVA related parts as seen
 | Level | Pressure in kPa| Mass in kg |
 | --- | --- | --- |
 | Full Tank of O<sub>2</sub> | 66.62 | 1 |
-| (Target) Nominal O<sub>2</sub> | 20.7 | 0.3107 |
+| Target O<sub>2</sub> | 20.7 | 0.3107 |
+| Nominal O<sub>2</sub> | 17 | 0.2552 |
 | Minimum O<sub>2</sub> | 11.94 | 0.1792 |
 
 In a 3.9 liter system, 1 kg of O<sub>2</sub> can create 66.62 kPa partial pressure.
