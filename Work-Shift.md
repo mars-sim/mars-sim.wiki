@@ -1,28 +1,36 @@
+
 # Work Shift
-`Revised 26 Dec 2018`
+`Revised 27 Nov 2022`
 
 Work Shift affects *when* a task can be done by a person. 
+A Person belongs to a single Shift; that Shift can be On or Off Duty according to the time. A Person can also override the Shift assignment by being OnCall for a Mission or On Leave. Both of these states means the Person does not react to the normal On/Off Duty changes.
 
-Work Shift is tightly coupled with the concept of [Meta Tasks](https://github.com/mars-sim/mars-sim/wiki/Tasks#meta-tasks) as a Meta Task is simply a class that set up preconditions and filters when judging the likelihood of selecting its corresponding Task.
+The work status heavily influences the [Meta Tasks](https://github.com/mars-sim/mars-sim/wiki/Tasks#meta-tasks) that are on offer to a Person to decide their next work Task.
 
-| Categories of Tasks |
-| --- |
-| Work Hour Tasks |
-| Non-work Hour Tasks |
-| Any Hour Tasks |
-
-During the duty hours, a person may perform either **Work Hour Tasks** or **Any Hour Tasks**
-
-During his off-work hours, A person may perform either **Non-Work Hour Tasks** or **Any Hour Tasks**
-
-| Population  | Type of Work Shifts |
+| Categories of Tasks | Shift State |
 | --- | --- |
-| <= 4 | A , B , On-Call |
-| > 4  | X , Y , Z , On-Call |
+| Work Hour Tasks | On Duty |
+| Non-work Hour Tasks | Off Duty or On Leave |
+| Any Hour Tasks | On Call |
 
-For a small settlement with population or 4 or less, each sol is divided into Work Shift `A` and `B`. Each shift lasts for 500 millisols.
+Shifts are defined by a ShiftPattern configuration item; each Settlement has a single pattern assigned. The pattern defines:
 
-For more settlement with population more than 4, the time for each shift is reduced. Each sol is divided into Work Shift `X`, `Y` and `Z`. Each shift lasts for 500 millisols.
+ - The number of Shifts
+ - How often a selection of the Workers change shifts
+ - How many workers can change a Shift each cycle
+ 
+ When a Person is selected to change Shift; they are given a Sol On Leave to adjust to the changing times. Each Shift defines:
+ 
+ - Start and End time of the Shift; the duration can varying between Shift in the same pattern
+ - Target percentage of the workers that should be on this Shift
 
-If a person signs up for a mission, he will be put into the `On-Call` work Shift.
+The Shift Managers uses the target percentage to randomly allocate Persons to an appropriate Shift. The Shift Manager also adjusts the time of the Shift to be aligned with the rotation of the Sun; hence a *Night* shift still occurs during the night time no matter where the Settlement is around the globe.
+
+Extra Shift Patterns can be defined but those available by default are:
+| Name | Number of Shifts  | Change Rotation (Sols) | Description | 
+|--|--|--|--|
+|Standard 3 Shift | 3 | 2 | 3 Shift of near equal duration
+|Standard 2 Shift | 2 | 4 | 2 equal Shifts
+|Skeleton Night Shift | 2 | 2 | Small staffed night shift
+| Long 3 Shift | 3 | 4 | Short Night Shift & 2 long, overlapping Day shifts
 
