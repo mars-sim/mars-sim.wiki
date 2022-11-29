@@ -1,5 +1,5 @@
 ## Timekeeping 
-`Revised : 19 Jul 2022`
+`Revised : 28 Nov 2022`
 
 We have come a long way from having ambitions to send humans to Mars. 
 
@@ -7,7 +7,7 @@ In preparing for humanity to one day settling on Mars and begins a whole new way
 
 ### A. Year Zero
 
-One basic question is that what day and time on Earth a future colonist should declare as the **Year 0** on Mars.
+One basic question is that what day and time on Earth a future colonist should declare as the **Year 1** on Mars.
 
 While the Planetary Society's [Mars' Calendar](http://planetary.org/explore/space-topics/mars/mars-calendar.html) considers `April 11, 1955` as the prime candidate, [Shaun Moss](https://marscalendar.com/epoch) of the Mars Society and Peter Kokh of the Moon Society proposed that `March 12, 1609` be the most fitting one. 
 
