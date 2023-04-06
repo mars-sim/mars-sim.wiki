@@ -59,6 +59,7 @@ a simulation of future human settlement of Mars.
 1. [[Coding Recommendations|Coding Recommendations]]
 1. [[Configuring XML Files|Configuring XML Files]] 
 1. [[Development Environment|Development Environment]]
+1. [[Release Procedure|Release Procedure]]
 1. [[Inline Help|Inline Help]]
 1. [[Miscellaneous|Miscellaneous]]
 1. [[SVG Graphics|SVG Graphics]]
