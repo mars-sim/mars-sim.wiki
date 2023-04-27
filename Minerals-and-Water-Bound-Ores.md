@@ -1,5 +1,5 @@
 # Minerals and Water-Bound Ores
-`Revised : 14 Jul 2022`
+`Revised : 27 Apr 2023`
 
 ![Hellas Basin Area - an impact that accumulated various mineral deposits as this area was being cooled](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Hellas_basin_topo.jpg/360px-Hellas_basin_topo.jpg)
 
@@ -116,7 +116,7 @@ Read this phys.org [article](https://phys.org/news/2021-05-mid-latitude-glaciers
 
 The player may create an `Regolith Prospecting` Mission to collect these 3 types of regoliths that have various ore contents in them.
 
-In summary,
+## C. Summary
 
 | Type of Mission | Resources | 
 | --- | --- |
@@ -126,3 +126,8 @@ In summary,
 | Ice Prospecting | Ice |
 
 Feel free to comment and provide feedback on threads [1](https://github.com/mars-sim/mars-sim/issues/154) [2](https://github.com/mars-sim/mars-sim/issues/234) for on-going discussions on how various minerals and water may be extracted on Mars.
+
+## D. References
+
+1. See this informed discussion of [Mars' Missing Water](https://www.physicsforums.com/threads/mars-missing-water.1001693/) at
+PhysicsForum.
