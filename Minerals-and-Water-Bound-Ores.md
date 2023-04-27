@@ -129,5 +129,6 @@ Feel free to comment and provide feedback on threads [1](https://github.com/mars
 
 ## D. References
 
-1. See this informed discussion of [Mars' Missing Water](https://www.physicsforums.com/threads/mars-missing-water.1001693/) at
-PhysicsForum.
+1. [Mars' Missing Water](https://www.physicsforums.com/threads/mars-missing-water.1001693/) at PhysicsForum.
+
+2. [The Lowlands of Mars](http://planetary-mechanics.com/2017/09/17/the-lowlands-of-mars/)
