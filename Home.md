@@ -1,5 +1,5 @@
 # Mars Simulation Project Wiki Home
-`Revised : 14 Jul 2022`
+`Revised : 30 Apr 2023`
 
 This is the Wiki home page for the Mars Simulation Project, a free software Java project to create
 a simulation of future human settlement of Mars.
@@ -8,13 +8,25 @@ a simulation of future human settlement of Mars.
 
 1. [[FAQ (Frequently Asked Questions)|Frequently Asked Questions]]
 1. [[Good to Know|Good to Know]]
-1. [[Remote Console Connection|Remote Console Connection]] - how to run in true headless mode
 1. [[Mars Net Console|Mars Net Console]] - how to use the console to interact with the simulation
-1. [[Roadmap|Roadmap]]
+1. [[Remote Console Connection|Remote Console Connection]] - how to run in true headless mode
 1. [[Simulation and Modeling|Simulation and Modeling]]
 1. [[Sound and Music|Sound and Music]] - how to set up background music and sound
 
+### B. Project Development
+
+1. [[Coding Recommendations|Coding Recommendations]]
+1. [[Configuring XML Files|Configuring XML Files]] 
+1. [[Development Environment|Development Environment]]
+1. [[Inline Help|Inline Help]]
+1. [[Miscellaneous|Miscellaneous]]
+1. [[Release Procedure|Release Procedure]]
+1. [[SVG Graphics|SVG Graphics]]
+1. [[Translation|Translation]]
+1. [[UML Diagrams|UML Diagrams]]
+
 ### B. Core Concepts
+
 1. [[Airlock|Airlock]] - how to model operationally the ingress from an EVA and egress for an EVA 
 1. [[Atmosphere|Atmosphere]] - how to model interior atmospheric environment in settlements, rovers and EVA suits 
 1. [[Attributes|Attributes]] - The natural attributes of a person and the robotic attributes of a robot
@@ -50,21 +62,10 @@ a simulation of future human settlement of Mars.
 1. [[Tasks|Tasks]] - What to do on Mars
 1. [[Timekeeping |Timekeeping ]] - Timekeeping on Mars. The Design of Mars Calendar
 1. [[Vehicles|Vehicles]] - Vehicles on Mars 
+1. [[Water Ice|Water Ice]] - Finding shallow underground water ice for the 1st human settlement
 1. [[Weather|Weather]] - Simulate weather effects
 1. [[Work Shift|Work Shift]] - Work Schedule for duty work hours and off-duty hours
 
-
-### C. Project Development
-
-1. [[Coding Recommendations|Coding Recommendations]]
-1. [[Configuring XML Files|Configuring XML Files]] 
-1. [[Development Environment|Development Environment]]
-1. [[Release Procedure|Release Procedure]]
-1. [[Inline Help|Inline Help]]
-1. [[Miscellaneous|Miscellaneous]]
-1. [[SVG Graphics|SVG Graphics]]
-1. [[Translation|Translation]]
-1. [[UML Diagrams|UML Diagrams]]
 
 ### D. New Proposals (to be implemented in future)
 
@@ -81,7 +82,9 @@ a simulation of future human settlement of Mars.
 1. [[Roads|Roads]]
 1. [[Settler Lifecycle|Settler Lifecycle]]
 1. [[Supply Depot|Supply Depot]]
-1. [[Other Ideas|Other Ideas]]
 
+### D. Conclusions
+1. [[Other Ideas|Other Ideas]]
+1. [[Roadmap|Roadmap]]
 
 > NOTE : you may click directly on a wiki page listed alphabetically on the right panel.
