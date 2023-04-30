@@ -7,11 +7,14 @@ This rainbow-colored map shows possible underground water ice on Mars. Cool colo
 
 Sprawling black zones on the map represent areas where a landing spacecraft would sink into fine dust. 
 
-The outlined box represents the ideal region to send astronauts for them to be able to dig up water ice.
+This subterranean ice sheet is near in the southern region of Arcadia Planitia, a smooth plain located in Martian northern lowlands. The terrain features are indicative of glaciers and glacial activity.
 
-This possible sub-surface ice sheet is near in the southern region of Arcadia Planitia, a smooth plain located in Martian northern lowlands. The terrain shows signs of glaciers and glacial activity in the past.
+In addition to being the ideal region to send astronauts to dig up water ice, these frozen resources could be useful for scientific research, especially if it is *massive ice*, the type of stratified ice that forms in glaciers. 
 
-The map was created by combining data from multiple NASA orbiters, including the Mars Reconnaissance Orbiter and its Mars Climate Sounder instrument; Mars Odyssey and its Thermal Emission Imaging System; and the Mars Global Surveyor.
+That's because *massive ice* is sort of a layered record of a planet’s climate, and would capture the past climactic patterns on Mars. This would give researchers access to some crucial datapoints - a planet having an atmosphere, with a water cycle, but without an ocean.
+
+Looking at the evolution of Mar's climatic past may also helps scientists benchmark Earth's own climate model.
+
 
 ## References : 
 
