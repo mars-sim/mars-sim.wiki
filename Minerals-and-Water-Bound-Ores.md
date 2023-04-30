@@ -17,7 +17,7 @@ The difference of elevation between these two hemispheres is between 1 to 3 km. 
 
 It's the Southern hemisphere is heavily cratered, even if craters exist in the lowlands. 
 
-It has been proposed that these lowlands[^1] could result from a single, giant impact.
+It has been proposed that these lowlands[<sup>1</sup>](#1) could result from a single, giant impact.
 
 Regardless, studies have shown that the abundance of volcanic features together with widespread cratering are strong evidence for a variety of ores that will benefit future human settlements.
 
@@ -64,7 +64,7 @@ Then it will create a list of coordinates where certain mineral groups or [miner
 
 ## B. Ore Deposits
 
-In mars-sim, there are 6 types of ores[^2] that can be recovered from regolith :
+In mars-sim, there are 6 types of ores[<sup>2</sup>](#2) that can be recovered from regolith :
 
 | Ore Deposits |
 | --- |
@@ -77,7 +77,7 @@ In mars-sim, there are 6 types of ores[^2] that can be recovered from regolith :
 
 ### Q2 : how do you derive water from regolith ? 
 
-mars-sim offers a simple model of how these regolith-derived ores are water-bound, based on the 3 reference cases from a 2015 NASA's Mars Water ISRU Study[^2] as follows : 
+mars-sim offers a simple model of how these regolith-derived ores are water-bound, based on the 3 reference cases from a 2015 NASA's Mars Water ISRU Study[<sup>3</sup>](#3) as follows : 
 
 | NASA Reference Case | mars-sim name | Deposit Type |
 | --- | --- | --- |
@@ -120,7 +120,7 @@ However, the poly-hydrated sulfate minerals or phyllo-silicate are also consider
 
 The solar wind driven removal of water from Mars can only explain a portion of the water thought to have once existed there.
 
-One proposal is that much water is tied up in hydrated minerals[^4] in rock of the crust.
+One proposal is that much water is tied up in hydrated minerals[<sup>4</sup>](#4) in rock of the crust.
 
 > Note: see this recent [commit](https://github.com/mars-sim/mars-sim/commit/489f7e4c5343a8ec0aeaf501bb254ba063c6eb90#comments) regarding the improved mineral modeling.
 
@@ -139,16 +139,16 @@ The player may create an `Regolith Prospecting` Mission to collect these 3 types
 | Mining | 10 types of Mineral Concentrations |
 | Ice Prospecting | Ice |
 
-Feel free to comment and provide feedback on threads [1](https://github.com/mars-sim/mars-sim/issues/154) [2](https://github.com/mars-sim/mars-sim/issues/234) for on-going discussions on how various minerals and water may be extracted on Mars.
+Feel free to comment and provide feedback on threads [1](https://github.com/mars-sim/mars-sim/issues/154), [2](https://github.com/mars-sim/mars-sim/issues/234) for on-going discussions on how various minerals and water may be extracted on Mars.
 
 ## D. References
 
-[^1]. [The Lowlands of Mars](http://planetary-mechanics.com/2017/09/17/the-lowlands-of-mars/)
+1. <a class="anchor" id="1">[The Lowlands of Mars](http://planetary-mechanics.com/2017/09/17/the-lowlands-of-mars/)</a>.
 
-[^2]. [Ore Resources on Mars](https://en.wikipedia.org/wiki/Ore_resources_on_Mars) on Wikipedia.
+2. <a class="anchor" id="2">[Ore Resources on Mars](https://en.wikipedia.org/wiki/Ore_resources_on_Mars) on Wikipedia</a>.
 
-[^3]. [2015 NASA's Mars Water ISRU Study](https://www.researchgate.net/publication/301614744_Mars_Water_In-Situ_Resource_Utilization_ISRU_Planning_M-WIP_Study)
+3. <a class="anchor" id="3">[2015 NASA's Mars Water ISRU Study](https://www.researchgate.net/publication/301614744_Mars_Water_In-Situ_Resource_Utilization_ISRU_Planning_M-WIP_Study)</a>.
 
-[^4]. [Mars' Missing Water](https://www.physicsforums.com/threads/mars-missing-water.1001693/) at PhysicsForum.
+4. <a class="anchor" id="4"> [Mars' Missing Water](https://www.physicsforums.com/threads/mars-missing-water.1001693/) at PhysicsForum</a>.
 
 
