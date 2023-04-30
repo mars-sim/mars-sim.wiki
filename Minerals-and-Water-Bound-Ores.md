@@ -78,6 +78,8 @@ mars-sim offers a simple model of how these regolith-derived ores are water-boun
 | Case C | regolith-c | Clay - Phyllo-silicate minerals|
 | Case D | regolith-d | Typical Regolith |
 
+![This pictures shows how regolith is related to basalt on Mars](https://github.com/mars-sim/mars-sim.github.io/blob/9fd3c6555d89670995f091f0f38c809a701842ff/images/basalt%20regolith.jpg)
+
 We speculate that `grey water` may be extracted from these mineral deposits (percentage varies in each case).
 
 Case A is primarily water, containing minimal amount of minerals.
