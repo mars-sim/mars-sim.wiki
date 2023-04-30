@@ -7,11 +7,19 @@
 
 Will Mars be the next frontier for planetary mining ? 
 
-Mars contain ores useful for colonists. In the long term, the success of the colony will heavily depends on how well they make use of in-situ resources. 
+Mars contain ores useful for colonists. In long run, the success of the colony heavily depends on how well human make use of in-situ resources. 
 
-Studies have shown that the abundance of volcanic features together with widespread cratering are strong evidence for a variety of ores.
+The topography of Mars can be roughly divided into the Northern and the Southern hemispheres. 
 
-> Note: read [this](https://en.wikipedia.org/wiki/Ore_resources_on_Mars) on wikipedia.
+The Northern one is about one third of the surface and mainly consists of plains, while the Southern one is made of mountains. 
+
+The difference of elevation between these two hemispheres is between 1 to 3 km. Another difference is the fact that the Southern hemisphere is heavily cratered, even if craters exist in the lowlands. 
+
+It's the Southern hemisphere is heavily cratered, even if craters exist in the lowlands. 
+
+It has been proposed that these lowlands[^1] could result from a single, giant impact.
+
+Regardless, studies have shown that the abundance of volcanic features together with widespread cratering are strong evidence for a variety of ores that will benefit future human settlements.
 
 ## A. Mineral Concentrations 
 
@@ -56,7 +64,7 @@ Then it will create a list of coordinates where certain mineral groups or [miner
 
 ## B. Ore Deposits
 
-In mars-sim, there are 6 types of ores that can be recovered from regolith :
+In mars-sim, there are 6 types of ores[^2] that can be recovered from regolith :
 
 | Ore Deposits |
 | --- |
@@ -69,7 +77,7 @@ In mars-sim, there are 6 types of ores that can be recovered from regolith :
 
 ### Q2 : how do you derive water from regolith ? 
 
-mars-sim offers a simple model of how these regolith-derived ores are water-bound, based on the 3 reference cases from a 2015 **NASA's Mars Water ISRU Study** as follows : 
+mars-sim offers a simple model of how these regolith-derived ores are water-bound, based on the 3 reference cases from a 2015 NASA's Mars Water ISRU Study[^2] as follows : 
 
 | NASA Reference Case | mars-sim name | Deposit Type |
 | --- | --- | --- |
@@ -110,9 +118,13 @@ No doubt, digging up granular ice is still the best way of acquiring water.
 
 However, the poly-hydrated sulfate minerals or phyllo-silicate are also considered water resources and the prime candidate minerals for the extraction of water. 
 
+The solar wind driven removal of water from Mars can only explain a portion of the water thought to have once existed there.
+
+One proposal is that much water is tied up in hydrated minerals[^4] in rock of the crust.
+
 > Note: see this recent [commit](https://github.com/mars-sim/mars-sim/commit/489f7e4c5343a8ec0aeaf501bb254ba063c6eb90#comments) regarding the improved mineral modeling.
 
-Read this phys.org [article](https://phys.org/news/2021-05-mid-latitude-glaciers-mars-human-explorers.html) regarding how to locate the sub-surface ice sheet near in the southern region of Arcadia Planitia that shows signs of glaciers and glacial activity.
+[Water Ice](https://github.com/mars-sim/mars-sim/wiki/Water-Ice) wiki will focus on the discussing the rationale of understanding where to find this shallow underground water deposit that will greatly aid initial human settlements. 
 
 ### Q3 : how do you collect these 3 special types of regoliths ? 
 
@@ -131,6 +143,12 @@ Feel free to comment and provide feedback on threads [1](https://github.com/mars
 
 ## D. References
 
-1. [Mars' Missing Water](https://www.physicsforums.com/threads/mars-missing-water.1001693/) at PhysicsForum.
+[^1]. [The Lowlands of Mars](http://planetary-mechanics.com/2017/09/17/the-lowlands-of-mars/)
 
-2. [The Lowlands of Mars](http://planetary-mechanics.com/2017/09/17/the-lowlands-of-mars/)
+[^2]. [Ore Resources on Mars](https://en.wikipedia.org/wiki/Ore_resources_on_Mars) on Wikipedia.
+
+[^3]. [2015 NASA's Mars Water ISRU Study](https://www.researchgate.net/publication/301614744_Mars_Water_In-Situ_Resource_Utilization_ISRU_Planning_M-WIP_Study)
+
+[^4]. [Mars' Missing Water](https://www.physicsforums.com/threads/mars-missing-water.1001693/) at PhysicsForum.
+
+
