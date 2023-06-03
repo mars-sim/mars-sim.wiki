@@ -3,7 +3,7 @@
 
 In mars-sim, a person may have a *country of origin* from any one of the 30 countries as it is expected that the first wave of colonization of Mars will be fueled by nation states that are able to sponsor such an undertaking.
 
-Starting v3.4.0, there is a total of 10 possible sponsors that may fund a settlement on Mars: 7 countries, 1 bloc, 1 grassroot non-profit organization, and 1 private company as follows : 
+In v3.6.0, there is a total of 11 possible sponsors that may fund a settlement on Mars: 9 space agencies, 30 countries, 1 bloc, 1 grassroot non-profit organization, and 1 private company as follows : 
 
 | Country | Space Agency |
 | --- | --- |
