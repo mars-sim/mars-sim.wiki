@@ -1,12 +1,13 @@
 # Countries
-`Revised : 16 Jul 2022`
+`Revised : 3 June 2023`
 
-In mars-sim, a person may have a *country of origin* from any one of the 29 countries as it is expected that the first wave of colonization of Mars will be fueled by nation states that are able to sponsor such an undertaking.
+In mars-sim, a person may have a *country of origin* from any one of the 30 countries as it is expected that the first wave of colonization of Mars will be fueled by nation states that are able to sponsor such an undertaking.
 
 Starting v3.4.0, there is a total of 10 possible sponsors that may fund a settlement on Mars: 7 countries, 1 bloc, 1 grassroot non-profit organization, and 1 private company as follows : 
 
 | Country | Space Agency |
 | --- | --- |
+| Brazil | Agencia Espacial Brasileira (AEB) |
 | China | China National Space Administration (CNSA) |
 | Canada | Canadian Space Agency (CSA) |
 | European Union* | European Space Agency (ESA)* |
@@ -18,7 +19,7 @@ Starting v3.4.0, there is a total of 10 possible sponsors that may fund a settle
 | Any | Mars Society (MS) |
 | Any | Space Exploration Technologies Corporation (SpaceX) |
 
-> Note 1 : ESA consists of 22 member nations who are funding the space development effort. 
+> Note 1 : ESA consists of 22 member nations funding space development effort. 
 > Note 2 : Both Mars Society and SpaceX accept settlers from any countries.
 
 | European Country | 
