@@ -1,16 +1,55 @@
 ## Roadmap
 
-`Revised : 19 Sep 2019`
+`Revised : 29 June 2023`
 
 > Note: this road map is NOT set in stone and is subject to change throughout the development.
 
-### A. Current Release 
+### A. In-work
 
-#### v3.1.0  (still in-work)
-* v3.1.0-b1 released in 2018-07-30 
-* Skips v3.08 and incorporates all of its proposed features into v3.1.0
+#### v3.6.0
+* Higher resolution surface map.
 
-#### v3.08 (incorporated into v3.1.0)
+### B. Future Releases
+
+#### v3.7.0
+* Graphical placement of construction projects in mission creation wizard.
+
+#### v3.8.0 
+* Relationships among settlements and Moon colonies.
+
+#### v3.9.0
+* Models communication channels such as radio, email, etc.
+
+#### v3.91.0
+* People returning to Earth.
+
+#### v3.92.0
+* Settlement template designer tool (external to the app?)
+
+#### v3.93.0
+* full settler life cycle (pregnancy, birth, childhood, aging, death)
+
+#### v3.94.0
+* dynamic mapping tools
+
+#### v3.95.0
+* Better command control and mission planning at settlement.
+
+#### v3.96.0
+* Dynamic help information
+
+
+### C. Past Releases
+
+#### v3.5.0
+
+#### v3.4.0
+
+#### v3.3.0
+
+#### v3.2.0  
+
+#### v3.1.0
 * Leadership Hierarchy : 
   - creates an organizational structure or chain of command for each settlement
   - assigns each person a role type, in addition to the job of a person
@@ -36,35 +75,6 @@
 >   - Chat Box and Headless Console 
 >   - Quotation Popup
 >   - Dot Matrix News Ticker
-
-### B. Future Releases
-
-#### v3.2.0
-* Improves interpersonal relationship details (romantic/marriage/family relationships).
-* Graphical placement of construction projects in mission creation wizard.
-* Command control and mission planning at settlement.
-
-#### v3.3.0 
-* Relationships among settlements and with Earth entities.
-
-#### v3.4.0
-* Models communication channels such as radio, email, etc.
-
-#### v3.5.0
-* People returning to Earth.
-
-#### v3.6.0
-* Settlement template designer tool (external to the app?)
-
-#### v3.7.0
-* full settler life cycle (pregnancy, birth, childhood, aging, death)
-
-#### v3.8.0+
-* Better mapping tools
-* dynamic help information
-
-
-### C. Past Releases
 
 #### 01/17/2015 - Version 3.07
 * includes new activity spots in buildings and vehicles,
