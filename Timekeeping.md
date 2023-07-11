@@ -1,13 +1,15 @@
 ## Timekeeping 
-`Revised : 28 Nov 2022`
+`Revised : 10 Jul 2023`
 
-We have come a long way from having ambitions to send humans to Mars. 
+We have come a long way from observing mars to having ambitions to send humans to Mars. 
 
-In preparing for humanity to one day settling on Mars and begins a whole new way of life, it is conceivable that a brand new calendar be created to cope with the change of time and seasons for this unique planet. [Discussions](http://ops-alaska.com/time/) on how to keep track of time on Mars are numerous on the internet.
+In preparing for humanity to one day settling on Mars and begins a whole new way of life, it is conceivable that a brand new calendar be created to cope with the change of time and seasons when living in this unique planet. 
+
+Interestingly, [discussions](http://ops-alaska.com/time/) on how to keep track of time on Mars are numerous on the internet.
 
 ### A. Year Zero
 
-One basic question is that what day and time on Earth a future colonist should declare as the **Year 1** on Mars.
+One basic question is that what day and time on Earth a future colonist should declare as the **Year 0** on Mars.
 
 While the Planetary Society's [Mars' Calendar](http://planetary.org/explore/space-topics/mars/mars-calendar.html) considers `April 11, 1955` as the prime candidate, [Shaun Moss](https://marscalendar.com/epoch) of the Mars Society and Peter Kokh of the Moon Society proposed that `March 12, 1609` be the most fitting one. 
 
@@ -21,7 +23,7 @@ This is a convenient designation since `Ls` does the perfect job of defining the
 | --- | --- |
 | Year | Orbit |
 | Month | Month |
-| Week | Week |
+| Week | WeekSol |
 | Day | Sol |
 | Hour | Decasol  |
 | Minute | Centisol  |
@@ -86,7 +88,7 @@ The month names are based on Frans Blok's Rotterdam System.
 
 There are seven sols in a Martian week with the following week names:
 
-| Day of the week | Martian Weekday (1-Letter) | Earth Weekday 
+| Sol of the week | Martian Weeksol (1-Letter) | Earth Weekday 
 | --- | --- | --- |
 | 1 | Heliosol (H) | Sunday (S) |
 | 2 | Neriosol (N) | Monday (M) |
@@ -134,5 +136,7 @@ This system may create 24 divisions of time zones, each having a wide of 15 degr
 
 See [this](http://ops-alaska.com/time/index.htm) for a wealth of information regarding Martian Time.
 
-See also some interesting [stackexchange discussions](https://worldbuilding.stackexchange.com/questions/8728/what-would-a-martian-calendar-look-like).
+See also some interesting [StackExchange discussions](https://worldbuilding.stackexchange.com/questions/8728/what-would-a-martian-calendar-look-like).
+
+Feel free to chime in the discussion in this [thread](https://github.com/mars-sim/mars-sim/issues/941) with regard to how we may implement a time zone system in mars-sim.
  
