@@ -2,15 +2,13 @@
 `Revised : 25 Aug 2023`
 
 ## Overview
-The headless mode provides the ability for users to connect remote using any standard SSH client. 
+The headless mode provides the ability for users to connect to a simulation session remotely using any standard SSH client such as Putty (Windows), OpenSSH (Linux) or ConnectBot (Android); many others are available.
 
-Examples are Putty (Windows), OpenSSH (Linux) or ConnectBot (Android); many others are available.
-
-This route requires a username & password and then provides a text Console input matching that of the UI Console. Details [[Mars Net Console]].
+This route requires a username & password and then provides a text Console input matching that of the UI Console. See details at [[Mars Net Console]].
 
 The headless mode creates a default `admin` user with a generated password.
 
-This mode can support multiple concurrent session to the single simulation.
+This mode can support multiple concurrent sessions to the single simulation.
  
 ## Steps to start Headless for remote connection
 There are 2 common ways to start the headless for remote connection: 
@@ -25,11 +23,11 @@ Note: replace the version # with the one you're running.
 ### B. Docker
 The mars-sim headless is also available as a Docker image. It is assumed that Docker is already installed and running. Instructions on installing docker can be found at [Get Docker](https://docs.docker.com/get-docker/)
 
-The available pre-built images can be found at [Mars Sim Docker Repo]( https://github.com/mars-sim/mars-sim/pkgs/container/mars-sim%2Fmars-sim). This page also explains how to pull the image.
+Pre-built images can be found at [Mars Sim Docker Repo]( https://github.com/mars-sim/mars-sim/pkgs/container/mars-sim%2Fmars-sim). This page also explains how to pull the image.
 
 Follow these standard Docker steps:
 
-1. Pull the Docker image by selecting the desired version number. First time may take a while as no layers have been previously downloaded.
+1. Pull the Docker image by selecting the desired version number. For the first time, it may take a while as no layers have been previously downloaded.
 `docker pull ghcr.io/mars-sim/mars-sim/mars-sim:3.6.0`
 
 2. Run the Docker image with mapping the outbound port number.
@@ -73,7 +71,6 @@ image putty session. Note another host or username could be used.
 8. Disconnect at any time by executing the `exit` command. This stops the remote session but leaves the Simulation running remotely.
 
 ### Steps to Reconnect
-To reconnect:
 1. Run putty on the local machine
 2. Double click on the previously saved session, _MarsSim Local_ in this example.
 3. The password prompt will be displayed as above.
