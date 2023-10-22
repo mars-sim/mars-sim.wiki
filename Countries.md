@@ -1,11 +1,11 @@
 # Countries
-`Revised : 3 June 2023`
+`Revised : 22 Oct 2023`
 
-In mars-sim, a person may have a *country of origin* from any one of the 30 countries as it is expected that the first wave of colonization of Mars will be fueled by nation states that are able to sponsor such an undertaking.
+In mars-sim, a person may have a *country of origin* from any one of the 32 countries as it is expected that the first wave of colonization of Mars will be fueled by nation states that are able to sponsor such an undertaking.
 
-In v3.6.0, there is a total of 11 possible sponsors that may fund a settlement on Mars: 9 space agencies, 30 countries, 1 bloc, 1 grassroot non-profit organization, and 1 private company as follows : 
+In v3.7.0, there is a total of 13 possible sponsors that may fund a settlement on Mars: 9 space agencies, 2 corporations, 32 countries, 1 bloc, 1 grassroot non-profit organization, and 1 private company as follows : 
 
-| Country | Space Agency |
+| Country | Space Agency / Corporation|
 | --- | --- |
 | Brazil | Agencia Espacial Brasileira (AEB) |
 | China | China National Space Administration (CNSA) |
@@ -13,14 +13,17 @@ In v3.6.0, there is a total of 11 possible sponsors that may fund a settlement o
 | European Union* | European Space Agency (ESA)* |
 | India | Indian Space Research Organisation (ISRO) |
 | Japan | Japan Aerospace Exploration Agency (JAXA) |
-| South Korea | Korea Aerospace Research Institute (KARI) |
-| USA | National Aeronautics and Space Administration (NASA) |
 | Russia | Roscosmos (RKA) |
+| Saudi Arabia | Saudi Space Agency (SSA) |
+| South Korea | Korea Aerospace Research Institute (KARI) |
+| United Arab Emirates | United Arab Emirates Space Agency (UAESA) |
+| United States | National Aeronautics and Space Administration (NASA) |
 | Any | Mars Society (MS) |
-| Any | Space Exploration Technologies Corporation (SpaceX) |
+| United States | Space Exploration Technologies Corporation (SpaceX) |
+| United States | Blue Origin (BO) |
 
 > Note 1 : ESA consists of 22 member nations funding space development effort. 
-> Note 2 : Both Mars Society and SpaceX accept settlers from any countries.
+> Note 2 : Mars Society accept settlers from any countries.
 
 | European Country | 
 | --- |
@@ -37,7 +40,7 @@ In v3.6.0, there is a total of 11 possible sponsors that may fund a settlement o
 | Ireland |
 | Italy |
 | Luxembourg |
-| The Netherlands |
+| Netherlands |
 | Norway |		
 | Poland |
 | Portugal |
@@ -45,8 +48,12 @@ In v3.6.0, there is a total of 11 possible sponsors that may fund a settlement o
 | Spain |
 | Sweden |		
 | Switzerland** |
-| UK |	
+| United Kingdom |	
 			
 > **Note : Switzerland is NOT a EU country but is a member of ESA. 
+
+Each country has her own xml file. e.g. `country_china.xml` house the first and last naming convention, settlement and vehicle names of China.
+
+The mission agendas of each space agency or corporation are found in `governance.xml`.
 
 See this [article](http://blogs.esa.int/janwoerner/2019/03/03/future-of-europe-in-space/) in discussing how the institutional links between ESA and EU countries would work in building a coherent European space policy.
