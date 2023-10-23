@@ -52,8 +52,10 @@ In v3.7.0, there is a total of 13 possible sponsors that may fund a settlement o
 			
 > **Note : Switzerland is NOT a EU country but is a member of ESA. 
 
-Each country has her own xml file. e.g. `country_china.xml` house the first and last naming convention, settlement and vehicle names of China.
+There is a total of 30 settlement templates in mars-sim. Each nation has one or more settlement templates for defining the phase of the settlement. 
 
-The mission agendas of each space agency or corporation are found in `governance.xml`.
+Moreover, each country also has a xml file, such as `country_china.xml` that houses the first and last naming convention, common settlement and vehicle names, etc..
+
+The mission agenda, objective, findings and data right of each space agency or corporation are found in `governance.xml`.
 
 See this [article](http://blogs.esa.int/janwoerner/2019/03/03/future-of-europe-in-space/) in discussing how the institutional links between ESA and EU countries would work in building a coherent European space policy.
