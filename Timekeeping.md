@@ -134,8 +134,10 @@ We define one millisol of Mars to be 88.775244 seconds of Earth.
 
 Since one sol on Mars has 1000 millisols, it has 88775.244 Earth seconds.
 
+In contrast, a day on Earth has 86400 seconds (= 24 hrs * 60 min * 60 secs).
+
 > [!NOTE]
-> A sidereal day on Earth has 86164.0905 seconds.
+> A sidereal day on Earth has 86164.0905 seconds (or 23 hrs 56 mins)
 
 ### G. Martian Time Zone
 
