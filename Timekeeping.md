@@ -120,7 +120,7 @@ It's either in 3-digit millisol format without the decimals, e.g. from `000` to 
 
 Therefore, after putting the date and the time together with a colon separator in between, you will see `07-Adir-03:523.234`.
 
-As you may have guessed, the Martian timestamp is in the format of `orbit-month-sol:millisols`.
+As you may have guessed, the Martian timestamp is in the format of `orbit-month-sol_of_month:millisols`.
 
 [MarsClock](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/time/MarsClock.java) is the class that encapsulates the job of tracking time on Mars.
 
