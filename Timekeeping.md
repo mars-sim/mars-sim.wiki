@@ -1,5 +1,5 @@
 ## Timekeeping 
-`Revised : 10 Jul 2023`
+`Revised : 02 Nov 2023`
 
 We have come a long way from observing mars to having ambitions to send humans to Mars. 
 
@@ -11,11 +11,11 @@ Interestingly, [discussions](http://ops-alaska.com/time/) on how to keep track o
 
 One basic question is that what day and time on Earth a future colonist should declare as the **Year 0** on Mars.
 
-While the Planetary Society's [Mars' Calendar](http://planetary.org/explore/space-topics/mars/mars-calendar.html) considers `April 11, 1955` as the prime candidate, [Shaun Moss](https://marscalendar.com/epoch) of the Mars Society and Peter Kokh of the Moon Society proposed that `March 12, 1609` be the most fitting one. 
+While the Planetary Society's [Mars Calendar](https://www.planetary.org/articles/mars-calendar) considered `April 11, 1955` as the prime candidate, [Shaun Moss](https://marscalendar.com/epoch) of the Mars Society and Peter Kokh of the Moon Society proposed `March 12, 1609` be the most fitting date to begin counting. This epoch (at 12 March 1609, 19:06:20 UTC) is called the Telescopic Epoch.
 
-The advantage of having this date as **Year 0** was that it coincided with the `areocentric solar longitude (Ls)` at zero degree, i.e. Ls = 0°. It also bore the testament of the beginning of humankind's first love affairs with Mars with the invention of Galileo's telescope and his scientific observations circa 1609.
+On this particular date of 1609, the *areocentric solar longitude (Ls)* was at zero degree, i.e. Ls = 0°. Incidentally, the invention of Galileo's telescope and his scientific observations on Jupiter and Mars also began circa 1609 and bore the testament of the beginning of humankind's first love affairs with Mars. 
 
-This is a convenient designation since `Ls` does the perfect job of defining the seasons of Mars. From the point of view of the northern hemisphere, Ls is 0° at the vernal equinox (beginning of northern spring), 90° at summer solstice, 180° at autumnal equinox, and 270° at winter solstice. 
+Ls` is a convenient designation that does a perfect job of defining the seasons of Mars. From the point of view of the northern hemisphere, Ls is 0° at the vernal equinox (beginning of northern spring). It's 90° at summer solstice; 180° at autumnal equinox, and 270° at winter solstice. 
 
 ### B. Calendar Design
 
@@ -126,7 +126,18 @@ As you may have guessed, the Martian timestamp is in the format of `orbit-month-
 
 *msols* is simply the truncated or integer form of *millisols*. So, if the current millisol is 345.3, then the msol is 345.
 
-### F. Martian Time Zone
+### F. Time Conversion
+
+How would you convert 1 Earth second to that of millisols on Mars and vice versa ? 
+
+We define one millisol of Mars to be 88.775244 seconds of Earth.
+
+Since one sol on Mars has 1000 millisols, it has 88775.244 Earth seconds.
+
+> [!NOTE]
+> A sidereal day on Earth has 86164.0905 seconds.
+
+### G. Martian Time Zone
 
 How should we define Time Zones on Mars ? 
 
