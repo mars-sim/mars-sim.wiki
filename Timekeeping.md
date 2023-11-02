@@ -31,7 +31,7 @@ Ls` is a convenient designation that does a perfect job of defining the seasons 
 
 The Martian calendar used in mars-sim is a variant form of the [Utopian Calendar](https://marscalendar.com/background) for the Mars Society. It was based on Tom Gangale/Frans Blok's Darian Calendar.
 
-A day on Mars is called `sol`. One Martian year is referred to as an `orbit`. It is 668.5921 Martian sols long. 
+A day on Mars is called `sol`. One Martian year is referred to as an `orbit`. One orbit is ~668.5921 Martian sols long. 
 
 In mars-sim, an standard orbit has 668 sols. If it is a leap orbit, it has 669 sols. 
 
@@ -138,6 +138,10 @@ In contrast, a day on Earth has 86400 seconds (= 24 hrs * 60 min * 60 secs).
 
 > [!NOTE]
 > A sidereal day on Earth has 86164.0905 seconds (or 23 hrs 56 mins)
+
+One sol on Mars spans longer than one day on Earth. One sol is 39 minutes and 35 seconds.
+
+As previously stated, one non-leap Martian year (or orbit) has 668 sols (or 687 Earth days).
 
 ### G. Martian Time Zone
 
