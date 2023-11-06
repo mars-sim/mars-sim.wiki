@@ -1,5 +1,5 @@
 # Mars Simulation Project Wiki Home
-`Revised : 30 Apr 2023`
+`Revised : 05 Nov 2023`
 
 This is the Wiki home page for the Mars Simulation Project, a free software Java project to create
 a simulation of future human settlement of Mars.
@@ -25,7 +25,7 @@ a simulation of future human settlement of Mars.
 1. [[Translation|Translation]]
 1. [[UML Diagrams|UML Diagrams]]
 
-### B. Core Concepts
+### C. Core Concepts
 
 1. [[Airlock|Airlock]] - how to model operationally the ingress from an EVA and egress for an EVA 
 1. [[Atmosphere|Atmosphere]] - how to model interior atmospheric environment in settlements, rovers and EVA suits 
@@ -83,7 +83,7 @@ a simulation of future human settlement of Mars.
 1. [[Settler Lifecycle|Settler Lifecycle]]
 1. [[Supply Depot|Supply Depot]]
 
-### D. Conclusions
+### E. Conclusions
 1. [[Other Ideas|Other Ideas]]
 1. [[Roadmap|Roadmap]]
 
