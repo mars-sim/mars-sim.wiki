@@ -1,5 +1,5 @@
 ## Timekeeping 
-`Revised : 02 Nov 2023`
+`Revised : 09 Nov 2023`
 
 We have come a long way from observing mars to having ambitions to send humans to Mars. 
 
@@ -15,7 +15,9 @@ While the Planetary Society's [Mars Calendar](https://www.planetary.org/articles
 
 On this particular date of 1609, the *areocentric solar longitude (Ls)* was at zero degree, i.e. Ls = 0°. Incidentally, the invention of Galileo's telescope and his scientific observations on Jupiter and Mars also began circa 1609 and bore the testament of the beginning of humankind's first love affairs with Mars. 
 
-Ls` is a convenient designation that does a perfect job of defining the seasons of Mars. From the point of view of the northern hemisphere, Ls is 0° at the vernal equinox (beginning of northern spring). It's 90° at summer solstice; 180° at autumnal equinox, and 270° at winter solstice. 
+`Ls` is indeed a convenient designation that does a perfect job of defining the seasons of Mars. From the point of view of the northern hemisphere, Ls is 0° at the vernal equinox (beginning of northern spring). It's 90° at summer solstice; 180° at autumnal equinox, and 270° at winter solstice. 
+
+In mars-sim, we settle with designating **2028-08-17 15:23:13.740 UTC** as the epoch time, that is the beginning of the Sol 1 and Orbit 1. We use the formulae from Goddard's [Mars24 Sunclock — Time on Mars](https://www.giss.nasa.gov/tools/mars24/help/algorithm.html) site to numerically back compute the exact Martian time (from a given Earth date) that would result in having `Ls` as closest to zero as possible. 
 
 ### B. Calendar Design
 
