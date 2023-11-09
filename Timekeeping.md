@@ -27,9 +27,12 @@ In mars-sim, we settle with designating **2028-08-17 15:23:13.740 UTC** as our e
 | Month | Month |
 | Week | WeekSol |
 | Day | Sol |
-| Hour | Decasol  |
-| Minute | Centisol  |
-| Second | Millisol |
+| Hour | [Decasol]*  |
+| Minute | [Centisol]*  |
+| Second | [Millisol]** |
+
+> [!NOTE]
+> For *, see section E below. For **, see section F below.
 
 The Martian calendar used in mars-sim is a variant form of the [Utopian Calendar](https://marscalendar.com/background) for the Mars Society. It was based on Tom Gangale/Frans Blok's Darian Calendar.
 
@@ -134,16 +137,14 @@ How would you convert 1 Earth second to that of millisols on Mars and vice versa
 
 We define one millisol of Mars to be 88.775244 seconds of Earth.
 
+Currently, mars-sim does not use *decasol* (which is ~2.46 Earth hours) or *centisol* (which is ~14.8 Earth minutes) as units of time. 
+
 Since one sol on Mars has 1000 millisols, it has 88775.244 Earth seconds.
 
 In contrast, a day on Earth has 86400 seconds (= 24 hrs * 60 min * 60 secs).
 
 > [!NOTE]
-> A sidereal day on Earth has 86164.0905 seconds (or 23 hrs 56 mins)
-
-One sol on Mars spans longer than one day on Earth. One sol is 39 minutes and 35 seconds.
-
-As previously stated, one non-leap Martian year (or orbit) has 668 sols (or 687 Earth days).
+> A sidereal day on Earth has 86164.0905 seconds (or 23 hrs 56 mins). One sol on Mars spans longer than one day on Earth. One sol is 39 minutes and 35 seconds. As previously stated, one non-leap Martian year (or orbit) has 668 sols (or 687 Earth days).
 
 ### G. Martian Time Zone
 
