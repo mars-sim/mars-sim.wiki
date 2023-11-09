@@ -17,7 +17,7 @@ On this particular date of 1609, the *areocentric solar longitude (Ls)* was at z
 
 `Ls` is indeed a convenient designation that does a perfect job of defining the seasons of Mars. From the point of view of the northern hemisphere, Ls is 0° at the vernal equinox (beginning of northern spring). It's 90° at summer solstice; 180° at autumnal equinox, and 270° at winter solstice. 
 
-In mars-sim, we settle with designating **2028-08-17 15:23:13.740 UTC** as the epoch time, that is the beginning of the Sol 1 and Orbit 1. We use the formulae from Goddard's [Mars24 Sunclock — Time on Mars](https://www.giss.nasa.gov/tools/mars24/help/algorithm.html) site to numerically back compute the exact Martian time (from a given Earth date) that would result in having `Ls` as closest to zero as possible. 
+In mars-sim, we settle with designating **2028-08-17 15:23:13.740 UTC** as our epoch time from Earth's perspective, that is the beginning of each simulation session (starting as Sol 1 Orbit 1). Essentially, we use the formulae from Goddard's [Mars24 Sunclock — Time on Mars](https://www.giss.nasa.gov/tools/mars24/help/algorithm.html) site to numerically back compute the exact Earth time that would result in having a value of Mars `Ls` as closest to zero as possible. 
 
 ### B. Calendar Design
 
