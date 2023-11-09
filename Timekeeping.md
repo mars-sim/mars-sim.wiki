@@ -9,7 +9,7 @@ Interestingly, [discussions](http://ops-alaska.com/time/) on how to keep track o
 
 ### A. Year Zero
 
-One basic question is that what day and time on Earth a future colonist should declare as the **Year 0** on Mars.
+One basic question is that what day and time on Earth a future colonist would define as the **Year 0** (or Orbit 1) on Mars.
 
 While the Planetary Society's [Mars Calendar](https://www.planetary.org/articles/mars-calendar) considered `April 11, 1955` as the prime candidate, [Shaun Moss](https://marscalendar.com/epoch) of the Mars Society and Peter Kokh of the Moon Society proposed `March 12, 1609` be the most fitting date to begin counting. This epoch (at 12 March 1609, 19:06:20 UTC) is called the Telescopic Epoch.
 
