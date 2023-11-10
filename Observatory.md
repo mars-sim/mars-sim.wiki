@@ -18,7 +18,7 @@ The observatory has a research building function that allows a researcher to per
 
 Settlers may propose and write papers on astronomy topics. 
 
-In future, we may model how private grants be raised via foundation be gathered for funding special projects or erecting special buildings in mars-sim. See this [news](https://spacenews.com/40865nonprofit-organization-seeks-to-raise-a-billion-dollars-to-fund-space/).
+In future, we may model how private grants be raised via *Foundations* or *Non-profit Organizations* be gathered for funding special projects or erecting special buildings on Mars. See this [news](https://spacenews.com/40865nonprofit-organization-seeks-to-raise-a-billion-dollars-to-fund-space/).
 
 > [!NOTE]
 > One example is the [Musk Observatory](https://mdrs.marssociety.org/mdrs-observatories/) at the Mars Society's Mars Desert Resource Station (MDRS)
@@ -41,9 +41,11 @@ It allows players to see the change of planetary motion through time.
 
 4. Specify telescope specification and performance, lens characteristics, etc.
 
-3. Link various observatories on Mars together for collaborative research and discoveries. Attract / hire astronomers from other settlements to come work on projects. 
+5. Link various observatories on Mars together for collaborative research and discoveries. Attract / hire astronomers from other settlements to come work on projects. 
 
-4. Create `Astronomy Mission` for astronomers to lead an expedition to a remote location to set up an outdoor telescopic array.
+6. Create `Astronomy Mission` for astronomers to lead an expedition to a remote location to set up an outdoor telescopic array.
+
+7. Host remote site outdoor tour or indoor activities for tourists, guests and students, who drop in for visits. In future, enroll youngsters in [student projects](https://engineering.purdue.edu/AAE/spotlights/2023/2023-0421-mars-desert-research-station-purdue-crew).
 
 ## D. Q&A
 
