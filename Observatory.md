@@ -1,5 +1,7 @@
-# Observatory
-`Revised : 26 Oct 2018`
+## Observatory
+`Revised : 10 Nov 2023`
+
+### A. Coding
 
 As of v2.87, we added the followings : 
 
@@ -9,33 +11,51 @@ As of v2.87, we added the followings :
 
 (3). `Astronomy Science` as a scientific study
 
-(4). an AI task called `ObserveAstronomicalObjects` 
+(4). AI task called `ObserveAstronomicalObjects` 
 
 
-The observatory has a research building function that allows a researcher to perform astronomy research. He may propose and write papers 
+The observatory has a research building function that allows a researcher to perform astronomy research. 
 
-> Note: an example of this type of building is the Musk Observatory at the Mars Society's Mars Desert Resource Station (MDRS).
+Settlers may propose and write papers on astronomy topics. 
+
+In future, we may model how private grants be raised via foundation be gathered for funding special projects or erecting special buildings in mars-sim. See this [news](https://spacenews.com/40865nonprofit-organization-seeks-to-raise-a-billion-dollars-to-fund-space/).
+
+> [!NOTE]
+> One example is the [Musk Observatory](https://mdrs.marssociety.org/mdrs-observatories/) at the Mars Society's Mars Desert Resource Station (MDRS)
 
 
-As of v3.06, we added `Orbit Viewer`, courtesy of JPL for displaying the orbit of each planet in our solar system. It lets users to see the change of planetary location through time. 
+## B. Orbit Viewer
 
-Suggestions :
+As of v3.06, a new tool called `Orbit Viewer`(courtesy of JPL) was added for displaying the orbits of each planet in our solar system. 
 
-1. This observatory should permit the viewing of Mars and its proximity, such as Phobos and Deimos and various Mars satellites and orbiters, via telescopes.
+It allows players to see the change of planetary motion through time. 
 
-2. We may add both pre-formatted and real-time generated pictures or graphs or charts that are based on the settlement position on Mars, telescope performance, lens characteristics, etc.
 
-3. A settlement with an observatory may be able to make scientific discoveries that other settlements will miss, and attract scientists from other settlements as well. 
+## C. Future Plans
 
-4. We may add specific an `Astronomy Mission` in that an astronomer will lead an expedition to a remote location to set up an outdoor telescope array.
+1. Allow the observatory building to host star night parties for settlers.
 
-Question 1: how will any astronomical discoveries impact the settlement development ? 
+2. Permit the detail viewing of Mars and its moon, such as Phobos and Deimos and various Mars satellites and orbiters in Orbit Viewer.
 
-Answer 1 :  Some scientific discoveries may help improving the transmission of communication signals. Sky survey may aid forecast of radiation and meteorite impacts. 
+3. Add both pre-formatted and real-time generated pictures of the settlement position on Mars
 
-Question 2: What are the ways it will help improving the communication channels with Earth or rovers on Mars ?
+4. Specify telescope specification and performance, lens characteristics, etc.
 
-Answer 2 :  Setting up remote antenna arrays will aid communication between rovers and way stations  
+3. Link various observatories on Mars together for collaborative research and discoveries. Attract / hire astronomers from other settlements to come work on projects. 
 
-Feel free to add more ideas to this page or add to its discussion.
+4. Create `Astronomy Mission` for astronomers to lead an expedition to a remote location to set up an outdoor telescopic array.
+
+## D. Q&A
+
+Q1: How will any astronomical discoveries impact the settlement development ? 
+
+A1: Some scientific discoveries may help improving the transmission of communication signals. Sky survey may aid forecast of radiation and meteorite impacts, etc.
+
+Q2: What are the ways it will help improving the communication channels with Earth or rovers on Mars ?
+
+A2: Setting up remote antenna arrays will aid communication between rovers and way stations.  
+
+----------
+
+Feel free to share your idea in the [Discussion](https://github.com/mars-sim/mars-sim/discussions) page.
 
