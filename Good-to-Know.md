@@ -1,12 +1,14 @@
 ## Good to Know
-`Revised : 18 Jul 2021`
+`Revised : 25 Dec 2023`
 
 See the links below for Mars enthusiasts: 
 
 ### Poster : 
 * 2015 Mars base illustrations for National Geographic Kids Magazine from https://www.humanmars.net/ : 
 ![1](https://1.bp.blogspot.com/--1QLxjK8OJo/ViIONZlpaTI/AAAAAAAABUk/nDIbCGhrLmQ/s2048/Mars%2Bbase%2Billustration%2B1%2Bfor%2BNational%2BGeographic%2BKids%2BMagazine.jpg)
-![1](https://4.bp.blogspot.com/-Nbxe-gPYdic/ViIORRZ5qCI/AAAAAAAABUs/KnOmLHURasc/s2048/Mars%2Bbase%2Billustration%2B2%2Bfor%2BNational%2BGeographic%2BKids%2BMagazine.jpg)
+![2](https://4.bp.blogspot.com/-Nbxe-gPYdic/ViIORRZ5qCI/AAAAAAAABUs/KnOmLHURasc/s2048/Mars%2Bbase%2Billustration%2B2%2Bfor%2BNational%2BGeographic%2BKids%2BMagazine.jpg)
+![3](https://spacewatch.global/wp-content/uploads/2023/12/2.jpg)
+
 
 ### Wiki :
 * [Mars](http://en.wikipedia.org/wiki/Mars) in Wikipedia
@@ -22,6 +24,9 @@ See the links below for Mars enthusiasts:
 * [Self-Deployable Habitat for Extreme Environments (SHEE)](https://www.liquifer.com/shee-self-deployable-habitat-for-extreme-environments/). See [video](https://www.youtube.com/watch?v=VN0KCEDTJ0k)
 * [Mars Desert Research Station (MDRS)](http://mdrs.marssociety.org/)
 * [Flashline Mars Arctic Research Station (FMARS)](http://fmars.marssociety.org/)
+
+### Aspects of Martian Living : 
+* [The Future of Living: Earthly Lessons for Martian Homes](https://spacewatch.global/2023/12/spacewatchgl-opinion-the-future-of-living-earthly-lessons-for-martian-homes/)
 
 ### Terraforming :
 * [Terraforming Mars](https://en.wikipedia.org/wiki/Terraforming_of_Mars) in wikipedia
