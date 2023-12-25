@@ -24,6 +24,7 @@ See the links below for Mars enthusiasts:
 * [Self-Deployable Habitat for Extreme Environments (SHEE)](https://www.liquifer.com/shee-self-deployable-habitat-for-extreme-environments/). See [video](https://www.youtube.com/watch?v=VN0KCEDTJ0k)
 * [Mars Desert Research Station (MDRS)](http://mdrs.marssociety.org/)
 * [Flashline Mars Arctic Research Station (FMARS)](http://fmars.marssociety.org/)
+* [Crew Health and Performance Exploration Analog (CHAPEA)](https://www.melodieyashar.com/chapea). See [NASA JSC's Commissioning video](https://www.youtube.com/watch?v=WEa88ZZWAEQ)
 
 ### Aspects of Martian Living : 
 * [The Future of Living: Earthly Lessons for Martian Homes](https://spacewatch.global/2023/12/spacewatchgl-opinion-the-future-of-living-earthly-lessons-for-martian-homes/)
