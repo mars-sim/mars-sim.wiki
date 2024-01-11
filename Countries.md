@@ -1,9 +1,9 @@
 # Countries
-`Revised : 22 Oct 2023`
+`Revised : 11 Jan 2024`
 
-In mars-sim, a person may have a *country of origin* from any one of the 32 countries as it is expected that the first wave of colonization of Mars will be fueled by nation states that are able to sponsor such an undertaking.
+In mars-sim, a person may have a *country of origin* from any one of the 33 countries as it is expected that the first wave of colonization of Mars will be fueled by nation states that are able to sponsor such an undertaking.
 
-In v3.7.0, there is a total of 13 possible sponsors that may fund a settlement on Mars: 9 space agencies, 2 corporations, 32 countries, 1 bloc, 1 grassroot non-profit organization, and 1 private company as follows : 
+In v3.7.0, there is a total of 13 possible sponsors that may fund a settlement on Mars: 9 space agencies, 2 corporations, 33 countries, 2 blocs, and 1 grassroot non-profit organization as follows : 
 
 | Country | Space Agency / Corporation|
 | --- | --- |
@@ -12,13 +12,16 @@ In v3.7.0, there is a total of 13 possible sponsors that may fund a settlement o
 | Canada | Canadian Space Agency (CSA) |
 | European Union* | European Space Agency (ESA)* |
 | India | Indian Space Research Organisation (ISRO) |
+| South Korea | Korea Aerospace Research Institute (KARI) |
 | Japan | Japan Aerospace Exploration Agency (JAXA) |
 | Russia | Roscosmos (RKA) |
 | Saudi Arabia | Saudi Space Agency (SSA) |
 | South Korea | Korea Aerospace Research Institute (KARI) |
+| Taiwan | Taiwan Space Agency (TASA) |
 | United Arab Emirates | United Arab Emirates Space Agency (UAESA) |
 | United States | National Aeronautics and Space Administration (NASA) |
 | Any | Mars Society (MS) |
+| China, Taiwan, Russia, United Arab Emirates | International Space Research Alliance (ISRA) |
 | United States | Space Exploration Technologies Corporation (SpaceX) |
 | United States | Blue Origin (BO) |
 
