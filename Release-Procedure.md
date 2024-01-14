@@ -1,7 +1,7 @@
 
 # Release Procedure
 
-`Revised : 06 Apr 2023`
+`Revised : 14 January 2024`
 
 
 This describes the procedure to follow to create a release in terms of a number of phases.
@@ -11,24 +11,25 @@ This phase focuses on preparing the code base for release.
 
  1. Update the pom.xml files and remove the `pre` prefix from the project version.
  2. Update the UI documentation with the expected release date.
- 3. Copy the contents of the `whatsnew.html` file to the `version_history.html` file and `CHANGELOG_X.X.X.md` for the new release.
+ 3. Copy the contents of the `whatsnew.html` file to the `version_history.html` file and `CHANGELOG.md` for the new release.
  4. Commit the changes.
   
 The location of the aforementioned html or md files are at :
 
- - `mars-sim/CHANGELOG_X.X.X.md`
+ - `mars-sim/CHANGELOG.md`
  - `mars-sim/mars-sim-ui/../src/main/resources/docs/help/version_history.html`
  - `mars-sim/mars-sim-ui/../src/main/resources/docs/help/whatsnew.html`
 
 ## Release Phase
 This involves creating the release in GitHub and ensuring the code base is properly tagged.
 
-1. Go to [GitHub Release page](https://github.com/mars-sim/mars-sim/releases).
-2. Click the button `Draft a new release` on the top right to create a new page with a new title called *vX.X.X*. e.g. *v3.5.0*
-3. Click `Choose a tag` and create a brand new tag (say, v3.5.0).
-4. Click `Target: ...` and choose the correct the source code of a branch (e.g. Master branch) for that release.
-3. Compile the JAR files in maven.
-4. Upload and attach the relevant JAR files to the newly created release page.
+1. In the local repo create a tag for the new Release. Note it MUST begine with 'v'
+> git tag vX.Y.Z
+2. Then push the tag to the remote repo	
+> git push --tags
+3. This will triiger a dedicated GitHub Action *Create Release* which will build the complete code and then create a Release.
+4. Go to the Releases page and there will be a new release matching the tag name. Check the release including artifacts and update the notes if required.
+5. Once satisified, publish the Release so it is public.
 
 
 ## Post-Release Phase
