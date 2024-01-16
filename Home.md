@@ -1,5 +1,5 @@
 # Mars Simulation Project Wiki Home
-`Revised : 05 Nov 2023`
+`Revised : 15 Jan 2024`
 
 This is the Wiki home page for the Mars Simulation Project, a free software Java project to create
 a simulation of future human settlement of Mars.
@@ -8,7 +8,7 @@ a simulation of future human settlement of Mars.
 
 1. [[FAQ (Frequently Asked Questions)|Frequently Asked Questions]]
 1. [[Good to Know|Good to Know]]
-1. [[Mars Net Console|Mars Net Console]] - how to use the console to interact with the simulation
+1. [[MarsLink Console|MarsLink Console]] - how to use the console window to interact with the simulation
 1. [[Remote Console Connection|Remote Console Connection]] - how to run in true headless mode
 1. [[Simulation and Modeling|Simulation and Modeling]]
 1. [[Sound and Music|Sound and Music]] - how to set up background music and sound
