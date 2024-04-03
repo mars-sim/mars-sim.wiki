@@ -164,9 +164,11 @@ Over the years, scientists from both NASA and ESA expressed interest in creating
 
 In fact, because of the the gravitational field strength differences experienced on between the Moon and Earth, time moves quicker on the Moon relative to Earth, at around 58.7 microseconds every day. 
 
-With the on-going effort of returning human beings to the Moon's surface since Apollo 17 in 1972, accurate time keeping on the Moon will be more important than ever for navigation and communication and future commercial development. 
+With the on-going effort of returning human beings to the Moon's surface since Apollo 17 in 1972, accurate lunar timekeeping will be more important than ever for future commercial development. 
 
-See recent [news](https://www.bbc.com/news/science-environment-68722032) and [discussions](https://news.ycombinator.com/item?id=39916102).
+Thus, NASA's [LunaNet](https://www.nasa.gov/directorates/somd/space-communications-navigation-program/lunanet-interoperability-specification/) has been developed as the Interoperability Specification for communication and navigation on the Moon.
+
+See recent [news](https://spacenews.com/white-house-directs-nasa-to-develop-lunar-time-standard/) and [discussions](https://news.ycombinator.com/item?id=39916102).
 
 Feel free to chime in the discussion in this [thread](https://github.com/mars-sim/mars-sim/issues/941) with regard to how we may implement a time zone system in mars-sim.
  
