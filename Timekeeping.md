@@ -160,13 +160,13 @@ See also some interesting [StackExchange discussions](https://worldbuilding.stac
 
 ### H. Lunar Time Zone
 
-Over the years, scientists from both NASA and ESA expressed interest in creating a lunar clock and defining lunar time zones.
+Over the years, scientists from both NASA and ESA expressed interest in creating a lunar clock and defining a Coordinated Lunar Time (CLT) or Lunar Time Zones.
 
 In fact, because of the the gravitational field strength differences experienced on between the Moon and Earth, time moves quicker on the Moon relative to Earth, at around 58.7 microseconds every day. 
 
 With the on-going effort of returning human beings to the Moon's surface since Apollo 17 in 1972, accurate time keeping on the Moon will be more important than ever for navigation and communication and future commercial development. 
 
-See https://www.bbc.com/news/science-environment-68722032
+See recent [news](https://www.bbc.com/news/science-environment-68722032) and [discussions](https://news.ycombinator.com/item?id=39916102).
 
 Feel free to chime in the discussion in this [thread](https://github.com/mars-sim/mars-sim/issues/941) with regard to how we may implement a time zone system in mars-sim.
  
