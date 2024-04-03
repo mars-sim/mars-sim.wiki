@@ -160,7 +160,7 @@ See also some interesting [StackExchange discussions](https://worldbuilding.stac
 
 ### H. Lunar Time Zone
 
-Over the years, scientists from both NASA and ESA expressed interest in creating a lunar clock and defining a Coordinated Lunar Time (CLT) or Lunar Time Zones.
+Over the years, scientists from both NASA and ESA expressed interest in creating a lunar time standard such as Coordinated Lunar Time (CLT) that implies designating lunar time zones.
 
 In fact, because of the the gravitational field strength differences experienced on between the Moon and Earth, time moves quicker on the Moon relative to Earth, at around 58.7 microseconds every day. 
 
