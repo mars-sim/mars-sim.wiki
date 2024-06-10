@@ -1,5 +1,5 @@
 # Economics
-`Revised : 25 May 2021`
+`Revised : 10 Jun 2024`
 
 Martian settlements are blessed with productive resources--labor and managerial talent, tools and machinery, land and mineral deposits--which are used to produce goods and services. 
 
@@ -7,10 +7,10 @@ Settlers strive to make good use of all resources as efficiently as possible. Ho
 
 First, the exchange of goods and services in mars-sim is based on the `Value Point (VP)` system developed in-house. 
 
-To know what VP does, let's first take a look at what a `Good` is in mars-sim. 
+To know what VP does, let's first take a look at what a Good is in mars-sim. 
 
 ### A. Goods
-As of build 5124, there is a total of 379 goods and are classified into 5 categories as follows : 
+As of build 5124, there is a total of 379 Goods and are classified into 5 categories as follows : 
 
 | Categories of Goods | Quantity |
 | --- | --- |
@@ -23,7 +23,7 @@ As of build 5124, there is a total of 379 goods and are classified into 5 catego
 
 Among them, there is a total of 121 food resources (edible resources).
 
-A `Good` is an item that is available for trading between settlements and each `Good` has a VP associated with it and VP changes over time, depending on the supply and demand of this `Good`.
+A Good is an item that is available for trading between settlements and each Good has a VP associated with it and VP changes over time, depending on the supply and demand of this Good.
 
 VP is an index for measuring what the inhabitants of a settlement wants and values - what their demand is vs. their supply. It incorporates forecasts for future needs.  
 
@@ -32,7 +32,7 @@ It's an important part of the AI to help determine what they manufacture, constr
 ### B. Supply and Demand
 VP helps determine a settlement inhabitant's priorities, representing the value of something collectively to a settlement's inhabitants.  
 
-Mathematically speaking, 
+Mathematically speaking, we define VP as 
 
 `VP = Demand * modifier / Math.log(1 + supply) `
 
@@ -42,29 +42,29 @@ Demand for food, for example, might be the estimated amount (kg) of food needed 
 
 The supply is how much (kg) food they have currently.  
 
-The good value of food helps determine how much pressure there is on inhabitants to focus on growing food and how much value they put on food when they trade with other settlements.
+The Good value of food helps determine how much pressure there is on inhabitants to focus on growing food and how much value they put on food when they trade with other settlements.
 
 If food has a lot of value, there might be more demand to construct new greenhouses to produce food, and therefore more value on the construction materials to build those greenhouses.
 
-Several times each sol, the [GoodsManager](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/structure/goods/GoodsManager.java) in each settlement calculates and updates the VP of each good.
+Several times each sol, the [GoodsManager](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/com/mars_sim/core/goods/GoodsManager.java) in each settlement calculates and updates the VP of each Good.
 
 ### C. Trading
-Since there is no standard currency established yet on Mars, what if a settlement has a high demand over an item that another settlement has high supply on that item ? Here is where the idea of trading comes in. 
+Since there is no standard currency established yet on Mars, what if a settlement has a high demand over an item that another settlement has a high supply on that item ? Here is where the idea of credit/debit in the form of VPs coming in. 
 
-The [CreditManager](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/structure/goods/CreditManager.java) keeps track of how traders negotiate trades with neighboring settlements and the surplus/deficit based on the VPs of the resources in exchange computed in each trading session.
+The [CreditManager](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/com/mars_sim/core/goods/CreditManager.java) keeps track of how traders negotiate trades with neighboring settlements and represent surplus/deficit based on the VPs of the resources in exchange that are computed for each trading session.
 
-The Credit tab in the settlement info windows represents how much positive or negative trade credit (VP's) the settlement has with other surrounding settlements.  
+The Credit tab in the settlement info windows represents how much positive or negative trade credit (VPs) the settlement has with other surrounding settlements.  
 
 Because a trade who barters negotiation rarely produces a perfect buy/sell trade balance, one settlement usually
-offers a *IOU* credit/surplus while the other is indebted to a trade. 
+offers a *IOU* credit while the other is indebted to a trade. 
 
 The Credit tab shows the overall credit balance between two settlements. Positive points means credits. Negative points means debts. 
 
 ### D. Price 
 
-Beginning r5092, we implemented a rudimentary form of *price* for each good in mars-sim. 
+Beginning r5092, we implemented a rudimentary form of *price* for each Good in mars-sim. 
 
-Our approach to derive the price of a good consists of
+Our approach to derive the price of a Good consists of
 
 | # | Price of a Good |
 | --- | --- | 
@@ -76,4 +76,4 @@ The GoodsManager computes the price mathematically as the
 
 `P = modifier * (IBC + OBC )/ (fractional quantity or amount) `
 
-We will further develop the concept of the price of a good and how it may be utilized for a settlement.
+We will further develop the concept of the price of Good and how it may be utilized for transactions between settlements.
