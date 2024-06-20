@@ -1,27 +1,37 @@
 # Minerals and Water-Bound Ores
-`Revised : 27 Apr 2023`
+`Revised : 20 Jun 2024`
 
-![Hellas Basin Area - an impact that accumulated various mineral deposits as this area was being cooled](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Hellas_basin_topo.jpg/360px-Hellas_basin_topo.jpg)
+![Hellas Basin Area - an impact that accumulated various mineral deposits as this area was being cooled](https://github.com/mars-sim/mars-sim.github.io/blob/master/images/360px-Hellas_basin_topo.jpg)
 
-> The picture above shows the `Hellas Basin Area` - an impact crater that accumulates various mineral deposits as it was being cooled in the last thousands of years.
+> The picture above shows the `Hellas Basin Area` - an impact crater that accumulates various mineral deposits as it was being cooled in last thousands of years.
+
+## A. Introduction
 
 Will Mars be the next frontier for planetary mining ? 
 
-Mars contain ores useful for colonists. In long run, the success of the colony heavily depends on how well human make use of in-situ resources. 
+Mars contains ores very useful for potential colonists. 
 
-The topography of Mars can be roughly divided into the Northern and the Southern hemispheres. 
+For instance, ores could supply future colonists with chromium, iron, and titanium, etc. which are essential for building and maintaining a sustainable human settlement on the planet.
+
+In long run, the success of the colony heavily depends on how well human make use of in-situ resources. 
+
+## B. Martian Dichotomy
+
+The topography of Mars shows a sharp contrast[<sup>1</sup>](#1) between the Southern and Northern hemispheres. 
 
 The Northern one is about one third of the surface and mainly consists of plains, while the Southern one is made of mountains. 
 
-The difference of elevation between these two hemispheres is between 1 to 3 km. Another difference is the fact that the Southern hemisphere is heavily cratered, even if craters exist in the lowlands. 
+The Southern hemisphere is heavily cratered, with craters exist in the lowlands. 
 
-It's the Southern hemisphere is heavily cratered, even if craters exist in the lowlands. 
+The two hemispheres differ in elevation by 1 to 3 km.
 
-It has been proposed that these lowlands[<sup>1</sup>](#1) could result from a single, giant impact.
+![Water Ocean in North Hemisphere](https://github.com/mars-sim/mars-sim.github.io/blob/master/images/water%20on%20north%20hemi%20Mars.png)
 
-Regardless, studies have shown that the abundance of volcanic features together with widespread cratering are strong evidence for a variety of ores that will benefit future human settlements.
+## C. Mineral Concentrations 
 
-## A. Mineral Concentrations 
+It has been proposed that these lowlands could result from a single, giant impact.
+
+The abundance of volcanic features together with widespread cratering are strong evidence for a variety of ores that will benefit future human settlements.
 
 ### Q1 : How does mars-sim handle the activity of the Martian mineral prospecting ? 
 
@@ -48,7 +58,6 @@ The name, locale and frequency of these minerals may be found in [minerals.xml](
 
 The [MineralMapConfig](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/mars/MineralMapConfig.java) class is responsible for parsing minerals.xml into the core engine as soon as a new simulation is created. 
 
-
 There are 3 locale types where the mineral concentrations are found as follows : 
 
 | # | Locale Type |
@@ -62,7 +71,7 @@ Then it will create a list of coordinates where certain mineral groups or [miner
 ![This color-coded elevation map of Mars’ equatorial region shows `Arcadia Planitia` at upper left, northwest of Olympus Mons and the Tharsis shield volcanoes (USGS)](https://github.com/mars-sim/mars-sim.github.io/blob/master/images/arcadia%20planitia.jpg)
 > This color-coded elevation map of Mars’ equatorial region shows `Arcadia Planitia` at upper left, northwest of Olympus Mons and the Tharsis shield volcanoes (USGS).
 
-## B. Ore Deposits
+## D. Ore Deposits
 
 In mars-sim, there are 6 types of ores[<sup>2</sup>](#2) that can be recovered from regolith :
 
@@ -114,41 +123,54 @@ Case A is primarily water, containing minimal amount of minerals.
 | 3% | Bassanite |
 | 3% | Smectite |
 
-No doubt, digging up granular ice is still the best way of acquiring water.
+No doubt, digging up granular ice is still the best way of acquiring water. However, obtaining these granular ices could be hard to achieve.
 
-However, the poly-hydrated sulfate minerals or phyllo-silicate are also considered water resources and the prime candidate minerals for the extraction of water. 
+Recently, the Mars Express orbiter has detected enough water ice buried beneath the Red Planet's equator [<sup>5</sup>](#5)  to cover the entire planet in a shallow ocean if melted.
 
-The solar wind driven removal of water from Mars can only explain a portion of the water thought to have once existed there.
+However, the thick deposits, extended 3.7km (2.3) miles underground, are topped by a crust of hardened ash and dry dust hundreds of meters thick.
+
+The solar wind, a stream of charged particles emitted by the sun, is believed to have played a role in removing water from Mars. 
+
+On the other hand, the poly-hydrated sulfate minerals or phyllo-silicate are more readily available water resources and is another candidate for the extraction of water. 
 
 One proposal is that much water is tied up in hydrated minerals[<sup>4</sup>](#4) in rock of the crust.
 
 > Note: see this recent [commit](https://github.com/mars-sim/mars-sim/commit/489f7e4c5343a8ec0aeaf501bb254ba063c6eb90#comments) regarding the improved mineral modeling.
 
+The recent discovery of recurring slope lineae, dark streaks that appear on Martian slopes during warm seasons, has provided further evidence of water's presence on the planet. 
+
+These streaks are thought to be formed by the flow of briny liquid water, which is a significant finding in understanding the planet’s hydrological history.
+
 [Water Ice](https://github.com/mars-sim/mars-sim/wiki/Water-Ice) wiki will focus on the discussing the rationale of understanding where to find this shallow underground water deposit that will greatly aid initial human settlements. 
 
-### Q3 : how do you collect these 3 special types of regoliths ? 
+### Types of regolith
 
-The player may create an `Regolith Prospecting` Mission to collect these 3 types of regoliths that have various ore contents in them.
+Q : how do you collect these 3 special types of regolith ? 
 
-## C. Summary
+A : The player may create an `Regolith Prospecting` Mission to collect these 3 types of regolith with various ore contents within them.
+
+## E. Summary
 
 | Type of Mission | Resources | 
 | --- | --- |
-| Regolith Prospecting | 3 special types of Regoliths (6 ores) | 
+| Regolith Prospecting | 3 special types of regolith (6 ores) | 
 | Exploration | Rock Samples |
 | Mining | 10 types of Mineral Concentrations |
 | Ice Prospecting | Ice |
 
 Feel free to comment and provide feedback on threads [1](https://github.com/mars-sim/mars-sim/issues/154), [2](https://github.com/mars-sim/mars-sim/issues/234) for on-going discussions on how various minerals and water may be extracted on Mars.
 
-## D. References
+## F. References
 
-1. <a class="anchor" id="1">[The Lowlands of Mars](http://planetary-mechanics.com/2017/09/17/the-lowlands-of-mars/)</a>.
+1. <a class="anchor" id="1">[Martian dichotomy](https://en.wikipedia.org/wiki/Martian_dichotomy)</a>.
 
 2. <a class="anchor" id="2">[Ore Resources on Mars](https://en.wikipedia.org/wiki/Ore_resources_on_Mars) on Wikipedia</a>.
 
 3. <a class="anchor" id="3">[2015 NASA's Mars Water ISRU Study](https://www.researchgate.net/publication/301614744_Mars_Water_In-Situ_Resource_Utilization_ISRU_Planning_M-WIP_Study)</a>.
 
 4. <a class="anchor" id="4"> [Mars' Missing Water](https://www.physicsforums.com/threads/mars-missing-water.1001693/) at PhysicsForum</a>.
+
+5. <a class="anchor" id="5"> [Water ice buried at Mars' equator is over 2 miles thick](https://www.space.com/mars-water-ice-equator-frozen-ocean) at space.com</a>.
+
 
 
