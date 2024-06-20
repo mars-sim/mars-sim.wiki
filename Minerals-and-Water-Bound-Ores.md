@@ -27,7 +27,93 @@ The two hemispheres differ in elevation by 1 to 3 km.
 
 ![Water Ocean in North Hemisphere](https://github.com/mars-sim/mars-sim.github.io/blob/master/images/water%20on%20north%20hemi%20Mars.png)
 
-## C. Mineral Concentrations 
+> Ocean in lowland North Hemisphere
+
+## C. Ore Deposits
+
+Recently, the Mars Express orbiter has detected enough water ice buried beneath the Red Planet's equator [<sup>5</sup>](#5)  to cover the entire planet in a shallow ocean if melted.
+
+However, the thick deposits, extended 3.7km (2.3) miles underground, are topped by a crust of hardened ash and dry dust hundreds of meters thick.
+
+The solar wind, a stream of charged particles emitted by the sun, is believed to have played a role in removing water from Mars. 
+
+The recent discovery of Recurring Slope Lineae (RSL), dark streaks that appear on Martian slopes during warm seasons, has provided further evidence of water's presence on the planet. 
+
+These streaks are thought to be formed by the flow of briny liquid water, which is a significant finding in understanding the planet’s hydrological history.
+
+No doubt, being able to dig up ice represents the best way of acquiring water. However, obtaining these granular ices could be hard to achieve.
+
+[Water Ice](https://github.com/mars-sim/mars-sim/wiki/Water-Ice) wiki will focus on discussing the rationale of understanding where to find this shallow underground water deposit that will greatly aid initial human settlements. 
+
+On the other hand, water can be tied up in hydrated minerals in rock of the crust.
+
+Thus, the poly-hydrated sulfate minerals or phyllo-silicate[<sup>4</sup>](#4) are potentially more readily available water resource and  a candidate for the extraction of water. 
+
+> Note: see this recent [commit](https://github.com/mars-sim/mars-sim/commit/489f7e4c5343a8ec0aeaf501bb254ba063c6eb90#comments) regarding the improved mineral modeling.
+
+### Types of regolith
+
+Q : how do you collect these 3 special types of regolith ? 
+
+A : The player may create an `Regolith Prospecting` Mission to collect these 3 types of regolith with various ore contents within them.
+
+In mars-sim, there are 6 types of ores[<sup>2</sup>](#2) that can be recovered from regolith :
+
+| Ore Deposits |
+| --- |
+| Allophane |
+| Akaganeite |
+| Basaltic |
+| Bassanite |
+| Gypsum |
+| Smectite |
+
+### Q2 : how do you derive ores from regolith ? 
+
+mars-sim models the ore compositions of regolith based on the reference cases from a 2015 NASA's Mars Water ISRU Study[<sup>3</sup>](#3) as follows : 
+
+| NASA Reference Case | mars-sim name | Deposit Type |
+| --- | --- | --- |
+| Case A | (Not modeled)| Granular Ice - in open pit or sub-surface|
+| Case B | regolith-b | Poly-hydrated Sulfate |
+| Case C | regolith-c | Clay: Phyllo-silicate minerals|
+| Case D | regolith-d | Typical Regolith |
+
+![A cross-sectional view of underground showing how regolith is related to basalt](https://github.com/mars-sim/mars-sim.github.io/blob/9fd3c6555d89670995f091f0f38c809a701842ff/images/basalt%20regolith.jpg)
+
+> A cross-sectional view of underground showing how Regolith is related to Basalt
+
+Ores can be obtained from each regolith type (in case B, C and D) as follows : 
+
+| Percent | Case A | 
+| --- | --- |
+| 90% | Ice |
+| 10% | entrained minerals, dissolved salts |
+
+| Percent | Ore Deposits in Case B | 
+| --- | --- |
+| 40% | Gypsum |
+| 3% | Allophane |
+| 3% | Akaganeite | 
+| 3% | Smectite |
+
+| Percent | Ore Deposits in Case C | 
+| --- | --- |
+| 40% | Smectite | 
+| 3% | Allophane | 
+| 3% | Akaganeite |
+| 3% | Bassanite |  
+
+| Percent | Ore Deposits in Case D | 
+| --- | --- |
+| 23.5% | Basaltic | 
+| 3% | Allophane |  
+| 3% | Akaganeite | 
+| 3% | Bassanite |
+| 3% | Smectite |
+
+
+## D. Mineral Concentrations 
 
 It has been proposed that these lowlands could result from a single, giant impact.
 
@@ -71,83 +157,6 @@ Then it will create a list of coordinates where certain mineral groups or [miner
 ![This color-coded elevation map of Mars’ equatorial region shows `Arcadia Planitia` at upper left, northwest of Olympus Mons and the Tharsis shield volcanoes (USGS)](https://github.com/mars-sim/mars-sim.github.io/blob/master/images/arcadia%20planitia.jpg)
 > This color-coded elevation map of Mars’ equatorial region shows `Arcadia Planitia` at upper left, northwest of Olympus Mons and the Tharsis shield volcanoes (USGS).
 
-## D. Ore Deposits
-
-In mars-sim, there are 6 types of ores[<sup>2</sup>](#2) that can be recovered from regolith :
-
-| Ore Deposits |
-| --- |
-| Allophane |
-| Akaganeite |
-| Basaltic |
-| Bassanite |
-| Gypsum |
-| Smectite |
-
-### Q2 : how do you derive water from regolith ? 
-
-mars-sim offers a simple model of how these regolith-derived ores are water-bound, based on the 3 reference cases from a 2015 NASA's Mars Water ISRU Study[<sup>3</sup>](#3) as follows : 
-
-| NASA Reference Case | mars-sim name | Deposit Type |
-| --- | --- | --- |
-| Case A | None | Granular Ice - in open pit or sub-surface|
-| Case B | regolith-b | Poly-hydrated Sulfate |
-| Case C | regolith-c | Clay - Phyllo-silicate minerals|
-| Case D | regolith-d | Typical Regolith |
-
-![This pictures shows how regolith is related to basalt on Mars](https://github.com/mars-sim/mars-sim.github.io/blob/9fd3c6555d89670995f091f0f38c809a701842ff/images/basalt%20regolith.jpg)
-
-We speculate that `grey water` may be extracted from these mineral deposits (percentage varies in each case).
-
-Case A is primarily water, containing minimal amount of minerals.
-
-| Percent of water | Ore Deposits in Case B | 
-| --- | --- |
-| 40% | Gypsum |
-| 3% | Allophane |
-| 3% | Akaganeite | 
-| 3% | Smectite |
-
-| Percent of water | Ore Deposits in Case C | 
-| --- | --- |
-| 40% | Smectite | 
-| 3% | Allophane | 
-| 3% | Akaganeite |
-| 3% | Bassanite |  
-
-| Percent of water | Ore Deposits in Case D | 
-| --- | --- |
-| 23.5% | Basaltic | 
-| 3% | Allophane |  
-| 3% | Akaganeite | 
-| 3% | Bassanite |
-| 3% | Smectite |
-
-No doubt, digging up granular ice is still the best way of acquiring water. However, obtaining these granular ices could be hard to achieve.
-
-Recently, the Mars Express orbiter has detected enough water ice buried beneath the Red Planet's equator [<sup>5</sup>](#5)  to cover the entire planet in a shallow ocean if melted.
-
-However, the thick deposits, extended 3.7km (2.3) miles underground, are topped by a crust of hardened ash and dry dust hundreds of meters thick.
-
-The solar wind, a stream of charged particles emitted by the sun, is believed to have played a role in removing water from Mars. 
-
-On the other hand, the poly-hydrated sulfate minerals or phyllo-silicate are more readily available water resources and is another candidate for the extraction of water. 
-
-One proposal is that much water is tied up in hydrated minerals[<sup>4</sup>](#4) in rock of the crust.
-
-> Note: see this recent [commit](https://github.com/mars-sim/mars-sim/commit/489f7e4c5343a8ec0aeaf501bb254ba063c6eb90#comments) regarding the improved mineral modeling.
-
-The recent discovery of recurring slope lineae, dark streaks that appear on Martian slopes during warm seasons, has provided further evidence of water's presence on the planet. 
-
-These streaks are thought to be formed by the flow of briny liquid water, which is a significant finding in understanding the planet’s hydrological history.
-
-[Water Ice](https://github.com/mars-sim/mars-sim/wiki/Water-Ice) wiki will focus on the discussing the rationale of understanding where to find this shallow underground water deposit that will greatly aid initial human settlements. 
-
-### Types of regolith
-
-Q : how do you collect these 3 special types of regolith ? 
-
-A : The player may create an `Regolith Prospecting` Mission to collect these 3 types of regolith with various ore contents within them.
 
 ## E. Summary
 
