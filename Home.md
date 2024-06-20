@@ -1,5 +1,5 @@
 # Mars Simulation Project Wiki Home
-`Revised : 10 Jun 2024`
+`Revised : 20 Jun 2024`
 
 This is the Wiki home page for the Mars Simulation Project, a free software Java project to create
 a simulation of future human settlement of Mars.
@@ -41,10 +41,10 @@ a simulation of future human settlement of Mars.
 1. [[Historical Events|Historical Events]] - recording and tracking past events
 1. [[Jobs]] - how to model a person's career 
 1. [[Life Support|Life Support]] - how to model the primary life support system 
-1. [[Malfunctions|Malfunctions]] - Malfunctions model
+1. [[Malfunctions|Malfunctions]] - Malfunction model
 1. [[Maintenance|Maintenance]] - the need to maintain/repair equipment, vehicle and building
 1. [[Meteorite Impact|Meteorite Impact]] - Disasters on Mars
-1. [[Minerals and Water-Bound Ores|Minerals and Water-Bound Ores]] - how minerals are prospected and water may be extracted from them
+1. [[Minerals and Water-Bound Ores|Minerals and Water-Bound Ores]] - how minerals are prospected, how regolith are extracted into ores and how water are extracted
 1. [[Missions|Missions]] - Outdoor expeditions
 1. [[Observatory|Observatory]] - Do astronomical observation and research
 1. [[Personality|Personality]] - how to model the core part of an individual
