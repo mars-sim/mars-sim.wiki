@@ -1,25 +1,28 @@
 ## Vehicles
-`Revised : 3 Dec 2019`
+`Revised : 10 Jun 2024`
 
-![Pressurized Cybertruck on Mars](https://scontent-lax3-1.xx.fbcdn.net/v/t1.0-9/s960x960/78279702_2862110767152622_7950290365351723008_o.jpg?_nc_cat=108&_nc_ohc=J-S4u3TPVPsAQmfesPhec7UXl_1gBEKBdvslAOg2uBdli4_-wb8hwYcxA&_nc_ht=scontent-lax3-1.xx&oh=374d732250acf59716b69cc7176c2024&oe=5E85E6CD)
+![Pressurized Cybertruck on Mars](https://github.com/mars-sim/mars-sim.github.io/blob/master/images/Pressurized%20Cybertruck%20on%20Mars.jpg)
 
-### Vehicle Type
+### A. Vehicle Types
 
-As of v3.1.0, we have the following vehicles available for missions:
+As of v3.1.0, we have the following 6 types vehicles available for missions:
 
 | Type of Vehicles | Use Case |
 | --- | --- |
 | Explorer Rover | Collect rock samples from remote sites and ice prospecting |
+| Long Range Explorer | A new Explorer Rover variant that has larger fuel capacity to traverse farther|
 | Transport Rover | Transport people from one settlement to another |
 | Cargo Rover | Transport cargo from one settlement to another. Helps out during Emergency Supply Mission and Trading Mission. |
 | Light Utility Vehicle (LUV) | A small un-pressurized  utility vehicle with attachable parts. Operated by a single crew. Constructs new site and buildings. Performs mineral and drilling operation for Mining and Exploration Mission. | 
+| Delivery Drone | Transport cargoes of goods from one settlement to another |
 
+> Note 1 : the first 4 types of vehicles above may also be called `Rover` throughout the simulation. 
 
-> Note 1 : the first 3 types of vehicles above may also be called called `Rover` throughout the simulation. A `Rover` is a pressurized vehicle, suitable for long distance traveled. It may be furnished with a sick bay, a lab, etc. Each `Rover` is given a specific name (such as `Deimos Tide`, `Red Mariner`, `Shooting Star`) randomly selected from vehicles.xml.
+A `Rover` is a pressurized vehicle, suitable for long distance traveled. It may be furnished with a sick bay, a lab, etc. Each `Rover` is given a specific name (such as `Deimos Tide`, `Red Mariner`, `Shooting Star`) randomly selected from vehicles.xml.
 
 > Note 2 : for LUVs, they will be named `LUV 001`, `LUV 002`, `LUV 003`, etc.
 
-### Tools (Attachment for LUV)
+### B. Attachments for LUV
 
 | Tools | Description |
 | --- | --- |
@@ -30,7 +33,7 @@ As of v3.1.0, we have the following vehicles available for missions:
 | Drilling Rig | A motor platform for supporting drilling (used in conjunction with the crane boom) | 
 | Crane Boom | A long, telescopic or fixed arm for moving objects | 
 
-### Range
+### C. Range
 
 The range [in km] of a vehicle depends on various factors. 
 
@@ -59,7 +62,7 @@ Thus, the base range of the vehicle is as follows :
 Base Range [km] = Total Energy[kWh]  / Drivetrain Efficiency [kWh/km] ;
 ```
 
-### Estimating Required Fuel
+### D. Fuel Estimation
 
 Even if you know the estimated distance for your road trip, it's a tricky business in estimating how much fuel is needed for your journey.
 
@@ -78,5 +81,31 @@ Given estimated fuel consumption, we can estimate the amount of methane needed f
 > methane amount [kg] = distance / fuel consumption * margin
 
 Note that the margin figure helps provide extra fuel in case of trip detour.
+
+### E. References
+
+1. SAE Technical Paper on Pressurized Rover Airlocks. 30th International Conference on Environmental Systems Toulouse, France July 10-13, 2000. 
+http://www.astrotecture.com/EVA_Systems_files/SAE-2000-01-2389.pdf
+
+2. NASA Space Exploration Vehicle (SEV) Concept.  
+https://en.wikipedia.org/wiki/Space_Exploration_Vehicle
+
+3. Planetary Rover Developments Supporting Mars Exploration, Sample Return and Future Human-Robotic Colonization. 
+https://www.researchgate.net/publication/225874289_Planetary_Rover_Developments_Supporting_Mars_Exploration_Sample_Return_and_Future_Human-Robotic_Colonization
+
+4. Utilization of Methane as Fuel. 
+Specific energy is 55.5	MJ/kg, or 15,416 Wh/kg, or 15.416kWh/kg.
+Energy density is 0.0364 MJ/L, 36.4 kJ/L or 10 Wh/L.
+Note : 1 MJ = 0.277778 kWh; 1 kWh = 3.6 MJ
+
+5. New small solid oxide fuel cell reaches record efficiency.
+As of 2012, Solid Oxide Fuel Cell (SOFC) reached 57% efficiency. 
+https://www.sciencedaily.com/releases/2012/05/120531165720.htm
+
+6. Mars Direct: A Simple, Robust, and Cost Effective Architecture for the Space Exploration Initiative.
+According to Zubrin, it is estimated that a 1 tonne pressurized ground rover would require about 0.5 kg of
+methanol/oxygen bipropellant to travel 1 km. Thus a 800 km round trip excursion would consume about 400 kg of
+propellant. 
+http://www.marspapers.org/paper/Zubrin_1991.pdf
 
 

@@ -1,5 +1,5 @@
 ## Timekeeping 
-`Revised : 09 Nov 2023`
+`Revised : 03 Apr 2024`
 
 We have come a long way from observing mars to having ambitions to send humans to Mars. 
 
@@ -157,6 +157,18 @@ This system may create 24 divisions of time zones, each having a wide of 15 degr
 See [this](http://ops-alaska.com/time/index.htm) for a wealth of information regarding Martian Time.
 
 See also some interesting [StackExchange discussions](https://worldbuilding.stackexchange.com/questions/8728/what-would-a-martian-calendar-look-like).
+
+### H. Lunar Time Zone
+
+Over the years, scientists from both NASA and ESA expressed interest in creating a lunar time standard such as Coordinated Lunar Time (CLT) that implies designating lunar time zones.
+
+In fact, because of the the gravitational field strength differences experienced on between the Moon and Earth, time moves quicker on the Moon relative to Earth, at around 58.7 microseconds every day. 
+
+With the on-going effort of returning human beings to the Moon's surface since Apollo 17 in 1972, accurate lunar timekeeping will be more important than ever for future commercial development. 
+
+Thus, NASA's [LunaNet](https://www.nasa.gov/directorates/somd/space-communications-navigation-program/lunanet-interoperability-specification/) has been developed as the Interoperability Specification for communication and navigation on the Moon.
+
+See recent [news](https://spacenews.com/white-house-directs-nasa-to-develop-lunar-time-standard/) and [discussions](https://news.ycombinator.com/item?id=39916102).
 
 Feel free to chime in the discussion in this [thread](https://github.com/mars-sim/mars-sim/issues/941) with regard to how we may implement a time zone system in mars-sim.
  

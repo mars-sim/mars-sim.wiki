@@ -1,6 +1,6 @@
 
-# Mars Net Console Overview
-`Revised : 15 May 2021`
+# MarsLink Console
+`Revised : 15 Jan 2024`
 
 ## Overview
 The Console mode provides a means to interact with the simulation. It provides a set of text based commands. Different simulation entities can be accessed via a connect command to drill down into specific details.
