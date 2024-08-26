@@ -31,15 +31,15 @@ This involves creating the release in GitHub and ensuring the code base is prope
 
 
 ## Post-Release Phase
-1. If the previous release was not a bug fix then the numbering needs advancing.
+If the previous release was not a bug fix then the numbering needs advancing.
  
-2. The post release phase is about preparing the code base for a next new phase of development for a next release version, namely, *X.Y.Z*. 
+The post release phase is about preparing the code base for a next new phase of development for a next release version, namely, *X.Y.Z*. 
 
-3. Initially this next version should be called *pre-X.Y.Z*. 
+Initially this next version should be called *pre-X.Y.Z*. 
 
 > e.g. if *3.5.0* has just been published, assign the next version as *pre-3.6.0*.
 
-4. The detailed steps are as follows : 
-a. Update the `pom.xml` files to reference the new project version, *pre-X.Y.Z*.
-b. Update the `whatsnew.html` file to the next version by replacing with *pre-X.Y.Z* and a new date.
-c. Commit the changes to the code base.
+The detailed steps are as follows : 
+1. Update the `pom.xml` files to reference the new project version, *pre-X.Y.Z*.
+2. Update the `whatsnew.html` file to the next version by replacing with *pre-X.Y.Z* and a new date.
+3. Commit the changes to the code base.
