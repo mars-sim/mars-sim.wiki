@@ -18,7 +18,7 @@ Looking at the evolution of Mar's climatic past may also helps scientists benchm
 
 ## References : 
 
-1. [Widespread Shallow Water Ice on Mars at High Latitudesand Midlatitudes](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019GL083947).
+1. [Widespread Shallow Water Ice on Mars at High Latitudes and Mid Latitudes](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019GL083947).
 2. [NASA's 'Treasure Map' of Water Ice on Mars Shows Where Humans Should Land](https://www.space.com/mars-water-ice-map.html) in space.com.
 3. [Mars' Missing Water](https://www.physicsforums.com/threads/mars-missing-water.1001693/) at PhysicsForum.
 4. [Mid-latitude glaciers on Mars could supply water to human explorers](https://phys.org/news/2021-05-mid-latitude-glaciers-mars-human-explorers.html) at phys.org.
