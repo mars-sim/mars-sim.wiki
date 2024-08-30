@@ -1,19 +1,27 @@
 # Map Improvements
 
+`Revised : 29 Aug 2024`
+
 Before v3.07, Mars Navigator Tool has a 150x150 pixels globe and a 300x300 detail map. 
 
-Starting in v3.1.0, Mars Navigator is renamed to the Minimap and has a 300x300 pixel globe and a 300x300 detail map. 
+Starting in v3.1.0, Mars Navigator has a 300x300 pixel globe as well as a 300x300 detail map. 
 
-When a user move and drag the minimap, the detail map will go to the new location and update the map. 
+Starting in v3.7.0, in this [commit](https://github.com/mars-sim/mars-sim/issues/942), we remove the need to render a separate Mars globe.
 
-Suggestions: 
+As of this moment in v3.8.0, we have settled for a square box of 512x512 pixels.
 
-1. Rebuild all Swing UI elements with JavaFX. 
+In this [commit](https://github.com/mars-sim/mars-sim/issues/895), we enlarge the map box size from 300x300 in Mars Navigator.
 
-2. Enhance maps by using Java3D or JMonkey Engine (JME) to create a more dynamic 3D map with a reasonable frame rate. 
+In this [commit](https://github.com/mars-sim/mars-sim/issues/852), we 
 
-3. Use a mashup with Google Mars to zoom in on Mars and integrate it into the MainScene. 
+In this [commit](https://github.com/mars-sim/mars-sim/commit/a567859472f3ab9a9c7f4b07b15ca0fce298ccc4), the surface map can be of a variable size.
 
-4. Useg the Java version of NASA World Wind to create a dynamic map/globe. (Thanks to Paul Speed for this suggestion.)
+The project [Improve Map Display](https://github.com/orgs/mars-sim/projects/8) captures a number of improvements to be made in mars-sim.
+
+## Future Work: 
+
+1. May consider using JMonkey Engine (JME) to create more dynamic 3D maps. 
+2. May use a mashup with Google Mars to zoom in on Mars. 
+3. May use the Java version of NASA World Wind to create a dynamic map/globe (Thanks to Paul Speed for this suggestion !)
 
 Feel free to add more ideas to this page or add to its discussion.
