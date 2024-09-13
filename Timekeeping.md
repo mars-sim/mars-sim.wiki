@@ -1,5 +1,5 @@
 ## Timekeeping 
-`Revised : 03 Apr 2024`
+`Revised : 13 Sep 2024`
 
 We have come a long way from observing mars to having ambitions to send humans to Mars. 
 
@@ -158,17 +158,19 @@ See [this](http://ops-alaska.com/time/index.htm) for a wealth of information reg
 
 See also some interesting [StackExchange discussions](https://worldbuilding.stackexchange.com/questions/8728/what-would-a-martian-calendar-look-like).
 
-### H. Lunar Time Zone
+Feel free to chime in the discussion in this [thread](https://github.com/mars-sim/mars-sim/issues/941) with regard to how we may implement a time zone system in mars-sim.
 
-Over the years, scientists from both NASA and ESA expressed interest in creating a lunar time standard such as Coordinated Lunar Time (CLT) that implies designating lunar time zones.
+### H. Timekeeping for Lunar Colonies 
 
-In fact, because of the the gravitational field strength differences experienced on between the Moon and Earth, time moves quicker on the Moon relative to Earth, at around 58.7 microseconds every day. 
+Over the years, scientists from both NASA and ESA expressed interest in creating a lunar time standard such as Coordinated Lunar Time (LTC) that implies designating lunar time zones.
 
-With the on-going effort of returning human beings to the Moon's surface since Apollo 17 in 1972, accurate lunar timekeeping will be more important than ever for future commercial development. 
+In fact, because of the the gravitational field strength differences experienced on between the Moon and Earth, time moves quicker on the Moon relative to Earth, at around 56 microseconds every day. 
+
+With the on-going effort of returning human beings to the Moon's surface since Apollo 17 in 1972, accurate lunar timekeeping will be more important than ever to enable future colonization and commercial industrial development on our Moon. 
 
 Thus, NASA's [LunaNet](https://www.nasa.gov/directorates/somd/space-communications-navigation-program/lunanet-interoperability-specification/) has been developed as the Interoperability Specification for communication and navigation on the Moon.
 
-See recent [news](https://spacenews.com/white-house-directs-nasa-to-develop-lunar-time-standard/) and [discussions](https://news.ycombinator.com/item?id=39916102).
+See this recent [news](https://spacenews.com/white-house-directs-nasa-to-develop-lunar-time-standard/) and [discussions](https://news.ycombinator.com/item?id=39916102).
 
-Feel free to chime in the discussion in this [thread](https://github.com/mars-sim/mars-sim/issues/941) with regard to how we may implement a time zone system in mars-sim.
+According to this [article](https://phys.org/tags/theoretical+framework/), a [theoretical framework](https://iopscience.iop.org/article/10.3847/1538-3881/ad643a) with mathematical models necessary for creating a lunar coordinate time system has been developed by researchers at the National Institute of Standards and Technology (NIST) for precise timekeeping on the moon.
  
