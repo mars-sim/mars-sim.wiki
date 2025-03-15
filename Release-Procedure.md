@@ -9,26 +9,23 @@ This phase focuses on preparing the code base for release.
 
  1. Update the pom.xml files and remove the `pre` prefix from the project version.
  2. Update the expected release date and the year in all html and md files.
- 3. Copy the contents from `whatsnew.html` to `version_history.html` and `CHANGELOG.md` for the new release.
+ 3. Copy the new contents from `version_history.html` and `CHANGELOG.md` for the new release.
  4. Commit the changes.
   
 The location of the aforementioned html and md files are at :
 
  - `mars-sim/CHANGELOG.md`
- - `mars-sim/mars-sim-ui/../src/main/resources/docs/help/version_history.html`
- - `mars-sim/mars-sim-ui/../src/main/resources/docs/help/whatsnew.html`
+ - `mars-sim/mars-sim-tools/src/main/resources/docs/help/version_history.html`
 
 ## Release Phase
-This involves creating the release in GitHub and ensuring the code base is properly tagged.
+This involves creating the release in GitHub and ensuring the code has been checked to the target branch; this would be master for a main release or a bugfix branch for a bugfix.
 
-1. In the local repo create a tag for the new release. Note the tag MUST begin with 'v'
-> git tag vX.Y.Z
-2. Then push the tag to the remote repo	
-> git push --tags
-3. This will trigger a dedicated GitHub Action *Create Release* which will build the complete code and then create a release.
-4. Go to the Releases page and there will be a new release matching the tag name. Check the release including artifacts and update the notes if required.
-5. Once satisfied, publish the release so that it becomes an official public release.
-
+1. In the GitHub site manually run the GitHub Action *Create Release* which will build the complete code and then create a release, including a tag. The release number is extracted from the Maven POM. Make sure the correct branch is selected.
+2. Go to the Releases page and there will be a new draft release matching the tag name. Check the release including artifacts and update the notes if required.
+3. Download the distribution ZIP and install it locally to test.
+4. Edit the draft release and run the 'Generate Release notes'; select the most appropriate previous tag which is normally the last release.
+5. Select the checkbox to create a Discussion
+6. Once satisfied, publish the release so that it becomes an official public release.
 
 ## Post-Release Phase
 If the previous release was not a bug fix then the numbering needs advancing.
@@ -41,5 +38,5 @@ Initially this next version should be called *pre-X.Y.Z*.
 
 The detailed steps are as follows : 
 1. Update the `pom.xml` files to reference the new project version, *pre-X.Y.Z*.
-2. Update the `whatsnew.html` file to the next version by replacing with *pre-X.Y.Z* and a new date.
-3. Commit the changes to the code base.
+2. Update the `version_history.html` file to the next version by replacing with *pre-X.Y.Z* and a new date.
+3. Commit the changes to the code base and master branch
