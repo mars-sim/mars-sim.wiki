@@ -1,9 +1,9 @@
 # Sponsorship 
-`Revised : 12 Jul 2024`
+`Revised : 16 Jul 2025`
 
-Beginning in 3.1.0, each settlement must be backed by a sponsoring space agency of your choice in *Scenario Editor*.
+Beginning in 3.1.0, a settlement is backed by a sponsoring space agency. It can be selected in *Scenario Editor*.
 
-List of the available space agencies :
+A. 12 Space Agencies :
 
 1. Agencia Espacial Brasileira (AEB)
 1. China National Space Administration (CNSA)
@@ -18,13 +18,15 @@ List of the available space agencies :
 1. Saudi Space Agency (SSA)
 1. Taiwan Space Agency (TSA)
 
-Two organizations/consortia :
+B. 2 Organizations/Consortia :
 1. International Space Research Alliance (ISRA)
 1. Mars Society (MS) 
 
-Two corporations : 
+C. 2 Corporations : 
 1. Space Exploration Technologies (SpaceX)
 1. Blue Origin (BO)
+
+Please refers to this [page](https://marssim.space/docs/definitions/authority/) for their agendas and objectives.
 
 The Mars Society are listed among other sponsors in mars-sim as this organization is being honored for its grassroot work of promoting humanity's settlement of Mars. 
 
@@ -35,4 +37,5 @@ With the exception of ESA, the Mars Society and International Space Research All
 Each settlement will have settlers adopting the common first/last names of the its home country as suggested by its sponsoring space agency. 
 
 Players may edit the `crew_alpha.xml` file and customize members of the Alpha Crew by selecting one of the listed country of origin as well its sponsoring space agency.
+
 
