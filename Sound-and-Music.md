@@ -1,5 +1,5 @@
 ## Sound and Music
-`Revised : 22 Oct 2021`
+`Revised : 17 Aug 2025`
 
 ### Theme Track
 
@@ -7,7 +7,7 @@ mars-sim allows running background music in a loop.
 
 Thanks to *Lars N&aelig;sbye Christensen* for graciously composing a theme sound track called *Areologie* for mars-sim.
 
-It's available for downloading at this [location](https://github.com/mars-sim/mars-sim.github.io/tree/master/ogg).
+It's available for downloading at this [location](https://github.com/mars-sim/mars-sim/releases/download/v3.9.0/Areologie.ogg).
 
 In order to use the background music during the simulation, just place `Areologie.ogg` and/or any ogg music files of your choice inside the folder `[$USER_MACHINE]/.mars-sim/music/`.
 
