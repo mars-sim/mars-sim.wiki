@@ -49,10 +49,10 @@ In v3.9.0, there is a total of 18 possible sponsors that may fund a settlement o
 > See this [article](http://blogs.esa.int/janwoerner/2019/03/03/future-of-europe-in-space/) in discussing how the institutional links between ESA and EU countries would work in building a coherent European space policy.
 
 > [!NOTE]  
-> ESA is not a European Union agency, but a much older independent agency. 
+> ESA is not a European Union agency, but a much older independent agency. The associated countries only cooperate with the ESA Education office, like, in the MSP case, science projects. 
 >
 > Switzerland, Norway and UK are NOT EU countries but are a members of ESA. 
-> Croatia and Malta are EU countries, but not members of ESA.
+> Croatia, Cyprus and Malta are EU countries, but not members of ESA.
 > Latvia, Lithuania and Slovakia are EU countries, but only have a associated state with ESA.
 > Canada is associated with ESA, without even being in Europe.
 >
@@ -64,8 +64,9 @@ In v3.9.0, there is a total of 18 possible sponsors that may fund a settlement o
 
 | # | Country | Bloc / Partnership|
 | - | --- | --- |
-| 1 | European Union (EU) | European Space Agency (ESA) |
-| 2 | China, Taiwan, Russia, United Arab Emirates | International Space Research Alliance (ISRA)* |
+| 1 | Austria, Belgium, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Luxembourg, The Netherlands, Norway, Poland, Portugal, Romania, Slovenia, Spain, Sweden, Switzerland, United Kingdom| European Space Agency (ESA) |
+| 2 | Austria, Belgium, Czech Republic, Cyprus, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Luxembourg, The Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden | European Union (EU)
+| 3 | China, Taiwan, Russia, United Arab Emirates | International Space Research Alliance (ISRA)* |
 
 > [!NOTE]
 > International Space Research Alliance (ISRA) is a fictitious partnership that evolves from the present day [International Lunar Research Station](https://en.wikipedia.org/wiki/International_Lunar_Research_Station) (ILRS).
