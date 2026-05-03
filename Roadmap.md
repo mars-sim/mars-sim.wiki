@@ -159,36 +159,89 @@
   <LI>    Vehicle : Rework vehicle specifications. Refine fuel economy calculation.</LI>
 </OL>
 
-#### v3.3.0
+#### v3.3.0 - 09/25/2021
+<OL>
+<LI>Crew Editor : Create and load user-defined crew.</LI>
+<LI>Equipment : Reduce memory usage - no longer uses Inventory class.</LI>
+<LI>Authority : Add Authority Editor and allow players to customize sponsors.</LI>
+<LI>Scenario : Add basic ability to define scenarios. </LI>
+</OL>
 
-#### v3.2.0  
+#### v3.2.0 - 07/06/2021
+<OL>
+<LI>Sleep : Enforce one continuous sleep session as much as possible.</LI>
+<LI>EVA : Remove the duplicated EVA function in garages. </LI>
+<LI>Collect Ice : Refine ice collection rate. Higher above +60 deg latitude and below -60 deg latitude.</LI>
+<LI>Site Score : Compute score for collecting ice/regolith, mineral exploration, and mining.</LI>
+<LI>Job : Add new job 'psychologist' and new skill/science type 'psychology'.</LI>
+<LI>Crew Editor : Add saving/loading beta crew. Add choosing destination for each crewman. </LI>
+<LI>Job : Adjust job prospect. Refine job assignment for each settlement.</LI>
+<LI>Work Shift : Designate the name (e.g. Night, Day, and Swing shift) for XYZ work shift. Designate the name (e.g. Day and Night shift) for the AB work shift. Change the start and end time for work shift A (Day shift) and work shift B (Night shift).</LI>
+<LI>Skill : Add teaching reward and learning points on skills when performing Teach task.</LI>
+<LI>Task : Report to mission control. Make a reading task contribute to adding experience points to a skill.</LI>
+<LI>Country : Add settlement and vehicle names tailored to its sponsor/country.</LI>
+<LI>Airlock : Revamp EVA egress and ingress phases to model airlock activities in finer details.</LI>
+<LI>Icon : Incorporate Weblaf's IconManager for caching svg icons.</LI>
+<LI>Science : Add 'Engineering' and 'Psychology' as a new science subject.</LI>
+<LI>Weather : Record the values of solar irradiance at each settlement.</LI>
+<LI>XML : Auto-sense user-edited xml files and back them up when checksum are mismatched. Allow a list of exception xml files.</LI>
+<LI>Threading : Logically partition the calling of units by settlement.</LI>
+<LI>Clock : Revamp sending time pulse and clock threading.</LI>
+<LI>Mind : Rework acquiring new tasks and remove recursive calls inside Mind.</LI>
+<LI>Console : Refactor console-related class.</LI>
+<LI>Fishery : Activate the fish farm and enable eating fish.</LI>
+<LI>Mission : Add delivery drones for carrying cargo between settlements. </LI>
+</OL>
 
-#### v3.1.0
-* Leadership Hierarchy : 
-  - creates an organizational structure or chain of command for each settlement
-  - assigns each person a role type, in addition to the job of a person
-  - defines promotion and job ratings
-* Bots : assists human beings in performing certain routine tasks.
-* Greenhouse Ops : revamps crop growth model with unique growth phases for each crop category.
-* Weather : revamps weather modeling, add optical depth, wind speed, dust storm formation, etc..
-* Radiation Exposure : maximum radiation exposure for each person, radiation sicknesses.
-* Meteorite Impact : meteorite tracking/detection, accidents and mitigation.
-* Job Reassignment : records change of job assignment.
-* Task History : records the task and mission a settler does on each sol.
-* Sponsorship : each settlement must be sponsored by at least one space agency.
-* Country of Origin : each settler name (first and last name) are based upon his/her nationality.
-* Vehicle : model fuel cell, drivetrain characteristics, fuel consumption/mileage for each rover.
+#### v3.1.1 - 07/22/2020
+<OL>
+<LI>Console: Correct startup issues. Provide a basic way of using CLI to start a single settlement.</LI> 
+<LI>Goods : refine the conversion between the level of effort of an operation and its modifiers.</LI> 
+<LI>Commander Dashboard : Correct dashboard's level of effort alignment.
+</OL>
+
+#### v3.1.0 - 01/28/2020
+<OL>
+<LI>Role : assigns each person a role to function.</LI>
+<LI>Leadership Hierarchy : establishes a chain of command in each settlement.</LI>
+<LI>Robots : assists settlers in performing certain routine tasks.</LI>
+<LI>Greenhouse operations : revamps crop growth model with unique growth phases for each crop category</LI>
+<LI>Settlement Objective : selects the development goal for each settlement.</LI>
+<LI>Weather Panel : keeps track of outside weather data, dust storm formation, etc..</LI>
+<LI>Radiation Exposure : sets and displays radiation exposure for each person, radiation sicknesses.</LI>
+<LI>Meteorite Impact : Calculates probability of impacts.</LI>
+<LI>Achievement : computes the science, social, score for each settlement.</LI>
+<LI>Job Reassignment : records the change of job assignment.</LI>
+<LI>Task History : records what a settler does on each sol.</LI>
+<LI>Sponsorship : shows the main space agency that sponsors a settlement.</LI>
+<LI>Country of Origin : provides each settler name (first and last name) based on his/her nationality.</LI>
+<LI>Chat Box : Allows limited ability for querying the settlements and interacting with the settlers. </LI>
+<LI>Speed Bar : allows convenient access to speed up, slow down, pause and resume the simulation. </LI>
+<LI>Mission Planning : Expands how a mission is conducted. Requires commander approval for each excursion. </LI>
+<LI>Sleep Hour : Tracks and records a settler's sleep time on each sol. </LI>
+<LI>Emotion : Implements basic emotion using two dimensional array. </LI>
+<LI>Logging : Allow players to customize desired logging level. </LI>
+<LI>Death : creates a death report on a deceased person. </LI>
+<LI>Grid Battery : Improves grid battery charging/discharging model. </LI>
+<LI>Dust Storm : Adds dust storm modeling and connects it to wind speed. </LI>
+<LI>Heat Modeling : Computes heat gain and loss in each building. </LI>
+<LI>Power Modeling : Displays power generated and consumed for each building. </LI>
+<LI>Gas Composition : Tracks and monitor each type of gases in each building. </LI>
+<LI>Add new background music tracks. </LI>
+<LI>Water Extraction : Uses NASA Water Studies to model water extraction from minerals found in regolith. </LI>
+<LI>Private Quarters : Designates a specific bed for each settler. </LI>
+<LI>Reliability Modeling : Tracks the frequency of part/equipment malfunctions and computes MTBF scores. </LI>
+<LI>Science Topics : Adds topics for each scientific study. </LI>
+<LI>Meal and Dessert : Adds meal and dessert preparation in each canteeen. </LI>
+<LI>Preferences and Favorites : Adds task preferences and favorites for each settler. </LI>
+<LI>Energy Level : Adds energy level [kJ] as a health metric for each settler. </LI>
+<LI>Vehicle Modeling : Adds fuel cell, drivetrain characteristics, fuel consumption/mileage for each rover. </LI>
+<LI>Vehicle Log : Tracks the history of vehicle status change. </LI>
+<LI>Map : Adds geological map to Mars Navigator. </LI>
+<LI>Commander Dashboard : Adds interactive features and controls in Command Mode. </LI>
+</OL>
 
 > Note : transition to UI with JavaFX has been put on-hold
-> * Proposed UI elements :
->   - Main Menu : Spinning Mars Globe. Options to start a new sim, load from a saved sim, adjust screen resolutions, etc.
->   - Notification Boxes : stackable popups for 4 types of historical events (malfunctions, medical, hazards, & transport)
->   - Help Browser : versatile html5-compliant browser for displaying inline help.
->   - 2 Theme Skins
->   - Buttons for sound pane, speed pane, & Earth/Mars calendar
->   - Chat Box and Headless Console 
->   - Quotation Popup
->   - Dot Matrix News Ticker
 
 #### 01/17/2015 - Version 3.07
 * includes new activity spots in buildings and vehicles,
