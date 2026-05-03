@@ -1,47 +1,141 @@
 ## Roadmap
 
-`Revised : 29 June 2023`
+`Revised : 3 May 2026`
 
 > Note: this road map is NOT set in stone and is subject to change throughout the development.
 
 ### A. In-work
 
-#### v3.6.0
-* Higher resolution surface map.
+#### v4.1
+* Construction of Local and Remote Buildings 
+* Graphical placement of construction projects in mission creation wizard.
+* Mission Projects 
 
 ### B. Future Releases
 
-#### v3.7.0
-* Graphical placement of construction projects in mission creation wizard.
-
-#### v3.8.0 
-* Relationships among settlements and Moon colonies.
-
-#### v3.9.0
-* Models communication channels such as radio, email, etc.
-
-#### v3.91.0
-* People returning to Earth.
-
-#### v3.92.0
-* Settlement template designer tool (external to the app?)
-
-#### v3.93.0
-* full settler life cycle (pregnancy, birth, childhood, aging, death)
-
-#### v3.94.0
-* dynamic mapping tools
-
-#### v3.95.0
+#### v4.2
 * Better command control and mission planning at settlement.
 
-#### v3.96.0
+#### v4.3 
+* Relationships among settlements and Moon colonies.
+
+#### v4.4
+* Models communication channels such as radio, email, etc.
+
+#### v4.5
+* People returning to Earth
+
+#### v4.6
+* Settlement template designer tool (external to the app?)
+
+#### v4.7
+* full settler life cycle (pregnancy, birth, childhood, aging, death)
+
+#### v4.8
+* dynamic mapping tools
+
+#### v4.9
 * Dynamic help information
 
 
 ### C. Past Releases
 
-#### v3.5.0
+#### v4.0 - 19 Apr 2026
+* Event Viewer      : provide a stream of events occurring
+* Entity Browser    : show a hierarchical browser of entities
+* Scientific Study  : show the details of scientific studies
+* Authority Window  : Detail the sponsoring reporting authorities
+* Transport Window  : Detail resupply and new Settlement missions
+
+#### v3.10.0 - 25 Oct 2025
+* Navigator Window  : provides filters for Exploration, Unit & Landmark layers
+* Sector Base       : add template that supports a population of 120
+* Walking           : add new Area collision algorithm for walking outside
+* Queue             : One construction & manufacturing queue for each settlement
+
+#### v3.9.0 - 15 Mar 2025
+* Help            : library expanded to cover all configuration entities
+* Mars Navigator  : Maps are downloaded asynchronously
+* Queue           : One single settlement queue that covers all manufacturings in a settlement (instead of one queue for each individual building)
+
+#### v3.8 - 27 Aug 2024
+* Monitor Tool   : support and filter authorities and settlements in one single combobox
+* New countries and agencies
+* Group Activity : add activities for a settlement. e.g. birthday parties, council announcements, team meetings etc
+* Settlement     : add new Process History tab showing all completed processes
+
+#### v3.7.2 - 18 Feb 2024
+* Amount Resource : rework fertilizer composition to make use of bacteria
+* Construction    : revise frame and foundation template
+* Dust Storm      : refine log and show occurrences in settlement banner
+* Part            : rework use of aerogel tiles for construction mission
+* Resource        : remove mortar in ResourceUtil
+
+
+#### v3.7.1 - 17 Jan 2024
+* Building Alignment : add north-south alignment attribute to each building 
+* Building Package   : add standalone building sets for faster settlement template creation  
+* Building           : add new Syngas Plant building for synthesizing methanol for vehicles
+* Task               : add checking for water level change and resource demand in Budget Resource Task
+* Threading          : quit clock thread while loop when paused to save CPU cycles     
+* Walking            : simplify colision-related methods  
+* Weather            : rework refresh timing with 5 weather params
+
+#### v3.7.0 - 28 Dec 2023
+* Activity Spot    : spots represent names & reservable spot where Tasks can be completed
+* Algae Pond       : add building, function, tasks for growing spirulina
+* Corporation      : add Blue Origin as the 3rd corporation
+* Country          : add UAE and Saudi Arabia
+* Economy          : add GDP and PPP to xml for each country
+* Group id         : rename to com.mars-sim and com.mars_sim in package name
+* Macro Simulation : simulate lunar colonies with influx of researchers and engineers
+* Maven            : change all maven package names to start with `com.mars-sim` 
+* Person           : add average weight & height characteristics per country 
+* Rating           : implement rating score for Settlement, Person & Robot Tasks and hold the composite parts of the overall score
+* Sponsor          : add sponsor mode for players to choose in console menu
+
+#### v3.6.2 - 18 Sep 2023
+* Crop       : allow changing growing area per crop in Farming
+* Log        : remove excessive CPU loads in generating log statements in PowerGrid and ThermalSystem
+* Task       : optimize the use of pending task vs. assigning/replacing task directly
+* Time Ratio : optimize how time ratio increase/decrease can dynamically affect pulse width and TPS in MasterClock
+
+#### v3.6.1 - 25 Aug 2023
+* Mineral Map: Avoid NPE after a reload by serializing a list of mineral types 
+
+#### v3.6.0 - 24 Aug 2023
+* Surface Map : Add higher resolution maps in Mars Navigator
+* Building    : Add 2 new buildings, namely, Server Farm and Central Hub A
+* Computing   : Track entropy in each computing node
+* Country     : Allow each country's names to be loaded on demand
+* Crop        : Add a new category of herbs
+* Earth Time  : Model using the standard Java LocalDateTime class
+* Elevation   : Adopt higher resolution height data
+* EVA Suit    : Refine the modeling of resources needed to produce the suit parts
+* EVA Time    : Add scheduling EVA time to start right after sunrise
+* Fuel        : Enable the use of methanol as fuel for vehicles
+* History     : Add History class to tally time-dependent events
+* Mars Time   : Model using the standard Java LocalDateTime class
+* Mission     : Retains reference to Vehicle after Mission completed
+* Power       : Model nuclear reactors with more parameters
+* Reliability : Tweak malfunction probability and rework how various factors relate to one another
+* Resupply    : Define resupply missions with a repeating schedule
+* Resources   : Allow alternate resources for manufacturing and food production
+* Settlement  : Keep track of settlement preference task/mission/science modifiers
+* Sites       : Discover & estimate mineral concentration of potential sites
+* Training    : Replace hard-coded training-history-to-role mapping with external xml configuration
+* Vehicle     : Enable regen braking and encapsulate propulsion calculations in motor controller class
+
+#### v3.5.0 - 5 Apr 2023
+* Battery   : Standardize battery capacity
+* Events    : Supports future scheduled events to better handle periodic actions on the entities
+* Mission   : Add deadline on rover mission departure. Split embarking phase into loading & departing 
+* Parts     : Add silica aerogel as transparent rooftop tiles
+* Robot     : Define specifications using RobotSpec class  
+* Shift     : Add shift manager to handle work shift change and add on leave status 
+* Stock Cap : Increase general/cargo capacities and specific resource storage capacity
+* Storage   : Allow selection of storage bin in DigLocal task based on building resource capacity
+* Task      : Define SettlementMetaTask and track a pool of shared tasks 
 
 #### v3.4.0
 
