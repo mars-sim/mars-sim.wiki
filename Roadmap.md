@@ -137,7 +137,27 @@
 * Storage   : Allow selection of storage bin in DigLocal task based on building resource capacity
 * Task      : Define SettlementMetaTask and track a pool of shared tasks 
 
-#### v3.4.0
+#### v3.4.0 - 19 Nov 2022
+<OL>
+  <LI>  Base Mass : Add base mass to all buildings, in preparation for calculating overall rocket payload mass. </LI>
+  <LI>   Building : Add building general info such as dimensions and mass. </LI>
+  <LI>  Computing : Add computing function and skill. Track computing resource usage. </LI>
+  <LI>     Filter : New Settlement filter and Building tab to the Monitor Tool. </LI>
+  <LI>  Inventory : Replace with lightweight inventory for all units. Revamp the storage of resources/equipment and transfer of person/vehicle between locales.</LI>
+  <LI>Malfunction : Tidy up malfunction and maintenance logic on vehicles, buildings and equipment.</LI>
+  <LI>    Mission : Restructure and simplify handling of Mission.</LI>
+  <LI>      Parts : Add garment and thermal bottle. </LI>
+  <LI>     Person : Track exercise. Make a person's carrying capacity to be age-dependent.</LI>
+  <LI >Processing : Unify resource and waste processes, food production and manufacturing under common super class.</LI>  
+  <LI>      Robot : Track battery capacity and charging.</LI>
+  <LI>    Trading : Compute and relate the cost, profit, and price of trade goods.</LI>
+  <LI>   Scenario : Configure arriving future Settlements from a scenario. Scenarios can be exported and shared. </LI>
+  <LI>       Site : Explore, claim and track mining sites.</LI>
+  <LI>     Social : Remove global relationship graph and simplify codes.</LI>
+  <LI>   Sunlight : Predict sunrise and sunset at each settlement. Track actual sunrise and sunset time.</LI>
+  <LI>  Meta Task : Implement TaskJob approach and remove duplicate computation of outstanding tasks.</LI>
+  <LI>    Vehicle : Rework vehicle specifications. Refine fuel economy calculation.</LI>
+</OL>
 
 #### v3.3.0
 
