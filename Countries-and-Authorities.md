@@ -1,4 +1,4 @@
-# Countries
+# Countries and Authorities
 `Revised : 12 Jul 2026`
 
 In mars-sim, a person may have a *country of origin* from any one of the 58 countries as it is expected that the first wave of colonization of Mars will be fueled by nation states that are able to sponsor such an undertaking.
@@ -32,21 +32,20 @@ Not in v4.0,
 | 4 | Australia | Australian Space Agency |
 | 5 | Azerbaijan | Space Agency of the Republic of Azerbaijan (Azercosmos) |
 | 6 | Bahrain | Bahrain National Space Science Agency |
-| 7 | Brazil | Agencia Espacial Brasileira (AEB) |
-| 8 | Egypt | Egyptian Space Agency (EgSA) |
-| 9 | Indonesia | National Institute of Aeronautics and Space (LAPAN) |
-| 10 | Iran | Iranian Space Agency |
-| 11 | Israel | Israel Space Agency (ISA) |
-| 12 | Kenya | Kenya Space Agency (KENSA) |
-| 13 | Mexico | Mexican Space Agency (AEM) |
-| 14 | New Zealand | New Zealand Space Agency (NZSA) |
-| 15 | Pakistan | Pakistan Space and Upper Atmosphere Research Commission (SUPARCO) |
-| 16 | Peru | Space Agency Of Peru (CONIDA) |
-| 17 | Philippines | Philippine Space Agency (PhilSA) |
-| 18 | Türkiye | Turkish Space Agency |
-| 19 | Ukraine | The State Space Agency of Ukraine (SSAU) |
-| 20 | Venezuela | Agencia Bolivariana para Actividades Espaciales |
-| 21 | Zimbabwe | Zimbabwe National Geospatial and Space Agency (ZINGSA)
+| 7 | Egypt | Egyptian Space Agency (EgSA) |
+| 8 | Indonesia | National Institute of Aeronautics and Space (LAPAN) |
+| 9 | Iran | Iranian Space Agency |
+| 10 | Israel | Israel Space Agency (ISA) |
+| 11 | Kenya | Kenya Space Agency (KENSA) |
+| 12 | Mexico | Mexican Space Agency (AEM) |
+| 13 | New Zealand | New Zealand Space Agency (NZSA) |
+| 14 | Pakistan | Pakistan Space and Upper Atmosphere Research Commission (SUPARCO) |
+| 15 | Peru | Space Agency Of Peru (CONIDA) |
+| 16 | Philippines | Philippine Space Agency (PhilSA) |
+| 17 | Türkiye | Turkish Space Agency |
+| 18 | Ukraine | The State Space Agency of Ukraine (SSAU) |
+| 19 | Venezuela | Agencia Bolivariana para Actividades Espaciales |
+| 20 | Zimbabwe | Zimbabwe National Geospatial and Space Agency (ZINGSA)
 
 
 Currently in v4.0,
