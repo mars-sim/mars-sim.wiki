@@ -1,5 +1,5 @@
 # Countries
-`Revised : 21 Sep 2025`
+`Revised : 12 Jul 2026`
 
 In mars-sim, a person may have a *country of origin* from any one of the 58 countries as it is expected that the first wave of colonization of Mars will be fueled by nation states that are able to sponsor such an undertaking.
 
