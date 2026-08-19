@@ -127,7 +127,7 @@ Therefore, after putting the date and the time together with a colon separator i
 
 As you may have guessed, the Martian timestamp is in the format of `orbit-month-sol_of_month:millisols`.
 
-[MarsClock](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/time/MarsClock.java) is the class that encapsulates the job of tracking time on Mars.
+[MarsClock](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/time/MarsTime.java) is the class that encapsulates the job of tracking time on Mars.
 
 *msols* is simply the truncated or integer form of *millisols*. So, if the current millisol is 345.3, then the msol is 345.
 
