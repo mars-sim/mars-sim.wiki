@@ -1,7 +1,7 @@
 ## Timekeeping 
 `Revised : 18 Aug 2026`
 
-We have come a long way from observing mars to having ambitions to send humans to Mars. 
+We have come a long way from observing Mars to having ambitions to send humans to Mars. 
 
 In preparing for humanity to one day settling on Mars and begins a whole new way of life, it is conceivable that a brand new calendar be created to cope with the change of time and seasons when living in this unique planet. 
 
@@ -17,7 +17,7 @@ On this particular date of 1609, the *areocentric solar longitude (Ls)* was at z
 
 `Ls` is indeed a convenient designation that does a perfect job of defining the seasons of Mars. From the point of view of the northern hemisphere, Ls is 0° at the vernal equinox (beginning of northern spring). It's 90° at summer solstice; 180° at autumnal equinox, and 270° at winter solstice. 
 
-In mars-sim, we have a pre-defined of **2028-08-17 15:23:13.740 UTC** as our epoch time from Earth's perspective. 
+In mars-sim, we have a pre-defined of `2028-08-17 15:23:13.740 UTC+0` as our epoch time from Earth's perspective. 
 
 We align this Earth time with the Mars time of **`01-Adir-01:000.000` at the beginning of each simulation session (starting as Sol 1 Orbit 1). 
 
@@ -143,6 +143,11 @@ How would you convert 1 Earth second to that of millisols on Mars and vice versa
 
 We define one millisol of Mars to be 88.775244 seconds of Earth.
 
+As previously stated, one non-leap Martian year (or orbit) has 668 sols (or 687 Earth days). Combining both non-leap and leap year, 
+one orbit comprises ~668.59 sols.
+
+Thus, a Mars solar year (or *orbit*) is ~1.881 Earth years.  
+
 Currently, mars-sim does not use *decasol* (which is ~2.46 Earth hours) or *centisol* (which is ~14.8 Earth minutes) as units of time. 
 
 Since one sol on Mars has 1000 millisols, it has 88775.244 Earth seconds.
@@ -150,7 +155,8 @@ Since one sol on Mars has 1000 millisols, it has 88775.244 Earth seconds.
 In contrast, a day on Earth has 86400 seconds (= 24 hrs * 60 min * 60 secs).
 
 > [!NOTE]
-> A sidereal day on Earth has 86164.0905 seconds (or 23 hrs 56 mins). One sol on Mars spans longer than one day on Earth. One sol is 39 minutes and 35 seconds. As previously stated, one non-leap Martian year (or orbit) has 668 sols (or 687 Earth days).
+> A sidereal day on Earth has 86164.0905 seconds (or 23 hrs 56 mins). One sol on Mars spans longer than one day on Earth.  An average Mars solar day (or *sol*) is 39 minutes, 35.2 seconds longer than one earth terrestrial day of 24 hours.
+
 
 ### G. Martian Time Zone
 
