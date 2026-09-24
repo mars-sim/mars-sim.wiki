@@ -1,7 +1,7 @@
 # Countries and Authorities
-`Revised : 12 Jul 2026`
+`Revised : 24 Sep 2026`
 
-In mars-sim, a person may have a *country of origin* from any one of the 58 countries as it is expected that the first wave of colonization of Mars will be fueled by nation states that are able to sponsor such an undertaking.
+In mars-sim, a person may have a *country of origin* from any one of the 38 countries as it is expected that the first wave of colonization of Mars will be fueled by nation states that are able to sponsor such an undertaking.
 
 In v3.9.0, there is a total of 19 possible authorities or sponsors that may fund a settlement on Mars: 14 space agencies, 2 corporations, 2 blocs, and 1 grassroot non-profit organization as follows : 
 
@@ -135,7 +135,7 @@ Currently within ESA in v4.0,
 | 1 | United States | Space Exploration Technologies Corporation (SpaceX) |
 | 2 | United States | Blue Origin (BO) |
 
-There is a total of 37 settlement templates to choose from given sponsors (or authorities). Each nation has one or more settlement templates, each defining a certain phase development of the settlement. 
+There is a total of 44 settlement templates to choose from given sponsors (or authorities). Each nation has one or more settlement templates, each defining a certain phase development of the settlement. 
 
 Moreover, each country also has predefined first and last naming convention for their settlers, as well as a list of custom or common names for settlements and vehicles.
 
