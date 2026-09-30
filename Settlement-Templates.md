@@ -1,6 +1,6 @@
 ## Settlement Templates
 
-`Revised : 10 Jun 2024`
+`Revised : 30 Sep 2026`
 
 ### A. Intro
 
@@ -12,7 +12,7 @@ A list of xml templates are found in this [directory](https://github.com/mars-si
 
 ### B. Template Types
 
-Although, there is a total of 7 settlement templates for use in mars-sim : 
+There is 8 primary template types from which over 40+ derived settlement templates have been prepared for various countries and agencies :  
 
 | Templates |
 | --- |
@@ -21,8 +21,10 @@ Although, there is a total of 7 settlement templates for use in mars-sim :
 | Mars Direct Base (Phase 3) |
 | Alpha Base (Phase 4) |
 | Hub Base |
+| Sector Base |
 | Trading Outpost |
 | Mining Outpost |
+
 
 ### C. Scenarios
 
@@ -38,10 +40,10 @@ See this [wiki](https://github.com/mars-sim/mars-sim/wiki/Configuring-XML-Files)
 
 ### D. Future
 
-As we look forward to the future, it makes sense to account for the launch configuration of a spaceship hurling toward Mars. 
+As we look forward to the future, it makes sense to allow for the launch configuration of a spaceship hurling toward Mars. 
 
 Thus, we surmise that the future of mars-sim would include considering the dry mass of the vehicle, the mass of the fuel and the carrying capacity (the weight of the payload including people, consumables, and equipment on-board) in each arriving/resupply mission between Earth, Moon and Mars. 
 
-As a result, the settlement template will certainly be tweaked to suit the design specifications of a settlement as needed.
+We will custom settlement templates to allow players to pursue their own design specifications of a settlement.
 
-We look forward to your contribution of ideas on this topic. 
+Look forward to your contribution of ideas on this topic. 
