@@ -1,7 +1,7 @@
 ## Timekeeping 
-`Revised : 13 Sep 2024`
+`Revised : 18 Aug 2026`
 
-We have come a long way from observing mars to having ambitions to send humans to Mars. 
+We have come a long way from observing Mars to having ambitions to send humans to Mars. 
 
 In preparing for humanity to one day settling on Mars and begins a whole new way of life, it is conceivable that a brand new calendar be created to cope with the change of time and seasons when living in this unique planet. 
 
@@ -17,7 +17,13 @@ On this particular date of 1609, the *areocentric solar longitude (Ls)* was at z
 
 `Ls` is indeed a convenient designation that does a perfect job of defining the seasons of Mars. From the point of view of the northern hemisphere, Ls is 0° at the vernal equinox (beginning of northern spring). It's 90° at summer solstice; 180° at autumnal equinox, and 270° at winter solstice. 
 
-In mars-sim, we settle with designating **2028-08-17 15:23:13.740 UTC** as our epoch time from Earth's perspective, that is the beginning of each simulation session (starting as Sol 1 Orbit 1). Essentially, we use the formulae from Goddard's [Mars24 Sunclock — Time on Mars](https://www.giss.nasa.gov/tools/mars24/help/algorithm.html) site to numerically back compute the exact Earth time that would result in having a value of Mars `Ls` as closest to zero as possible. 
+In mars-sim, we have a pre-defined of `2028-08-17 15:23:13.740 UTC+0` as our epoch time from Earth's perspective. 
+
+We align this Earth time with the Mars time of **`01-Adir-01:000.000` at the beginning of each simulation session (starting as Sol 1 Orbit 1). 
+
+Essentially, we use the formulae from Goddard's [Mars24 Sunclock — Time on Mars](https://www.giss.nasa.gov/tools/mars24/help/algorithm.html) site to numerically back compute the exact Earth time that would result in having a value of Mars `Ls ~= 0`. We select this Earth date because it's having a value Ls that's very closest to zero. 
+
+However, in v4.1, we have done away with this requirement. When starting a new simulation, mars-sim will capture the UTC timestamp of that local machine and that will become the Earth start time. Player may also customize his own Earth start time at the start of mars-sim using the timestamp switch. See [2050](https://github.com/mars-sim/mars-sim/issues/2050) for details.
 
 ### B. Calendar Design
 
@@ -127,7 +133,7 @@ Therefore, after putting the date and the time together with a colon separator i
 
 As you may have guessed, the Martian timestamp is in the format of `orbit-month-sol_of_month:millisols`.
 
-[MarsClock](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/time/MarsClock.java) is the class that encapsulates the job of tracking time on Mars.
+[MarsTime.java](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/com/mars_sim/core/time/MarsTime.java) is the class that encapsulates the job of tracking time on Mars.
 
 *msols* is simply the truncated or integer form of *millisols*. So, if the current millisol is 345.3, then the msol is 345.
 
@@ -137,6 +143,11 @@ How would you convert 1 Earth second to that of millisols on Mars and vice versa
 
 We define one millisol of Mars to be 88.775244 seconds of Earth.
 
+As previously stated, one non-leap Martian year (or orbit) has 668 sols (or 687 Earth days). Combining both non-leap and leap year, 
+one orbit comprises ~668.59 sols.
+
+Thus, a Mars solar year (or *orbit*) is ~1.881 Earth years.  
+
 Currently, mars-sim does not use *decasol* (which is ~2.46 Earth hours) or *centisol* (which is ~14.8 Earth minutes) as units of time. 
 
 Since one sol on Mars has 1000 millisols, it has 88775.244 Earth seconds.
@@ -144,7 +155,8 @@ Since one sol on Mars has 1000 millisols, it has 88775.244 Earth seconds.
 In contrast, a day on Earth has 86400 seconds (= 24 hrs * 60 min * 60 secs).
 
 > [!NOTE]
-> A sidereal day on Earth has 86164.0905 seconds (or 23 hrs 56 mins). One sol on Mars spans longer than one day on Earth. One sol is 39 minutes and 35 seconds. As previously stated, one non-leap Martian year (or orbit) has 668 sols (or 687 Earth days).
+> A sidereal day on Earth has 86164.0905 seconds (or 23 hrs 56 mins). One sol on Mars spans longer than one day on Earth.  An average Mars solar day (or *sol*) is 39 minutes, 35.2 seconds longer than one earth terrestrial day of 24 hours.
+
 
 ### G. Martian Time Zone
 
@@ -158,7 +170,11 @@ See [this](http://ops-alaska.com/time/index.htm) for a wealth of information reg
 
 See also some interesting [StackExchange discussions](https://worldbuilding.stackexchange.com/questions/8728/what-would-a-martian-calendar-look-like).
 
-Feel free to chime in the discussion in this [thread](https://github.com/mars-sim/mars-sim/issues/941) with regard to how we may implement a time zone system in mars-sim.
+In v3.10.0, we have incorporated a time zone system with 20 zones. See [MarsZone](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/com/mars_sim/core/time/MarsZone.java) class.
+
+Feel free to discuss your idea on [941](https://github.com/mars-sim/mars-sim/issues/941) and [1737](https://github.com/mars-sim/mars-sim/pull/1737) and [1737](https://github.com/mars-sim/mars-sim/pull/1737) on how to make use of it across the board.
+
+
 
 ### H. Timekeeping for Lunar Colonies 
 

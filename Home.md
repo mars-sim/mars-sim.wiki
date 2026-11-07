@@ -1,5 +1,5 @@
 # Mars Simulation Project Wiki Home
-`Revised : 20 Jun 2024`
+`Revised : 11 Jul 2026`
 
 This is the Wiki home page for the Mars Simulation Project, a free software Java project to create
 a simulation of future human settlement of Mars.
@@ -32,7 +32,7 @@ a simulation of future human settlement of Mars.
 1. [[Attributes|Attributes]] - The natural attributes of a person and the robotic attributes of a robot
 1. [[Building Function|Building Function]] - System functions in a building
 1. [[Construction|Construction]] - how to construct new buildings
-1. [[Countries|Countries]] - countries from Earth who undertake the effort of settling Mars
+1. [[Countries and Authorities|Countries and Authorities]] - countries and authorities from Earth who undertake the effort of settling Mars
 1. [[Economics|Economics]] - how Goods and Value Points are defined
 1. [[Equipment|Equipment]] - define equipment and containers
 1. [[EVA Suit|EVA Suit]] - the suit that enables human beings to perform extravehicular activities (EVA)

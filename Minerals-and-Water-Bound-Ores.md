@@ -1,7 +1,7 @@
 # Minerals and Water-Bound Ores
-`Revised : 20 Jun 2024`
+`Revised : 23 Sep 2026`
 
-![Hellas Basin Area - an impact that accumulated various mineral deposits as this area was being cooled](https://github.com/mars-sim/mars-sim.github.io/blob/master/images/360px-Hellas_basin_topo.jpg)
+![Hellas Basin Area - an impact that accumulated various mineral deposits as this area was being cooled](https://github.com/mars-sim/mars-sim.github.io/blob/master/static/images/Hellas_basin_topo.jpg)
 
 > The picture above shows the `Hellas Basin Area` - an impact crater that accumulates various mineral deposits as it was being cooled in last thousands of years.
 
@@ -125,7 +125,7 @@ Currently, the player may create an `Exploration` Mission (also automatically ge
 
 > Note: see [Missions](https://github.com/mars-sim/mars-sim/wiki/Missions) wiki for details on various types of missions.
 
-Once the potential sites have been explored and the concentration percentage of the minerals have been determined, the player will need to create a `Mining` Mission to excavate the following 10 minerals : 
+Once the potential sites have been explored and the concentration percentage of the minerals have been determined, the player will need to create a `Mining` Mission to excavate the following 12 minerals : 
 
 |  Minerals | Description |
 | --- | --- |
@@ -137,6 +137,8 @@ Once the potential sites have been explored and the concentration percentage of 
 | Magnetite | A rock mineral and one of the main iron ores, with the chemical formula Fe3O4. It is one of the oxides of iron, and is ferrimagnetic; it is attracted to a magnet and can be magnetized to become a permanent magnet itself | 
 | Malachite | A copper carbonate hydroxide mineral Cu2CO3(OH)2. This opaque, green banded mineral crystallizes in the monoclinic crystal system, and most often forms botryoidal, fibrous, or stalagmitic masses, in fractures and spaces, deep underground, where the water table and hydrothermal fluids provide the means for chemical precipitation | 
 | Olivine | A magnesium iron silicate (Mg2+, Fe2+)2SiO4. A type of nesosilicate or orthosilicate. Olivine incorporates only minor amounts of elements other than oxygen, silicon, magnesium and iron. Manganese and nickel commonly are the additional elements present in highest concentrations | 
+| Plagioclase feldspar | Based on orbital spectroscopy (TES), CheMin in-situ data, and Martian meteorite analyses, Martian plagioclase is typically An₅₀–₆₀ (labradorite to bytownite), with some local variation | 
+| Pyroxene | Pyroxenes are one of the three dominant silicate minerals on Mars (alongside plagioclase feldspar and olivine). Their abundance varies significantly by region and measurement method | 
 | Taenite | A major constituent of iron meteorites. An alloy of iron and nickel. Its name is derived from the Greek meaning band or ribbon | 
 | Sylvite | potassium chloride (KCl) in natural mineral form. It forms crystals in the isometric system very similar to normal rock salt, halite (NaCl). The two are, in fact, isomorphous. Sylvite is colorless to white with shades of yellow and red due to inclusions | 
 
@@ -144,15 +146,20 @@ The name, locale and frequency of these minerals may be found in [minerals.xml](
 
 The [MineralMapConfig](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/mars/MineralMapConfig.java) class is responsible for parsing minerals.xml into the core engine as soon as a new simulation is created. 
 
-There are 3 locale types where the mineral concentrations are found as follows : 
+There are 3 major terrain descriptors or locale types where the mineral concentrations are found as follows : 
 
 | # | Locale Type |
 | --- | --- |
 | 1 | Crater |
 | 2 | Volcanic |
 | 3 | Sedimentary |
+| 4 | *Plutonic |
+| 5 | *Tectonic |
+| 6 | *Aeolian |
 
-Then it will create a list of coordinates where certain mineral groups or [mineral concentrations](https://github.com/mars-sim/mars-sim/blob/4e99e1911eff5e44fd877e328a0c7d3bf8ce1544/mars-sim-core/src/main/java/org/mars_sim/msp/core/mars/MineralConcentration.java#L7-L23) can be found on the surface map by creating the [RandomMineralMap](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/mars/RandomMineralMap.java) class.
+> Note: * Will be added in future
+
+mars-sim creates a random list of coordinates where certain mineral groups or [mineral concentrations](https://github.com/mars-sim/mars-sim/blob/4e99e1911eff5e44fd877e328a0c7d3bf8ce1544/mars-sim-core/src/main/java/org/mars_sim/msp/core/mars/MineralConcentration.java#L7-L23) based on the terrain by creating the [RandomMineralMap](https://github.com/mars-sim/mars-sim/blob/master/mars-sim-core/src/main/java/org/mars_sim/msp/core/mars/RandomMineralMap.java) class.
 
 ![This color-coded elevation map of Mars’ equatorial region shows `Arcadia Planitia` at upper left, northwest of Olympus Mons and the Tharsis shield volcanoes (USGS)](https://github.com/mars-sim/mars-sim.github.io/blob/master/images/arcadia%20planitia.jpg)
 > This color-coded elevation map of Mars’ equatorial region shows `Arcadia Planitia` at upper left, northwest of Olympus Mons and the Tharsis shield volcanoes (USGS).
