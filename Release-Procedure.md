@@ -37,6 +37,15 @@ If the previous release was not a bug fix then the numbering needs advancing.
 The post release phase is about preparing the code base for a next new phase of development for a next release version, namely, *X.Y*. 
 
 The detailed steps are as follows : 
-1. Update the `pom.xml` files to reference the new project version, *X.Y*.
-2. Update the `version_history.html` file to the next version by replacing with *X.Y* and a new date.
-3. Commit the changes to the code base and master branch
+1. The definition page on the external website should always be updated when a new release is created; see see [Update Website](#Update-Website) 
+2. Update the `pom.xml` files to reference the new project version, *X.Y*.
+3. Update the `version_history.html` file to the next version by replacing with *X.Y* and a new date.
+4. Commit the changes to the code base and master branch
+
+### Update Website
+The external website contains all the major configuration items in a HTML format to allow readers to browse the site [Definitions](https://marssim.space/docs/definitions/). The definition pages are generated from the mars sim code base using the `HelpGenerator` tool. These create a large number of Hugo source files that will be rendered into HTML by a Hugo server.
+To run this and update the pages:
+1. Ensure the tools are built `mvn install`
+2. Identify the target output directory for the generated Hubo files. Idealy this should be directly into a Git clone of the mars sim Wiki repo.
+3. Generate the Hgo files `mvn compile exec:java -pl mars-sim-tools -Dexec.mainClass="com.mars_sim.tools.helpgenerator.HelpRunner" -Dexec.args="style hugo -output<output-dir>"`
+
