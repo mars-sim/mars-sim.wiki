@@ -47,5 +47,5 @@ The external website contains all the major configuration items in a HTML format
 To run this and update the pages:
 1. Ensure the tools are built `mvn install`
 2. Identify the target output directory for the generated Hubo files. Idealy this should be directly into a Git clone of the mars sim Wiki repo.
-3. Generate the Hgo files `mvn compile exec:java -pl mars-sim-tools -Dexec.mainClass="com.mars_sim.tools.helpgenerator.HelpRunner" -Dexec.args="style hugo -output<output-dir>"`
+3. Generate the Hgo files `mvn compile exec:java -pl mars-sim-tools -Dexec.mainClass="com.mars_sim.tools.helpgenerator.HelpRunner" -Dexec.args="-style hugo -output <output-dir>"`
 
