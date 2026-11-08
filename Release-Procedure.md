@@ -14,7 +14,7 @@ This phase focuses on preparing the code base for release.
 This involves creating the release in GitHub and ensuring the code has been checked to the target branch; this would be master for a main release or a bugfix branch for a bugfix.
 
 1. In the GitHub site manually run the GitHub Action *Create Release* which will the compile the code and then create a release, including a tag. The release number is extracted from the Maven POM. Make sure the correct branch is selected.
-2. Go to the GitHub Releases page and there will be a new draft release matching the tag name. Check the release including artifacts and update the notes if required.
+2. Go to the GitHub Releases page and there will be a new draft release matching the tag name. Check the release including artifacts and update the notes if required. It is suggested to take the changes from the version_history.html file above and copy the new features section into Release Notes section; be aware the list needs converting to markdown format.
 3. Download the distribution ZIP and install it locally to test.
 4. Select the checkbox to create a Discussion
 5. Upload the MSI installer file created; see [Create MSI](#Create-MSI-installation)
